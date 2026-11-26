@@ -1,0 +1,53 @@
+# Contribution Log / Журнал вклада
+
+Update this file after every stage. The owner and evidence columns must match the
+files actually submitted. Do not reconstruct the table from memory at the end.
+
+## Status key
+
+- `Not started`
+- `In progress`
+- `Submitted`
+- `Accepted`
+- `Blocked`
+
+## Tasks
+
+| Stage | ID | Task | Owner | Share | Deliverable | Status | Evidence |
+|---|---|---|---:|---|---|---|
+| 0 | 0.1 | Confirm project, molecule, report format, grading principle with instructor | Cui Zhihao | — | `00_admin/project_charter.md` | Submitted | This repository |
+| 0 | 0.2 | Create repository structure, templates, and naming rules | Cui Zhihao | — | `README.md`, folder tree, `templates/` | Submitted | This repository |
+| 0 | 0.3 | Write method baseline | Cui Zhihao | — | `00_admin/method_baseline.md` | Submitted | Liu review pending |
+| 0 | 0.4 | Create contribution log | Cui Zhihao | — | `00_admin/contribution_log.md` | In progress | This file |
+| 1 | 1.1 | Build camphor structure and numbering figure | Cui Zhihao | 30% | `01_structure/` | Not started | — |
+| 1 | 1.2 | Create ORCA templates and cheapest full test | Cui Zhihao | 30% | `02_calcs/test/` | Not started | — |
+| 1 | 1.3 | B3LYP-D3/def2-SVP optimization and frequencies | Cui Zhihao | 30% | `02_calcs/b3lyp_opt_freq/` | Not started | — |
+| 1 | 1.4 | TMS and B3LYP/def2-TZVP GIAO NMR | Cui Zhihao | 30% | `02_calcs/nmr_b3lyp_tzvp/` | Not started | — |
+| 1 | 1.5 | First basis-set convergence pass | Cui Zhihao | 30% | `04_analysis/basis_convergence.csv` | Not started | — |
+| 1 | 1.6 | Stage 1 handover note | Cui Zhihao | 30% | `00_admin/stage1_handover.md` | Not started | — |
+| 2A | 2A.1 | SDBS 1H/13C peak tables | Liu Yixiang | 10% | `03_experiment/exp_1H.csv`, `exp_13C.csv` | Not started | Email submission |
+| 2A | 2A.2 | Literature notes | Liu Yixiang | 10% | `03_experiment/refs.md` | Not started | Email submission |
+| 2A | 2A.3 | Atom-numbering check | Liu Yixiang | 10% | `03_experiment/numbering_check.md` | Not started | Email submission |
+| 2B | 2B.1 | PBE0 single-point GIAO NMR + TMS | Liu Yixiang | 20% | `02_calcs/pbe0/`, `04_analysis/functional.csv` | Not started | Email submission |
+| 2B | 2B.2 | TPSSh single-point GIAO NMR + TMS | Liu Yixiang | 20% | `02_calcs/tpssh/`, `04_analysis/functional.csv` | Not started | Email submission |
+| 2B | 2B.3 | CPCM(chloroform) NMR + TMS | Liu Yixiang | 20% | `02_calcs/cpcm/`, `04_analysis/solvent.csv` | Not started | Email submission |
+| 2C | 2C.1 | 13C assignment table | Liu Yixiang | 20% | `04_analysis/assignment_13C.csv` | Not started | Email submission |
+| 2C | 2C.2 | 13C comparison plot | Liu Yixiang | 20% | `04_analysis/plot_13C.png` | Not started | Email submission |
+| 2C | 2C.3 | Report sections: literature, experiment, 13C | Liu Yixiang | 20% | `05_report/section_2C.md` | Not started | Email submission |
+| 3 | 3.1 | Final 1H assignment and 13C check | Cui Zhihao | 20% | `04_analysis/assignment_1H.csv` | Not started | — |
+| 3 | 3.2 | MAE, maximum deviation, linear correction | Cui Zhihao | 20% | `04_analysis/mae.csv`, `linear_fit.csv` | Not started | — |
+| 3 | 3.3 | Final comparison figures and tables | Cui Zhihao | 20% | `04_analysis/final_*` | Not started | — |
+| 3 | 3.4 | Merge final report | Cui Zhihao | 20% | `05_report/final_draft.docx` | Not started | — |
+| 3 | 3.5 | Prepare slides | Cui Zhihao | 20% | `06_defense/slides.pptx` | Not started | — |
+| 4 | 4.1 | Liu reviews final draft | Liu Yixiang | — | `06_defense/review_comments.md` | Not started | Email or repository |
+| 4 | 4.2 | Final QA and submission | Both | — | Submission package | Not started | — |
+
+## Email submission evidence
+
+For each Liu Yixiang submission, record:
+
+- original `.eml` path;
+- attachment names;
+- SHA-256 file path;
+- commit hash;
+- short description of the content.

@@ -1,0 +1,18 @@
+# 00_admin
+
+Administrative documents for the camphor NMR project.
+
+## Contents
+
+- `Camphor_NMR_Task_Plan_CN_RU.docx` — bilingual task plan sent to the group.
+- `project_charter.md` — project scope, research question, deliverables, and division.
+- `method_baseline.md` — fixed calculation settings and change-control rules.
+- `contribution_log.md` — task ownership, deliverables, status, and evidence.
+- `github_owner_checklist.md` — repository-owner setup and access-control checklist.
+- `stage1_handover_template.md` — template for the Stage 1 handover to Stage 2.
+
+## Rules
+
+- Keep the task plan and project charter consistent with the course requirements.
+- Record every method change in `method_baseline.md` and in the report.
+- Update `contribution_log.md` after each stage; do not reconstruct it from memory at the end.
