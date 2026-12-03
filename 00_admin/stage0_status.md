@@ -33,6 +33,9 @@ merge these categories.
 - The GitHub collaborator API shows exactly one collaborator, the owner
   `cuiz12031-bot`; there are no outside collaborators and no pending
   invitations. Liu Yixiang has no write access.
+- `main` branch protection is enabled: force pushes and branch deletion are
+  blocked; administrators are not forced to use pull requests, so the owner can
+  still upload normally.
 - The bilingual task plan is prepared and stored in
   `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx`.
 - The course requirements for the report, intermediate report, defense, and
@@ -56,15 +59,12 @@ merge these categories.
 - The instructor's confirmation of the report language and exact template is
   not yet recorded; the course sheet already fixes the structure and page limits.
 
-### 3.2 Branch protection is not enabled
+### 3.2 Optional read-only check remains
 
-The collaborator check passed: only `cuiz12031-bot` is listed, with no outside
-collaborators and no pending invitations. The branch-protection API returns 404,
-so `main` is not protected against force pushes or deletion. This does not grant
-Liu Yixiang write access; it is an owner-side hardening step.
-
-One optional check remains: open the repository in a private window and confirm
-that a visitor can view and download but cannot edit.
+The collaborator and branch-protection checks passed. One optional check
+remains: open the repository in a private window and confirm that a visitor can
+view and download but cannot edit. GitHub's public-repository permission model
+already makes visitor access read-only.
 
 ### 3.3 A wording issue in the Word task plan
 
@@ -100,11 +100,11 @@ after the 2026-12-03 status update.
 | File | Bytes | SHA-256 |
 |---|---:|---|
 | `README.md` | 11487 | `1CC7973A3E38E705AEA13043CB62D4D537B34C71F4FF8A1F2FDB9492999647D2` |
-| `00_admin/project_charter.md` | 8514 | `79BF5C20C189A82A370D62F3B1FA63D04AFC8C09148D2FF8BF4D53EA2A6A05C1` |
+| `00_admin/project_charter.md` | 8521 | `82FB01871BB76ABBBDB0C471FEB4FD2A66D1537B42B87C506B2849F18E42AECB` |
 | `00_admin/method_baseline.md` | 5026 | `AD450176D34C058D4045BD57F1E745D7FDDE29AA90683FA417AD8406C88B66BF` |
-| `00_admin/contribution_log.md` | 5358 | `C677A0C8DBF46588587D2E185FFB0487C56836A83B74A39097F5A042C2607AB8` |
+| `00_admin/contribution_log.md` | 5399 | `92A5C737A19D7BE350ACEF14709438389AB4E6821E50086D368919C7349C7F3B` |
 | `00_admin/README.md` | 947 | `9CBD87873DECEB5681A5B49FA16C02DD15F7001B28BAF55F1E6CBB2ABB7AB44C` |
-| `00_admin/github_owner_checklist.md` | 3830 | `CF44C83765EB262D07C118D418486F91E8E7BD57BCDDADEF729A159F5B30CFFE` |
+| `00_admin/github_owner_checklist.md` | 3855 | `AFA1F6CCCD1F9BB4878F3FA587F316D39B5271A24FDE758C067096D71DE92957` |
 | `HOW_TO_UPLOAD.md` | 4912 | `EA3F9635AD0E2D1EFBC69574EED88C397C6BB7E2878ECA70E895C209E8EE0E88` |
 | `submissions/liu/README.md` | 1347 | `5AFA1146DDD1F5DD476237354BA49C551179D09BEC6ED4D7B60875B6D9A6B379` |
 | `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` | 78561 | `64E86A4D61B5C53F7E16EF921FF1C76C81A76B00C28BE6E6AF18885D79826CE6` |
@@ -112,7 +112,7 @@ after the 2026-12-03 status update.
 
 ## 6. Pending owner decisions / Решения владельца
 
-1. Decide whether to enable no-force-push/no-deletion protection on `main`.
+1. Optionally run the private-window read-only check.
 2. Obtain Liu Yixiang's written confirmation and fixed sender email address.
 3. Confirm the report language and exact template with the instructor.
 4. Decide whether to reissue the Word task plan with section 3.1 rewritten.
@@ -128,4 +128,4 @@ after the 2026-12-03 status update.
 - No Liu Yixiang review or submission exists.
 - No instructor written acceptance or signature exists.
 - No report language or exact template has been confirmed.
-- No branch protection is enabled on `main`.
+- Branch protection is enabled; no force pushes or deletions are allowed.

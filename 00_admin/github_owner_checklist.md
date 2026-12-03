@@ -46,8 +46,8 @@
 
 - `Settings → Collaborators`：已通过 GitHub API 核对，只有所有者
   `cuiz12031-bot`；没有刘译翔，没有外部协作者，也没有待接受的邀请。
-- `Settings → Rules` 或 `Settings → Branches`：分支保护 API 返回 404，
-  `main` 目前没有禁止强制推送或删除；是否开启由所有者决定。
+- `Settings → Rules` 或 `Settings → Branches`：已开启 `main` 分支保护；
+  禁止强制推送，禁止删除分支，不强制所有者使用 PR，正常网页上传不受影响。
 - 无痕窗口：建议再手动确认未登录访客只能查看和下载，不能修改。
 
 ## 日常更新

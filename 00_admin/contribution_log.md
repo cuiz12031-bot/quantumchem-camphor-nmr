@@ -20,7 +20,7 @@ files actually submitted. Do not reconstruct the table from memory at the end.
 | Stage | ID | Task | Owner | Share | Deliverable | Status | Evidence |
 |---|---|---|---:|---|---|---|
 | 0 | 0.1 | Confirm project, molecule, report format, grading principle with instructor | Cui Zhihao | — | `00_admin/project_charter.md`; course sheet | Owner complete | Molecule and grading principle confirmed by the instructor (owner record, 2026-11-29); report structure fixed by the course sheet; report language/template confirmation pending |
-| 0 | 0.2 | Create repository structure, templates, and naming rules | Cui Zhihao | — | `README.md`, folder tree, `templates/` | Owner complete | Public repository `main` commit `972a74d`; local and remote trees match at the 2026-12-03 synchronization; collaborator API lists only the owner, with no outside collaborators; see `stage0_status.md` |
+| 0 | 0.2 | Create repository structure, templates, and naming rules | Cui Zhihao | — | `README.md`, folder tree, `templates/` | Owner complete | Public repository `main` commit `972a74d`; local and remote trees match at the 2026-12-03 synchronization; collaborator API lists only the owner, with no outside collaborators; `main` blocks force pushes and deletion; see `stage0_status.md` |
 | 0 | 0.3 | Write method baseline | Cui Zhihao | — | `00_admin/method_baseline.md` | Owner complete | ORCA 6.1.1 and ASE 3.29.0 verified; Liu review pending |
 | 0 | 0.4 | Create contribution log | Cui Zhihao | — | `00_admin/contribution_log.md` | Owner complete | This file and `stage0_status.md` |
 | 1 | 1.1 | Build camphor structure and numbering figure | Cui Zhihao | 30% | `01_structure/` | Not started | — |
