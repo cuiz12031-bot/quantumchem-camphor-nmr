@@ -5,6 +5,13 @@ This folder is already prepared as a clean repository. Upload only
 `C:\Users\Cui Zhihao\QuantumChem`, because the parent contains large ORCA files
 that must not enter Git.
 
+**Current state / 当前状态:** Initial publication was completed on 2026-11-26.
+The repository is public and contains the project scaffold. The instructions
+below are kept as a record and for later updates.
+
+**当前状态：** 初次发布已于 2026-11-26 完成，仓库公开并包含项目骨架。以下步骤
+保留作为记录和后续更新说明。
+
 ## Option A: pure web browser, no software
 
 Use Microsoft Edge or Google Chrome. GitHub's web upload supports dragging
@@ -13,7 +20,7 @@ folders and preserves their internal paths.
 ### 1. Open the existing remote repository
 
 1. Open <https://github.com/cuiz12031-bot/quantumchem-camphor-nmr>.
-2. Confirm that the repository is public and still empty.
+2. Confirm that the repository is public and that you are signed in as the owner.
 3. Do not create another repository. Upload this prepared folder into the
    existing repository.
 4. Do not add a website README, `.gitignore`, or license; this local folder
@@ -24,7 +31,8 @@ folders and preserves their internal paths.
 1. Open `C:\Users\Cui Zhihao\QuantumChem\github\QuantumChem` in File Explorer.
 2. The files `.gitattributes` and `.gitignore` are visible in File Explorer;
    they are ordinary files whose names begin with a dot.
-3. Select the eight folders and six visible root files:
+3. Select the eight folders and six root files (four ordinary files plus the two
+   dotfiles):
    - `00_admin`
    - `01_structure`
    - `02_calcs`
@@ -44,15 +52,18 @@ folders and preserves their internal paths.
 
 ### 3. Upload through the browser
 
-1. On the new empty repository page, click `uploading an existing file`, or use
-   `Add file → Upload files`.
+1. On the repository page, use `Add file → Upload files`.
 2. Drag the selected folders and files from File Explorer into the browser.
-3. Wait until GitHub shows all paths. The expected total is 52 files.
+3. Wait until GitHub shows all paths. For a full re-upload, the expected total
+   is 52 project files; a normal update only uploads the changed files.
 4. Check that paths such as `00_admin/README.md` and
    `02_calcs/pbe0/README.md` remain nested, not flattened at the root.
 5. Commit message:
    `Stage 0: add project charter, method baseline, task plan and repository scaffold`
 6. Click `Commit changes`.
+
+For the 2026-11-29 Stage 0 status update, use a specific message such as:
+`Stage 0: add status audit and update contribution evidence`.
 
 ### 4. Verify
 

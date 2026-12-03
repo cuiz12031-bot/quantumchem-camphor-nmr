@@ -1,5 +1,8 @@
 # Contribution Log / Журнал вклада
 
+**Last updated / Обновлено:** 2026-11-29
+**Owner / Владелец:** Cui Zhihao (Цуй Чжихао)
+
 Update this file after every stage. The owner and evidence columns must match the
 files actually submitted. Do not reconstruct the table from memory at the end.
 
@@ -7,6 +10,7 @@ files actually submitted. Do not reconstruct the table from memory at the end.
 
 - `Not started`
 - `In progress`
+- `Owner complete` — owner deliverable exists and is verified; external review or acceptance is not yet recorded
 - `Submitted`
 - `Accepted`
 - `Blocked`
@@ -15,10 +19,10 @@ files actually submitted. Do not reconstruct the table from memory at the end.
 
 | Stage | ID | Task | Owner | Share | Deliverable | Status | Evidence |
 |---|---|---|---:|---|---|---|
-| 0 | 0.1 | Confirm project, molecule, report format, grading principle with instructor | Cui Zhihao | — | `00_admin/project_charter.md` | Submitted | This repository |
-| 0 | 0.2 | Create repository structure, templates, and naming rules | Cui Zhihao | — | `README.md`, folder tree, `templates/` | Submitted | This repository |
-| 0 | 0.3 | Write method baseline | Cui Zhihao | — | `00_admin/method_baseline.md` | Submitted | Liu review pending |
-| 0 | 0.4 | Create contribution log | Cui Zhihao | — | `00_admin/contribution_log.md` | In progress | This file |
+| 0 | 0.1 | Confirm project, molecule, report format, grading principle with instructor | Cui Zhihao | — | `00_admin/project_charter.md`; course sheet | Owner complete | Molecule and grading principle confirmed by the instructor (owner record, 2026-11-29); report structure fixed by the course sheet; report language/template confirmation pending |
+| 0 | 0.2 | Create repository structure, templates, and naming rules | Cui Zhihao | — | `README.md`, folder tree, `templates/` | Owner complete | Public repository `main` commit `0ee6f29`; 52 local files matched the remote tree at the 2026-11-29 audit; see `stage0_status.md` |
+| 0 | 0.3 | Write method baseline | Cui Zhihao | — | `00_admin/method_baseline.md` | Owner complete | ORCA 6.1.1 and ASE 3.29.0 verified; Liu review pending |
+| 0 | 0.4 | Create contribution log | Cui Zhihao | — | `00_admin/contribution_log.md` | Owner complete | This file and `stage0_status.md` |
 | 1 | 1.1 | Build camphor structure and numbering figure | Cui Zhihao | 30% | `01_structure/` | Not started | — |
 | 1 | 1.2 | Create ORCA templates and cheapest full test | Cui Zhihao | 30% | `02_calcs/test/` | Not started | — |
 | 1 | 1.3 | B3LYP-D3/def2-SVP optimization and frequencies | Cui Zhihao | 30% | `02_calcs/b3lyp_opt_freq/` | Not started | — |
@@ -41,6 +45,18 @@ files actually submitted. Do not reconstruct the table from memory at the end.
 | 3 | 3.5 | Prepare slides | Cui Zhihao | 20% | `06_defense/slides.pptx` | Not started | — |
 | 4 | 4.1 | Liu reviews final draft | Liu Yixiang | — | `06_defense/review_comments.md` | Not started | Email or repository |
 | 4 | 4.2 | Final QA and submission | Both | — | Submission package | Not started | — |
+
+## Stage 0 external confirmations / Внешние подтверждения этапа 0
+
+This table is separate from task status. Use `Recorded` only when a concrete
+record exists; otherwise keep `Pending`.
+
+| Item | Responsible | Status | Evidence |
+|---|---|---|---|
+| Liu Yixiang has read the Stage 0 documents | Liu Yixiang | Pending | Written confirmation by email |
+| Liu Yixiang's fixed sender email address | Liu Yixiang | Pending | Written confirmation; record in `submissions/liu/` |
+| Instructor confirms report language and exact template | Cui Zhihao | Pending | Course sheet fixes structure and page limits; language/template not yet recorded |
+| Instructor's grading principle: actual contribution | Cui Zhihao | Recorded (owner) | Owner record, 2026-11-29; no written confirmation in this repository |
 
 ## Email submission evidence
 

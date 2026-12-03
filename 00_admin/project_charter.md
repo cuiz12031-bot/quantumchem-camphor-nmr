@@ -1,20 +1,44 @@
 # Project Charter / Паспорт проекта
 
-**Status:** Draft v1.0, Stage 0 confirmation pending  
-**Project:** 10. NMR spectrum of an organic molecule: 1H and 13C chemical shifts and signal assignment  
+**Status:** v1.1 — owner-side Stage 0 record complete; external confirmations pending
+**Prepared / updated:** 2026-11-29
+**Owner / maintainer:** Cui Zhihao (Цуй Чжихао)
+**Project:** 10. NMR spectrum of an organic molecule: 1H and 13C chemical shifts and signal assignment
 **Course:** Quantum-chemical methods for describing properties of molecular and crystalline systems
 
 ## Identification
 
 | Field | Value |
 |---|---|
+| Project topic | 10. NMR spectrum of an organic molecule |
 | Molecule | Camphor, C10H16O, 11 heavy atoms, one conformer |
-| Preferred structure | Natural (1R,4R)-(+)-camphor |
+| Working stereoisomer | Natural (1R,4R)-(+)-camphor; verify against the SDBS record in Stage 2A |
+| Molecule confirmation | Confirmed with the instructor (owner record, 2026-11-29) |
+| Grading principle | Instructor confirmed that each participant is graded on actual contribution (owner record, 2026-11-29; no written confirmation is stored in this repository) |
 | Participants | Cui Zhihao (Цуй Чжихао); Liu Yixiang (Лю Исян) |
 | Instructor | Собалев Сергей Александрович |
 | Repository | <https://github.com/cuiz12031-bot/quantumchem-camphor-nmr> (public, read-only for visitors) |
 | Repository owner | Cui Zhihao (Цуй Чжихао), full write and administration control |
 | Submission email | <cuiz12031@gmail.com> |
+
+## Requirements source / Источник требований
+
+| Item | Value |
+|---|---|
+| Course project sheet | `Проекты_пошаговые_планы.pdf`, 7 pages, Part 1 and Topic 10 |
+| Task plan sent to the group | `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx`, v1.0, SHA-256 `64E86A4D61B5C53F7E16EF921FF1C76C81A76B00C28BE6E6AF18885D79826CE6` |
+| Repository | <https://github.com/cuiz12031-bot/quantumchem-camphor-nmr> |
+| Supersession rule | If this charter conflicts with the course sheet, the course sheet prevails |
+
+The course sheet fixes the final report at 6–10 pages, the intermediate report
+at 1–2 pages, and the defense at 7–8 minutes with 6–8 slides. It also requires
+a numbered structure, 1H/13C assignment tables, a calculated-vs-experimental
+plot, a method/basis–MAE table, a solvent comparison, and a justified final
+assignment.
+
+课程文件规定最终报告 6–10 页、中间报告 1–2 页、答辩 7–8 分钟/6–8 张幻灯片；
+主题 10 还要求编号结构、1H/13C 归属表、计算-实验对比图、方法/基组–MAE 表、
+溶剂比较和最终归属理由。
 
 ## Research question
 
@@ -40,10 +64,15 @@ experiments, and conformer search beyond the single camphor conformer.
 
 ## Deliverables
 
-- Final report, 6–10 pages, with Computational details, convergence table,
-  results, comparison, conclusions, contribution statement, and appendix.
-- Intermediate report, 1–2 pages, after Stages 1–3 are partially complete.
-- Defense: 7–8 minutes, 6–8 slides, questions to each participant.
+- Final report: PDF, 6–10 pages, with the question, Computational details,
+  convergence table, results, comparison/discussion, conclusions, contribution
+  statement, and an appendix with inputs and scripts.
+- Intermediate report: 1–2 pages after the first three steps and the first main
+  result; include the convergence table, the first result, remaining work, and a
+  time estimate.
+- Defense: 7–8 minutes, 6–8 slides; both participants answer questions.
+- Report language and exact template: to be confirmed with the instructor; the
+  course sheet already fixes the section structure and page limits.
 - This repository: inputs, scripts, small data tables, figures, report, and
   original submission evidence.
 
@@ -81,19 +110,54 @@ submitted.
   `02_calcs/EXTERNAL_DATA.md`.
 - Commit history and tags are part of the provenance record.
 
-## Stage 0 acceptance
+## Stage 0 acceptance / Приёмка этапа 0
 
-Stage 0 is complete when:
+Stage 0 has two separate layers: owner-side deliverables and external
+confirmations. Do not mark an external confirmation as complete without a
+record.
 
-- this charter exists;
-- `README.md` and the directory structure exist;
-- `method_baseline.md` exists and Liu Yixiang has reviewed it;
-- `contribution_log.md` exists with Stage 0 rows;
-- both participants can access the repository or the read-only link;
-- Liu Yixiang confirms in writing that he has read the Stage 0 documents.
+Owner-side work is complete when:
 
-## Open items
+- this charter, `README.md`, the directory tree, `method_baseline.md`, and
+  `contribution_log.md` exist;
+- the task plan is stored in `00_admin/`;
+- the repository is public, visitors have read-only access, and the owner has
+  full control;
+- `00_admin/stage0_status.md` records the verified facts and evidence.
 
-- Liu Yixiang's written confirmation of the Stage 0 documents.
-- Confirm report language and template with the instructor.
-- Confirm the exact SDBS records and solvent conditions before analysis.
+External confirmations, which are not owner deliverables:
+
+- Liu Yixiang confirms in writing that he has read the Stage 0 documents;
+- Liu Yixiang confirms his fixed sender email address;
+- the instructor confirms the report language and exact template (the course
+  sheet already fixes the structure and page limits).
+
+As of 2026-11-29, the owner-side work is complete; the external confirmations
+are pending. If a confirmation is missing, `contribution_log.md` records it as
+pending and the owner decides whether to proceed.
+
+截至 2026-11-29，崔智豪负责的阶段 0 文件与仓库工作已完成，外部确认仍待完成。
+缺少确认时，在 `contribution_log.md` 中记为 pending，由崔智豪决定是否继续。
+
+## Stage 0 evidence / Доказательства этапа 0
+
+- `00_admin/stage0_status.md` — verified facts, file hashes, and pending items.
+- GitHub `main` commit `0ee6f29` (2026-11-26) — public repository state at the
+  audit.
+- Course sheet SHA-256:
+  `002E5F092E447654464E38F96DD8EC7C83D3FE67494BAF0868755226F9F14E7B`.
+- Task plan SHA-256:
+  `64E86A4D61B5C53F7E16EF921FF1C76C81A76B00C28BE6E6AF18885D79826CE6`.
+
+## Open items / Открытые вопросы
+
+- Liu Yixiang's written confirmation that he has read the Stage 0 documents.
+- Liu Yixiang's fixed sender email address; the recipient is
+  `cuiz12031@gmail.com`.
+- Instructor confirmation of the report language and exact template; the course
+  sheet already fixes the structure and page limits.
+- Verify that natural (1R,4R)-(+)-camphor matches the SDBS record and solvent
+  used in Stage 2A.
+- Decide whether to reissue the Word task plan with section 3.1 rewritten as a
+  pre-calculation checklist rather than a statement of completed checks.
+- Confirm the exact SDBS record and spectrometer frequency in Stage 2A.

@@ -1,6 +1,8 @@
 # Method Baseline / Методическая база
 
-**Status:** Draft v1.0  
+**Status:** Baseline v1.0 — fixed for Stage 1; Liu Yixiang's review pending
+**Version lock / Версия:** 2026-11-29
+**Owner / Владелец:** Cui Zhihao (Цуй Чжихао)
 **Purpose:** Fix the calculation settings before production runs. Any change must
 be recorded here, in `README.md`, and in the final report.
 
@@ -8,10 +10,15 @@ be recorded here, in `README.md`, and in the final report.
 
 | Item | Setting |
 |---|---|
-| Program | ORCA, called through ASE |
+| Program | ORCA 6.1.1, called through ASE |
 | ORCA path on the current machine | `C:/ORCA_6.1.1/orca.exe` |
-| ORCA version in the report | Report the actual installed version |
-| Working language | Python 3 + ASE |
+| ORCA version evidence | Windows uninstall registry: `ORCA 6.1.1`, `DisplayVersion 6.1.1` |
+| Python | 3.12.14 (bundled Codex runtime) |
+| ASE | 3.29.0 |
+| NumPy | 2.5.5 |
+| SciPy | 1.18.1 |
+| ORCA smoke test | Not yet run; Stage 1 task 1.2 will run the cheapest full test and record the timing |
+| ORCA version in the report | Report the version line from the actual output, not only the registry value |
 
 ## Molecule
 
@@ -55,6 +62,18 @@ Run B3LYP GIAO NMR at:
 Calculate TMS at each basis. Track chemical shifts, not only absolute
 shieldings. Record the result and timing in `04_analysis/basis_convergence.csv`.
 
+## Basis availability / Доступность базисов
+
+The production plan uses `def2-SVP`, `def2-TZVP`, and `pcSseg-2`. ORCA 6.1.1 is
+expected to provide all three. The first ORCA test in Stage 1 must confirm the
+exact keyword names and record the ORCA version line from the output. If a basis
+is unavailable, do not substitute silently; record the change here and in the
+report.
+
+生产计划使用 `def2-SVP`、`def2-TZVP` 和 `pcSseg-2`。阶段 1 的第一次 ORCA 测试
+必须确认关键词名称，并从输出中记录 ORCA 版本行。若某基组不可用，不得静默替换，
+必须在本文件与报告中记录。
+
 ## Functional comparison
 
 Compare B3LYP, PBE0, and TPSSh at def2-TZVP. The default comparison uses the
@@ -91,6 +110,15 @@ uses a different solvent, replace chloroform and record the change.
   storage and are indexed in `02_calcs/EXTERNAL_DATA.md`.
 - Use names such as `CUI_S1_opt_v1.inp`, `LIU_S2B_pbe0_nmr_v1.out`.
 
+## Change control / Контроль изменений
+
+Any change to functional, basis, solvent, geometry source, or reference must be
+recorded here with the date, reason, affected tasks, and re-run scope. A change
+is not valid until it is also reflected in `README.md` and the final report.
+
+任何对泛函、基组、溶剂、几何来源或参考物的更改，都必须在本文件中记录日期、原因、
+受影响任务和需要重算的范围；同时更新 `README.md` 和最终报告后才生效。
+
 ## Known limitations
 
 - One conformer only; no Boltzmann averaging.
@@ -98,3 +126,9 @@ uses a different solvent, replace chloroform and record the change.
 - Implicit solvent only; no explicit solvent molecules.
 - TMS reference error and functional/basis error remain.
 - Assignment of overlapping multiplets may not be unique.
+
+## Open items / Открытые вопросы
+
+- Liu Yixiang's review of this baseline.
+- First ORCA smoke test and timing (Stage 1 task 1.2).
+- Confirm the `pcSseg-2` keyword and basis availability in the installed ORCA.

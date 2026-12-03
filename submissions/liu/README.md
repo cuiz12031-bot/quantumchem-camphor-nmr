@@ -4,7 +4,9 @@ This folder stores the original evidence of Liu Yixiang's work.
 
 ## Submission by email
 
-1. Send from your fixed university email account to `cuiz12031@gmail.com`.
+1. Before the first submission, confirm your fixed university email address in
+   writing. Send every submission from that same address to
+   `cuiz12031@gmail.com`.
 2. Subject format:
    `[CAMPHOR][S2A] Experimental data v1`
 3. Attach one ZIP file, for example:

@@ -1,8 +1,8 @@
 # QuantumChem — Camphor NMR Project / Проект по ЯМР камфоры
 
-**Курс / Course:** Квантово-химические методы описания свойств молекулярных и кристаллических систем  
-**Проект / Project:** 10. ЯМР-спектр органической молекулы: химические сдвиги 1H и 13C и отнесение сигналов  
-**Молекула / Molecule:** камфора, C10H16O, 11 тяжелых атомов, один конформер  
+**Курс / Course:** Квантово-химические методы описания свойств молекулярных и кристаллических систем
+**Проект / Project:** 10. ЯМР-спектр органической молекулы: химические сдвиги 1H и 13C и отнесение сигналов
+**Молекула / Molecule:** камфора, C10H16O, 11 тяжелых атомов, один конформер
 **Преподаватель / Instructor:** Собалев Сергей Александрович
 
 **Участники / Participants:**
@@ -10,9 +10,9 @@
 - Цуй Чжихао (崔智豪) — maintainer, этапы 0, 1 и 3
 - Лю Исян (刘译翔) — этапы 2A, 2B, 2C
 
-**Репозиторий / 仓库:** <https://github.com/cuiz12031-bot/quantumchem-camphor-nmr>  
-**Владелец / 所有者:** Цуй Чжихао (崔智豪), полный контроль / full control  
-**Доступ / 访问:** Public; visitors have read-only access; Liu Yixiang is not a collaborator  
+**Репозиторий / 仓库:** <https://github.com/cuiz12031-bot/quantumchem-camphor-nmr>
+**Владелец / 所有者:** Цуй Чжихао (崔智豪), полный контроль / full control
+**Доступ / 访问:** Public; visitors have read-only access; Liu Yixiang is not a collaborator
 **Приём работ / 工作提交邮箱:** <cuiz12031@gmail.com>
 
 ## Вопрос проекта / 项目问题
@@ -20,6 +20,31 @@
 С какой точностью DFT предсказывает химические сдвиги 1H и 13C и можно ли по расчету однозначно отнести сигналы экспериментального спектра?
 
 DFT 对 1H 和 13C 化学位移的预测精度如何，能否根据计算唯一地归属实验谱峰？
+
+## Требования курса / 课程要求
+
+Source: `Проекты_пошаговые_планы.pdf`, Part 1 and Topic 10.
+
+- Final report: 6–10 pages, PDF; sections for the question, Computational
+  details, convergence check, results, comparison/discussion, conclusions,
+  contribution statement, and an appendix with inputs and scripts.
+- Intermediate report: 1–2 pages after the first three steps and the first main
+  result; include the convergence table, the first result, remaining work, and a
+  time estimate.
+- Defense: 7–8 minutes, 6–8 slides; both participants answer questions.
+- Topic-specific content: numbered structure; atom–σ–δcalc–δexp–deviation tables
+  for 1H and 13C; calculated-vs-experimental plot with a fit; method/basis–MAE
+  table; solvent comparison; final assignment with reasons for ambiguous signals.
+
+来源：`Проекты_пошаговые_планы.pdf` 第一部分与主题 10。
+
+- 最终报告：6–10 页，PDF；含问题、计算方法、收敛性检验、结果、对比与讨论、结论、
+  贡献声明，以及输入文件和脚本附录。
+- 中间报告：1–2 页，完成前 3 步并得到第一个主结果后提交；含收敛表、第一个结果、
+  剩余工作和耗时估计。
+- 答辩：7–8 分钟，6–8 张幻灯片；两人都要回答问题。
+- 主题必含内容：带编号的结构；1H 和 13C 的“原子–σ–δcalc–δexp–偏差”表；
+  计算-实验对比图与拟合；方法/基组–MAE 表；溶剂比较；最终归属及争议信号的理由。
 
 ## Назначение репозитория / 仓库用途
 
@@ -101,9 +126,24 @@ Codex 或崔智豪代做，仍由其本人完成并通过邮件提交到 `cuiz12
 
 ## Текущий статус / 当前状态
 
-Stage 0 documents are created. Liu Yixiang's confirmation of the Stage 0 documents is pending. Stage 1 has not started.
+At the Stage 0 audit on 2026-11-29, all 52 local project files matched the
+remote `main` tree (commit `0ee6f29`, 2026-11-26). This status update adds
+`00_admin/stage0_status.md` and revises the administrative documents; after
+these changes are uploaded, local and remote should match again.
 
-阶段 0 文件已建立，等待刘译翔确认；阶段 1 尚未开始。
+Owner-side Stage 0 work is complete. External confirmations remain pending:
+Liu Yixiang's written confirmation that he has read the Stage 0 documents, his
+fixed sender email address, and the instructor's confirmation of the report
+language and exact template. Stage 1 has not started.
+
+2026-11-29 阶段 0 审计时，本地 52 个项目文件与远端 `main`（提交 `0ee6f29`，
+2026-11-26）逐文件哈希一致。本次状态更新新增 `00_admin/stage0_status.md` 并修订
+管理文档；上传后本地与远端应再次一致。
+
+阶段 0 中由崔智豪负责的仓库与文件工作已完成。仍需外部确认：刘译翔书面确认已阅读
+阶段 0 文件、其固定发件邮箱，以及老师对报告语言和具体模板的确认。阶段 1 尚未开始。
+
+Detailed evidence / 详细证据: `00_admin/stage0_status.md`.
 
 ## Основные файлы / 主要文件
 
@@ -111,6 +151,7 @@ Stage 0 documents are created. Liu Yixiang's confirmation of the Stage 0 documen
 - `00_admin/project_charter.md` — project scope and division
 - `00_admin/method_baseline.md` — calculation settings
 - `00_admin/contribution_log.md` — contribution and evidence log
+- `00_admin/stage0_status.md` — Stage 0 checklist, verified facts, and pending items
 - `00_admin/github_owner_checklist.md` — GitHub setup and access control
 - `submissions/liu/README.md` — email submission rules
 

@@ -4,6 +4,10 @@
 不要把仓库的 Write 权限、GitHub 密码、个人访问令牌（PAT）或 SSH 私钥交给
 刘译翔。
 
+**当前状态（2026-11-29）：** 初次发布已完成；仓库公开；本地 52 个项目文件与
+远端 `main`（提交 `0ee6f29`）哈希一致；`.gitattributes` 与 `.gitignore` 已上传。
+以下“第一次发布”保留为历史记录。
+
 ## 第一次发布
 
 1. 用 Edge 或 Chrome 打开
@@ -16,7 +20,8 @@
    `C:\Users\Cui Zhihao\QuantumChem\github\QuantumChem`
 6. 只选择该文件夹内部的内容，不要选择上一层
    `C:\Users\Cui Zhihao\QuantumChem`，也不要上传隐藏的 `.git` 文件夹。
-7. 把八个目录和六个根目录文件拖进浏览器，确认 GitHub 显示 52 个文件。
+7. 把八个目录和六个根目录文件拖进浏览器，确认 GitHub 显示 52 个项目文件
+   （远端另有 `_upload_placeholder.txt`，因此树中总共有 53 个 blob）。
 8. 首次提交说明填写：
    `Stage 0: add project charter, method baseline, task plan and repository scaffold`
 9. 点击 `Commit changes`。
@@ -36,6 +41,14 @@
   - 禁止强制推送；
   - 禁止删除分支；
   - 如界面允许，要求通过拉取请求后再合并。
+
+## 仍需在网页确认（需要登录）
+
+以下项目无法通过公开 API 验证，必须在登录后的 GitHub 设置中人工确认：
+
+- `Settings → Collaborators`：没有刘译翔，也没有其他协作者。
+- `Settings → Rules` 或 `Settings → Branches`：`main` 已禁止强制推送和删除。
+- 无痕窗口：未登录访客只能查看和下载，不能修改。
 
 ## 日常更新
 
