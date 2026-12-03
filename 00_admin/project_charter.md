@@ -157,6 +157,9 @@ pending and the owner decides whether to proceed.
   `cuiz12031@gmail.com`.
 - Instructor confirmation of the report language and exact template; the course
   sheet already fixes the structure and page limits.
+- `main` branch protection is not enabled; decide whether to enable
+  no-force-push/no-deletion protection. The collaborator check already shows
+  only the owner, with no outside collaborators or pending invitations.
 - Verify that natural (1R,4R)-(+)-camphor matches the SDBS record and solvent
   used in Stage 2A.
 - Decide whether to reissue the Word task plan with section 3.1 rewritten as a

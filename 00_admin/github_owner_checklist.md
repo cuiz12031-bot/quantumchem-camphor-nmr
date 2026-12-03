@@ -42,13 +42,13 @@
   - 禁止删除分支；
   - 如界面允许，要求通过拉取请求后再合并。
 
-## 仍需在网页确认（需要登录）
+## 当前核对结果
 
-以下项目无法通过公开 API 验证，必须在登录后的 GitHub 设置中人工确认：
-
-- `Settings → Collaborators`：没有刘译翔，也没有其他协作者。
-- `Settings → Rules` 或 `Settings → Branches`：`main` 已禁止强制推送和删除。
-- 无痕窗口：未登录访客只能查看和下载，不能修改。
+- `Settings → Collaborators`：已通过 GitHub API 核对，只有所有者
+  `cuiz12031-bot`；没有刘译翔，没有外部协作者，也没有待接受的邀请。
+- `Settings → Rules` 或 `Settings → Branches`：分支保护 API 返回 404，
+  `main` 目前没有禁止强制推送或删除；是否开启由所有者决定。
+- 无痕窗口：建议再手动确认未登录访客只能查看和下载，不能修改。
 
 ## 日常更新
 
