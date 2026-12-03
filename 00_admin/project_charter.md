@@ -26,7 +26,7 @@
 | Item | Value |
 |---|---|
 | Course project sheet | `Проекты_пошаговые_планы.pdf`, 7 pages, Part 1 and Topic 10 |
-| Task plan sent to the group | `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx`, v1.0, SHA-256 `64E86A4D61B5C53F7E16EF921FF1C76C81A76B00C28BE6E6AF18885D79826CE6` |
+| Task plan for the group | `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx`, v1.1 (2026-12-03); only section 3.1 wording corrected, task shares unchanged; resend pending; SHA-256 `4701DD1D3A1668B836284BEBA197676E8074C75C899E9EA4A74A995D34CC919B` |
 | Repository | <https://github.com/cuiz12031-bot/quantumchem-camphor-nmr> |
 | Supersession rule | If this charter conflicts with the course sheet, the course sheet prevails |
 
@@ -132,12 +132,14 @@ External confirmations, which are not owner deliverables:
 - the instructor confirms the report language and exact template (the course
   sheet already fixes the structure and page limits).
 
-As of 2026-11-29, the owner-side work is complete; the external confirmations
-are pending. If a confirmation is missing, `contribution_log.md` records it as
-pending and the owner decides whether to proceed.
+As of 2026-12-03, the owner-side file work is complete; the corrected task plan
+v1.1 still has to be resent, and the external confirmations are pending. If a
+confirmation is missing, `contribution_log.md` records it as pending and the
+owner decides whether to proceed.
 
-截至 2026-11-29，崔智豪负责的阶段 0 文件与仓库工作已完成，外部确认仍待完成。
-缺少确认时，在 `contribution_log.md` 中记为 pending，由崔智豪决定是否继续。
+截至 2026-12-03，崔智豪负责的阶段 0 文件与仓库工作已完成；任务清单 v1.1 仍需
+重新发送，外部确认仍待完成。缺少确认时，在 `contribution_log.md` 中记为 pending，
+由崔智豪决定是否继续。
 
 ## Stage 0 evidence / Доказательства этапа 0
 
@@ -147,8 +149,8 @@ pending and the owner decides whether to proceed.
   remains in history.
 - Course sheet SHA-256:
   `002E5F092E447654464E38F96DD8EC7C83D3FE67494BAF0868755226F9F14E7B`.
-- Task plan SHA-256:
-  `64E86A4D61B5C53F7E16EF921FF1C76C81A76B00C28BE6E6AF18885D79826CE6`.
+- Task plan SHA-256 (v1.1):
+  `4701DD1D3A1668B836284BEBA197676E8074C75C899E9EA4A74A995D34CC919B`.
 
 ## Open items / Открытые вопросы
 
@@ -160,8 +162,8 @@ pending and the owner decides whether to proceed.
 - `main` branch protection is enabled: force pushes and deletion are blocked,
   while the owner can still upload normally. The collaborator check shows only
   the owner, with no outside collaborators or pending invitations.
+- The corrected task plan v1.1 is prepared and stored in the repository; it
+  still has to be resent to Liu Yixiang and the instructor.
 - Verify that natural (1R,4R)-(+)-camphor matches the SDBS record and solvent
   used in Stage 2A.
-- Decide whether to reissue the Word task plan with section 3.1 rewritten as a
-  pre-calculation checklist rather than a statement of completed checks.
 - Confirm the exact SDBS record and spectrometer frequency in Stage 2A.

@@ -127,28 +127,35 @@ Codex 或崔智豪代做，仍由其本人完成并通过邮件提交到 `cuiz12
 ## Текущий статус / 当前状态
 
 Stage 0 was audited on 2026-11-29 and synchronized to GitHub `main` on
-2026-12-03. Commit `972a74d` contains the audit and administrative updates; a
-follow-up commit records the final file hashes. The repository is public, and
-visitors have read-only access. Local and remote trees match at the latest
-`main`.
+2026-12-03. The administrative update for Word task plan v1.1 was also uploaded
+on 2026-12-03; Git history records the exact commit hashes. The repository is
+public, and visitors have read-only access. Local and remote trees match at the
+latest `main`.
 
-Owner-side Stage 0 work is complete. External confirmations remain pending:
+Owner-side Stage 0 file work is complete; the corrected Word file still has to
+be resent. External confirmations remain pending:
 Liu Yixiang's written confirmation that he has read the Stage 0 documents, his
 fixed sender email address, and the instructor's confirmation of the report
-language and exact template. Stage 1 has not started.
+language and exact template. The corrected task plan v1.1 changes only the
+wording of section 3.1 and leaves task ownership and the 30% / 50% / 20% shares
+unchanged. It still has to be resent to Liu Yixiang and the instructor. Stage 1
+has not started.
 
-2026-11-29 完成阶段 0 审计，2026-12-03 已同步到 GitHub `main`。提交 `972a74d`
-包含审计和管理文档更新，随后一个提交记录最终文件哈希。仓库公开，访客只读；
-本地与远端在最新 `main` 上逐文件一致。
+2026-11-29 完成阶段 0 审计，2026-12-03 已同步到 GitHub `main`。Word 任务清单
+v1.1 的管理文档更新也已在 2026-12-03 上传；具体提交哈希见 Git 历史。仓库公开，
+访客只读；本地与远端在最新 `main` 上逐文件一致。
 
 阶段 0 中由崔智豪负责的仓库与文件工作已完成。仍需外部确认：刘译翔书面确认已阅读
-阶段 0 文件、其固定发件邮箱，以及老师对报告语言和具体模板的确认。阶段 1 尚未开始。
+阶段 0 文件、其固定发件邮箱，以及老师对报告语言和具体模板的确认。任务清单 v1.1
+仅修正第 3.1 节措辞，任务分工和 30% / 50% / 20% 比例不变；该版本仍需重新发送给
+刘译翔和老师。阶段 1 尚未开始。
 
 Detailed evidence / 详细证据: `00_admin/stage0_status.md`.
 
 ## Основные файлы / 主要文件
 
-- `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` — bilingual task plan
+- `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` — bilingual task plan, v1.1
+  (2026-12-03); only section 3.1 wording corrected, task shares unchanged
 - `00_admin/project_charter.md` — project scope and division
 - `00_admin/method_baseline.md` — calculation settings
 - `00_admin/contribution_log.md` — contribution and evidence log

@@ -1,6 +1,6 @@
 # Contribution Log / Журнал вклада
 
-**Last updated / Обновлено:** 2026-11-29
+**Last updated / Обновлено:** 2026-12-03
 **Owner / Владелец:** Cui Zhihao (Цуй Чжихао)
 
 Update this file after every stage. The owner and evidence columns must match the
@@ -46,6 +46,12 @@ files actually submitted. Do not reconstruct the table from memory at the end.
 | 4 | 4.1 | Liu reviews final draft | Liu Yixiang | — | `06_defense/review_comments.md` | Not started | Email or repository |
 | 4 | 4.2 | Final QA and submission | Both | — | Submission package | Not started | — |
 
+## Document revisions / Версии документов
+
+| Date | Document | Version | Change | Status | Evidence |
+|---|---|---|---|---|---|
+| 2026-12-03 | `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` | 1.1 | Section 3.1 rewritten from completed-check statements into required pre-calculation checks; a note states that task ownership and the 30% / 50% / 20% shares are unchanged | Prepared and uploaded to GitHub; resend to Liu Yixiang and the instructor pending | SHA-256 `4701DD1D3A1668B836284BEBA197676E8074C75C899E9EA4A74A995D34CC919B` |
+
 ## Stage 0 external confirmations / Внешние подтверждения этапа 0
 
 This table is separate from task status. Use `Recorded` only when a concrete
@@ -57,6 +63,7 @@ record exists; otherwise keep `Pending`.
 | Liu Yixiang's fixed sender email address | Liu Yixiang | Pending | Written confirmation; record in `submissions/liu/` |
 | Instructor confirms report language and exact template | Cui Zhihao | Pending | Course sheet fixes structure and page limits; language/template not yet recorded |
 | Instructor's grading principle: actual contribution | Cui Zhihao | Recorded (owner) | Owner record, 2026-11-29; no written confirmation in this repository |
+| Corrected task plan v1.1 resent to Liu Yixiang and the instructor | Cui Zhihao | Pending | Word v1.1 prepared and stored; no resend record yet |
 
 ## Email submission evidence
 

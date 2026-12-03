@@ -6,13 +6,14 @@ This folder is already prepared as a clean repository. Upload only
 that must not enter Git.
 
 **Current state / 当前状态:** Initial publication was completed on 2026-11-26.
-The Stage 0 audit and administrative updates were synchronized on 2026-12-03 in
-commit `972a74d`. The repository is public and contains the project scaffold.
-The instructions below are kept as a record and for later updates.
+The Stage 0 audit, administrative updates, and Word task plan v1.1 were
+synchronized on 2026-12-03; Git history records the exact commits. The
+repository is public and contains the project scaffold. The instructions below
+are kept as a record and for later updates.
 
-**当前状态：** 初次发布已于 2026-11-26 完成；阶段 0 审计和管理文档更新已于
-2026-12-03 同步到提交 `972a74d`。仓库公开并包含项目骨架。以下步骤保留作为记录
-和后续更新说明。
+**当前状态：** 初次发布已于 2026-11-26 完成；阶段 0 审计、管理文档更新和
+Word 任务清单 v1.1 已于 2026-12-03 同步；具体提交见 Git 历史。仓库公开并包含
+项目骨架。以下步骤保留作为记录和后续更新说明。
 
 ## Option A: pure web browser, no software
 

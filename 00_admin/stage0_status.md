@@ -1,11 +1,11 @@
 # Stage 0 Status / Статус этапа 0
 
-**Status / Статус:** owner-side work complete; remote synchronized; external confirmations pending
-**Audit / Проверка:** 2026-11-29, rechecked 2026-12-03
+**Status / Статус:** owner-side file work complete; remote synchronized; task plan v1.1 prepared; resend and external confirmations pending
+**Audit / Проверка:** 2026-11-29, rechecked and updated 2026-12-03
 **Owner / Владелец:** Cui Zhihao (Цуй Чжихао)
 **Repository / Репозиторий:** <https://github.com/cuiz12031-bot/quantumchem-camphor-nmr>
 **Branch / Ветка:** `main`
-**Remote synchronization / Синхронизация:** `main`, 2026-12-03; audit commit `972a74d`, followed by a hash-correction commit
+**Remote synchronization / Синхронизация:** `main`, 2026-12-03; audit commit `972a74d`, followed by documentation/hash commits, including Word task plan v1.1
 
 This file separates three different things: what exists locally, what has been
 published to GitHub, and what still needs another person's confirmation. Do not
@@ -19,7 +19,7 @@ merge these categories.
 | ID | Task | Owner | Local status | Evidence / remaining |
 |---|---|---|---|---|
 | 0.1 | Confirm project, molecule, report format, grading principle | Cui Zhihao | Owner complete | Topic 10 and camphor confirmed with the instructor (owner record, 2026-11-29); grading by actual contribution recorded; course sheet fixes 6–10 pages, 1–2-page intermediate report, 7–8-minute defense; report language and exact template still pending |
-| 0.2 | Create repository structure, templates, and naming rules | Cui Zhihao | Owner complete | Public repository exists; 53 local project files after this audit; eight folders and templates present; naming rules in `README.md` and the task plan |
+| 0.2 | Create repository structure, templates, and naming rules | Cui Zhihao | Owner complete | Public repository exists; 54 tracked project files after this audit; eight folders and templates present; naming rules in `README.md` and the task plan |
 | 0.3 | Write method baseline | Cui Zhihao | Owner complete | `00_admin/method_baseline.md`; ORCA 6.1.1, ASE 3.29.0, Python 3.12.14, NumPy 2.5.5, SciPy 1.18.1 verified; Liu review pending |
 | 0.4 | Create contribution log | Cui Zhihao | Owner complete | `00_admin/contribution_log.md`; Stage 0 rows and external-confirmation table added |
 
@@ -36,18 +36,21 @@ merge these categories.
 - `main` branch protection is enabled: force pushes and branch deletion are
   blocked; administrators are not forced to use pull requests, so the owner can
   still upload normally.
-- The bilingual task plan is prepared and stored in
-  `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx`.
+- The bilingual task plan v1.1 (2026-12-03) is prepared and stored in
+  `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx`. It corrects only the wording of
+  section 3.1, turning completed-check statements into required pre-calculation
+  checks. A note in the document states that task ownership and the
+  30% / 50% / 20% shares are unchanged. The corrected file has not yet been
+  resent to Liu Yixiang or the instructor.
 - The course requirements for the report, intermediate report, defense, and
   Topic 10 content are recorded in `README.md` and `project_charter.md`.
 - The method baseline is fixed for Stage 1, with verified software versions and
   a change-control rule.
 - The contribution log records Stage 0 ownership, deliverables, and the
   distinction between owner work and external confirmation.
-- The eight revised administrative files and this status file were uploaded to
-  GitHub in commit `972a74d` on 2026-12-03; a follow-up commit records the final
-  file hashes. Local and remote trees match at the latest `main`; the earlier
-  remote commit `0ee6f29` remains in history.
+- The administrative files and Word task plan v1.1 were uploaded to GitHub on
+  2026-12-03; Git history records the exact commit hashes. Local and remote
+  trees match at the latest `main` after that update.
 
 ## 3. What remains / Что ещё не сделано
 
@@ -66,13 +69,16 @@ remains: open the repository in a private window and confirm that a visitor can
 view and download but cannot edit. GitHub's public-repository permission model
 already makes visitor access read-only.
 
-### 3.3 A wording issue in the Word task plan
+### 3.3 Task plan v1.1 is prepared; resend pending
 
-Section 3.1 of the Word task plan currently says that the structure, numbering,
-and ORCA/ASE test have already been confirmed. They have not. The section reads
-like a pre-calculation checklist but is written as a statement of completed
-checks. Decide whether to reissue the Word file with those lines rewritten as
-required checks.
+Section 3.1 of the Word task plan previously described pre-calculation checks
+as if they had already been completed. This is corrected in v1.1: the structure,
+stereochemistry, and atom numbering must be confirmed before calculations, and
+the ORCA/ASE test calculation must be completed and timed before production
+calculations. A gray note records that only the section 3.1 wording changed;
+task ownership and the 30% / 50% / 20% shares are unchanged. The corrected file
+is stored in the repository, but it has not yet been resent to Liu Yixiang or
+the instructor.
 
 ### 3.4 Stage 1 has not started
 
@@ -99,23 +105,23 @@ after the 2026-12-03 status update.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
-| `README.md` | 11487 | `1CC7973A3E38E705AEA13043CB62D4D537B34C71F4FF8A1F2FDB9492999647D2` |
-| `00_admin/project_charter.md` | 8521 | `82FB01871BB76ABBBDB0C471FEB4FD2A66D1537B42B87C506B2849F18E42AECB` |
+| `README.md` | 11989 | `49C12ADFD4FF22F1C8BA9777319F0D10884BAEFA81B332B0EF8C0DBDE0C83679` |
+| `00_admin/project_charter.md` | 8698 | `BF292F9FF912E932262A487ACBB3824D5691BA2D50D5DD2E306F5CBA34D34EFD` |
 | `00_admin/method_baseline.md` | 5026 | `AD450176D34C058D4045BD57F1E745D7FDDE29AA90683FA417AD8406C88B66BF` |
-| `00_admin/contribution_log.md` | 5399 | `92A5C737A19D7BE350ACEF14709438389AB4E6821E50086D368919C7349C7F3B` |
-| `00_admin/README.md` | 947 | `9CBD87873DECEB5681A5B49FA16C02DD15F7001B28BAF55F1E6CBB2ABB7AB44C` |
-| `00_admin/github_owner_checklist.md` | 3855 | `AFA1F6CCCD1F9BB4878F3FA587F316D39B5271A24FDE758C067096D71DE92957` |
-| `HOW_TO_UPLOAD.md` | 4912 | `EA3F9635AD0E2D1EFBC69574EED88C397C6BB7E2878ECA70E895C209E8EE0E88` |
+| `00_admin/contribution_log.md` | 6092 | `5D0EAD459A60C57CBB4625BD54B3B201726BC075E7785A35CED07D0153996634` |
+| `00_admin/README.md` | 1024 | `DB9421CE2FB64734BD2A24AF211C9BEC18075ECD70CB382218082A71AD56ABCB` |
+| `00_admin/github_owner_checklist.md` | 3870 | `E5B51D413383025764A9F8D5210EE4A4C77E4B45E6A5F2FF554F141F90A05743` |
+| `HOW_TO_UPLOAD.md` | 4990 | `A5D5EEFBF2AE5E7E27C8CE39E582BC77BE499170CBF92F234A6308F097F7CC9A` |
 | `submissions/liu/README.md` | 1347 | `5AFA1146DDD1F5DD476237354BA49C551179D09BEC6ED4D7B60875B6D9A6B379` |
-| `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` | 78561 | `64E86A4D61B5C53F7E16EF921FF1C76C81A76B00C28BE6E6AF18885D79826CE6` |
+| `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` | 57719 | `4701DD1D3A1668B836284BEBA197676E8074C75C899E9EA4A74A995D34CC919B` |
 | Course sheet `Проекты_пошаговые_планы.pdf` (outside repo) | 202942 | `002E5F092E447654464E38F96DD8EC7C83D3FE67494BAF0868755226F9F14E7B` |
 
-## 6. Pending owner decisions / Решения владельца
+## 6. Pending actions and decisions / Ожидаемые действия и решения
 
-1. Optionally run the private-window read-only check.
-2. Obtain Liu Yixiang's written confirmation and fixed sender email address.
-3. Confirm the report language and exact template with the instructor.
-4. Decide whether to reissue the Word task plan with section 3.1 rewritten.
+1. Resend the corrected task plan v1.1 to Liu Yixiang and the instructor.
+2. Optionally run the private-window read-only check.
+3. Obtain Liu Yixiang's written confirmation and fixed sender email address.
+4. Confirm the report language and exact template with the instructor.
 5. Confirm that natural (1R,4R)-(+)-camphor matches the SDBS record and solvent
    used in Stage 2A.
 6. Start Stage 1 after the above items that affect the handover are settled.

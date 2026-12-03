@@ -4,7 +4,8 @@ Administrative documents for the camphor NMR project.
 
 ## Contents
 
-- `Camphor_NMR_Task_Plan_CN_RU.docx` — bilingual task plan sent to the group.
+- `Camphor_NMR_Task_Plan_CN_RU.docx` — bilingual task plan v1.1 (2026-12-03);
+  only section 3.1 wording corrected, task shares unchanged; resend pending.
 - `project_charter.md` — project scope, research question, deliverables, and division.
 - `method_baseline.md` — fixed calculation settings and change-control rules.
 - `contribution_log.md` — task ownership, deliverables, status, and evidence.
