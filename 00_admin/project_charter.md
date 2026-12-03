@@ -142,8 +142,9 @@ pending and the owner decides whether to proceed.
 ## Stage 0 evidence / Доказательства этапа 0
 
 - `00_admin/stage0_status.md` — verified facts, file hashes, and pending items.
-- GitHub `main` commit `0ee6f29` (2026-11-26) — public repository state at the
-  audit.
+- GitHub `main` commit `972a74d` (2026-12-03) — public repository state after
+  the Stage 0 synchronization; the earlier commit `0ee6f29` (2026-11-26)
+  remains in history.
 - Course sheet SHA-256:
   `002E5F092E447654464E38F96DD8EC7C83D3FE67494BAF0868755226F9F14E7B`.
 - Task plan SHA-256:

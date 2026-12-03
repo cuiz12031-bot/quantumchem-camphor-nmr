@@ -126,19 +126,20 @@ Codex 或崔智豪代做，仍由其本人完成并通过邮件提交到 `cuiz12
 
 ## Текущий статус / 当前状态
 
-At the Stage 0 audit on 2026-11-29, all 52 local project files matched the
-remote `main` tree (commit `0ee6f29`, 2026-11-26). This status update adds
-`00_admin/stage0_status.md` and revises the administrative documents; after
-these changes are uploaded, local and remote should match again.
+Stage 0 was audited on 2026-11-29 and synchronized to GitHub `main` on
+2026-12-03. Commit `972a74d` contains the audit and administrative updates; a
+follow-up commit records the final file hashes. The repository is public, and
+visitors have read-only access. Local and remote trees match at the latest
+`main`.
 
 Owner-side Stage 0 work is complete. External confirmations remain pending:
 Liu Yixiang's written confirmation that he has read the Stage 0 documents, his
 fixed sender email address, and the instructor's confirmation of the report
 language and exact template. Stage 1 has not started.
 
-2026-11-29 阶段 0 审计时，本地 52 个项目文件与远端 `main`（提交 `0ee6f29`，
-2026-11-26）逐文件哈希一致。本次状态更新新增 `00_admin/stage0_status.md` 并修订
-管理文档；上传后本地与远端应再次一致。
+2026-11-29 完成阶段 0 审计，2026-12-03 已同步到 GitHub `main`。提交 `972a74d`
+包含审计和管理文档更新，随后一个提交记录最终文件哈希。仓库公开，访客只读；
+本地与远端在最新 `main` 上逐文件一致。
 
 阶段 0 中由崔智豪负责的仓库与文件工作已完成。仍需外部确认：刘译翔书面确认已阅读
 阶段 0 文件、其固定发件邮箱，以及老师对报告语言和具体模板的确认。阶段 1 尚未开始。
