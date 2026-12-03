@@ -1,6 +1,6 @@
 # Project Charter / Паспорт проекта
 
-**Status:** v1.1 — owner-side Stage 0 record complete; external confirmations pending
+**Status:** v1.2 — owner-side Stage 0 record complete; external confirmations pending
 **Prepared / updated:** 2026-11-29
 **Owner / maintainer:** Cui Zhihao (Цуй Чжихао)
 **Project:** 10. NMR spectrum of an organic molecule: 1H and 13C chemical shifts and signal assignment
@@ -26,7 +26,7 @@
 | Item | Value |
 |---|---|
 | Course project sheet | `Проекты_пошаговые_планы.pdf`, 7 pages, Part 1 and Topic 10 |
-| Task plan for the group | `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx`, v1.1 (2026-12-03); only section 3.1 wording corrected, task shares unchanged; resend pending; SHA-256 `4701DD1D3A1668B836284BEBA197676E8074C75C899E9EA4A74A995D34CC919B` |
+| Task plan for the group | `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx`, v1.2 (2026-12-04); Russian aligned with Chinese, Liu checks and comments only; task shares unchanged; resend pending; SHA-256 `982068AC9DC265F369342BF3F4299BBE0461F0F0D796F3B6247DCEBF15230BAC` |
 | Repository | <https://github.com/cuiz12031-bot/quantumchem-camphor-nmr> |
 | Supersession rule | If this charter conflicts with the course sheet, the course sheet prevails |
 
@@ -132,12 +132,12 @@ External confirmations, which are not owner deliverables:
 - the instructor confirms the report language and exact template (the course
   sheet already fixes the structure and page limits).
 
-As of 2026-12-03, the owner-side file work is complete; the corrected task plan
-v1.1 still has to be resent, and the external confirmations are pending. If a
+As of 2026-12-04, the owner-side file work is complete; the corrected task plan
+v1.2 still has to be resent, and the external confirmations are pending. If a
 confirmation is missing, `contribution_log.md` records it as pending and the
 owner decides whether to proceed.
 
-截至 2026-12-03，崔智豪负责的阶段 0 文件与仓库工作已完成；任务清单 v1.1 仍需
+截至 2026-12-04，崔智豪负责的阶段 0 文件与仓库工作已完成；任务清单 v1.2 仍需
 重新发送，外部确认仍待完成。缺少确认时，在 `contribution_log.md` 中记为 pending，
 由崔智豪决定是否继续。
 
@@ -149,8 +149,8 @@ owner decides whether to proceed.
   remains in history.
 - Course sheet SHA-256:
   `002E5F092E447654464E38F96DD8EC7C83D3FE67494BAF0868755226F9F14E7B`.
-- Task plan SHA-256 (v1.1):
-  `4701DD1D3A1668B836284BEBA197676E8074C75C899E9EA4A74A995D34CC919B`.
+- Task plan SHA-256 (v1.2):
+  `982068AC9DC265F369342BF3F4299BBE0461F0F0D796F3B6247DCEBF15230BAC`.
 
 ## Open items / Открытые вопросы
 
@@ -162,7 +162,7 @@ owner decides whether to proceed.
 - `main` branch protection is enabled: force pushes and deletion are blocked,
   while the owner can still upload normally. The collaborator check shows only
   the owner, with no outside collaborators or pending invitations.
-- The corrected task plan v1.1 is prepared and stored in the repository; it
+- The corrected task plan v1.2 is prepared and stored in the repository; it
   still has to be resent to Liu Yixiang and the instructor.
 - Verify that natural (1R,4R)-(+)-camphor matches the SDBS record and solvent
   used in Stage 2A.
