@@ -1,11 +1,11 @@
 # Stage 0 Status / Статус этапа 0
 
-**Status / Статус:** owner-side file work complete; remote synchronized; task plan v1.2 prepared; resend and external confirmations pending
+**Status / Статус:** owner-side file work complete; remote synchronized; task plan v1.3 prepared; resend and external confirmations pending
 **Audit / Проверка:** 2026-11-29, rechecked and updated 2026-12-04
 **Owner / Владелец:** Cui Zhihao (Цуй Чжихао)
 **Repository / Репозиторий:** <https://github.com/cuiz12031-bot/quantumchem-camphor-nmr>
 **Branch / Ветка:** `main`
-**Remote synchronization / Синхронизация:** `main`, 2026-12-04; audit commit `972a74d`, followed by documentation/hash commits, including Word task plan v1.2
+**Remote synchronization / Синхронизация:** `main`, 2026-12-04; audit commit `972a74d`, followed by documentation/hash commits, including Word task plan v1.3
 
 This file separates three different things: what exists locally, what has been
 published to GitHub, and what still needs another person's confirmation. Do not
@@ -36,20 +36,21 @@ merge these categories.
 - `main` branch protection is enabled: force pushes and branch deletion are
   blocked; administrators are not forced to use pull requests, so the owner can
   still upload normally.
-- The bilingual task plan v1.2 (2026-12-04) is prepared and stored in
+- The bilingual task plan v1.3 (2026-12-04) is prepared and stored in
   `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx`. It keeps the corrected section
   3.1 pre-calculation checks and aligns the Russian collaboration wording with
-  the Chinese text. It makes clear that Liu Yixiang checks the draft and gives
-  comments only; he does not review or approve it. Task ownership and the
-  30% / 50% / 20% shares are unchanged. The corrected file has not yet been
-  resent to Liu Yixiang or the instructor.
+  the Chinese text. Task 2B.4 is marked as a conditional task, with the full
+  low-resource fallback rule on a notes page at the end. It makes clear that
+  Liu Yixiang checks the draft and gives comments only; he does not review or
+  approve it. Task ownership and the 30% / 50% / 20% shares are unchanged. The
+  corrected file has not yet been resent to Liu Yixiang or the instructor.
 - The course requirements for the report, intermediate report, defense, and
   Topic 10 content are recorded in `README.md` and `project_charter.md`.
 - The method baseline is fixed for Stage 1, with verified software versions and
   a change-control rule.
 - The contribution log records Stage 0 ownership, deliverables, and the
   distinction between owner work and external confirmation.
-- The administrative files and Word task plan v1.2 were uploaded to GitHub on
+- The administrative files and Word task plan v1.3 were uploaded to GitHub on
   2026-12-04; Git history records the exact commit hashes. Local and remote
   trees match at the latest `main` after that update.
 
@@ -70,18 +71,21 @@ remains: open the repository in a private window and confirm that a visitor can
 view and download but cannot edit. GitHub's public-repository permission model
 already makes visitor access read-only.
 
-### 3.3 Task plan v1.2 is prepared; resend pending
+### 3.3 Task plan v1.3 is prepared; resend pending
 
 Section 3.1 of the Word task plan previously described pre-calculation checks
-as if they had already been completed. This remains corrected in v1.2: the
+as if they had already been completed. This remains corrected in v1.3: the
 structure, stereochemistry, and atom numbering must be confirmed before
 calculations, and the ORCA/ASE test calculation must be completed and timed
-before production calculations. v1.2 also aligns the Russian text with the
-Chinese collaboration rules and makes clear that Liu Yixiang only checks the
-draft and gives comments; he does not have review or approval authority. Task
-ownership and the 30% / 50% / 20% shares are unchanged. The corrected file is
-stored in the repository, but it has not yet been resent to Liu Yixiang or the
-instructor.
+before production calculations. v1.3 also marks 2B.4 as a conditional task and
+adds a notes page with the low-resource fallback rule: if 2B.1-2B.3 cannot be
+completed with def2-TZVP, the calculations in the same comparison group must be
+switched together to def2-SVP and documented in `02_calcs/README.md`. The
+Russian text is aligned with the Chinese collaboration rules, and Liu Yixiang
+only checks the draft and gives comments; he does not have review or approval
+authority. Task ownership and the 30% / 50% / 20% shares are unchanged. The
+corrected file is stored in the repository, but it has not yet been resent to
+Liu Yixiang or the instructor.
 
 ### 3.4 Stage 1 has not started
 
@@ -108,20 +112,20 @@ after the 2026-12-04 status update.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
-| `README.md` | 12217 | `6B209784097EED03A1B8AAE18455D0DA61121CC4AFECDD29DDA7F577AAEB9D30` |
-| `00_admin/project_charter.md` | 8722 | `5FC485D3DB66B6F57895BBCCF94ED37FB17D1CD0FE2DDFB3535D157F927F73E7` |
+| `README.md` | 12419 | `D99B78F2C9DE35BFAE999C4F294AA8850E4F64F18F774145489FD26C270CCFD0` |
+| `00_admin/project_charter.md` | 8765 | `308D1F10A73F578FD5B81E059EA375BB61CEDBE31641037A5BBB7A4BDC8D301D` |
 | `00_admin/method_baseline.md` | 5026 | `AD450176D34C058D4045BD57F1E745D7FDDE29AA90683FA417AD8406C88B66BF` |
-| `00_admin/contribution_log.md` | 6484 | `66C55971B1AFBAE74914081690BA20B3E16D73469C83EA5F83AB001D792F7AF3` |
-| `00_admin/README.md` | 1050 | `65448FDA50B30A8A73052B55FCD0022635D6FDECB7352321FE8D6B9DFAC96CEE` |
-| `00_admin/github_owner_checklist.md` | 3870 | `D9F036FF660023E496725C29BC5B5B9A31ADD252F39367558232013DAAC5DAB9` |
-| `HOW_TO_UPLOAD.md` | 4990 | `4674CD44236F24671C36BA89C4EB29DD8636CE9109B7989E09B1AC4DE5A0B1D3` |
+| `00_admin/contribution_log.md` | 6805 | `D0C94C792F0E930350098A96250C035568236CD1DED84100253D7662D61F8AAF` |
+| `00_admin/README.md` | 1063 | `4FDB9E65241DB7D3314F2D17C87CCE599B5C9E313FEAEDA32E079C1A62C99B90` |
+| `00_admin/github_owner_checklist.md` | 3870 | `75E97F3AF27B237C4CCFE18CD5CA226E10E02EF1EB8B7D86D43F14E6FFEE8CE0` |
+| `HOW_TO_UPLOAD.md` | 4990 | `D580E0A8FE6945C026DDA70632E08893786E34407FB18E9C3029E7C38E17594C` |
 | `submissions/liu/README.md` | 1347 | `5AFA1146DDD1F5DD476237354BA49C551179D09BEC6ED4D7B60875B6D9A6B379` |
-| `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` | 57942 | `982068AC9DC265F369342BF3F4299BBE0461F0F0D796F3B6247DCEBF15230BAC` |
+| `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` | 58941 | `DECB11CB40F3A4F0BA717C046E4762CA81964752A0FDEC258FD979C8F9D12696` |
 | Course sheet `Проекты_пошаговые_планы.pdf` (outside repo) | 202942 | `002E5F092E447654464E38F96DD8EC7C83D3FE67494BAF0868755226F9F14E7B` |
 
 ## 6. Pending actions and decisions / Ожидаемые действия и решения
 
-1. Resend the corrected task plan v1.2 to Liu Yixiang and the instructor.
+1. Resend the corrected task plan v1.3 to Liu Yixiang and the instructor.
 2. Optionally run the private-window read-only check.
 3. Obtain Liu Yixiang's written confirmation and fixed sender email address.
 4. Confirm the report language and exact template with the instructor.

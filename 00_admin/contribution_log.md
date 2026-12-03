@@ -51,7 +51,8 @@ files actually submitted. Do not reconstruct the table from memory at the end.
 | Date | Document | Version | Change | Status | Evidence |
 |---|---|---|---|---|---|
 | 2026-12-03 | `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` | 1.1 | Section 3.1 rewritten from completed-check statements into required pre-calculation checks; a note states that task ownership and the 30% / 50% / 20% shares are unchanged | Superseded by v1.2 before distribution; kept in Git history | SHA-256 `4701DD1D3A1668B836284BEBA197676E8074C75C899E9EA4A74A995D34CC919B` |
-| 2026-12-04 | `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` | 1.2 | Chinese collaboration wording adjusted; Russian aligned with Chinese; Liu Yixiang checks the draft and gives comments only, without review or approval authority; task shares unchanged | Prepared and uploaded to GitHub; resend to Liu Yixiang and the instructor pending | SHA-256 `982068AC9DC265F369342BF3F4299BBE0461F0F0D796F3B6247DCEBF15230BAC` |
+| 2026-12-04 | `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` | 1.2 | Chinese collaboration wording adjusted; Russian aligned with Chinese; Liu Yixiang checks the draft and gives comments only, without review or approval authority; task shares unchanged | Superseded by v1.3 before distribution; kept in Git history | SHA-256 `982068AC9DC265F369342BF3F4299BBE0461F0F0D796F3B6247DCEBF15230BAC` |
+| 2026-12-04 | `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` | 1.3 | 2B.4 marked as a conditional task; a notes page added with the low-resource fallback rule; task shares unchanged | Prepared and uploaded to GitHub; resend to Liu Yixiang and the instructor pending | SHA-256 `DECB11CB40F3A4F0BA717C046E4762CA81964752A0FDEC258FD979C8F9D12696` |
 
 ## Stage 0 external confirmations / Внешние подтверждения этапа 0
 
@@ -64,7 +65,7 @@ record exists; otherwise keep `Pending`.
 | Liu Yixiang's fixed sender email address | Liu Yixiang | Pending | Written confirmation; record in `submissions/liu/` |
 | Instructor confirms report language and exact template | Cui Zhihao | Pending | Course sheet fixes structure and page limits; language/template not yet recorded |
 | Instructor's grading principle: actual contribution | Cui Zhihao | Recorded (owner) | Owner record, 2026-11-29; no written confirmation in this repository |
-| Corrected task plan v1.2 resent to Liu Yixiang and the instructor | Cui Zhihao | Pending | Word v1.2 prepared and stored; no resend record yet |
+| Corrected task plan v1.3 resent to Liu Yixiang and the instructor | Cui Zhihao | Pending | Word v1.3 prepared and stored; no resend record yet |
 
 ## Email submission evidence
 

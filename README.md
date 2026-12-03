@@ -127,7 +127,7 @@ Codex 或崔智豪代做，仍由其本人完成并通过邮件提交到 `cuiz12
 ## Текущий статус / 当前状态
 
 Stage 0 was audited on 2026-11-29 and synchronized to GitHub `main` on
-2026-12-03. Word task plan v1.2 was prepared on 2026-12-04 and uploaded with its
+2026-12-03. Word task plan v1.3 was prepared on 2026-12-04 and uploaded with its
 administrative update; Git history records the exact commit hashes. The
 repository is public, and visitors have read-only access. Local and remote
 trees match at the latest `main`.
@@ -136,29 +136,31 @@ Owner-side Stage 0 file work is complete; the corrected Word file still has to
 be resent. External confirmations remain pending:
 Liu Yixiang's written confirmation that he has read the Stage 0 documents, his
 fixed sender email address, and the instructor's confirmation of the report
-language and exact template. The corrected task plan v1.2 aligns the Russian
-text with the Chinese text and makes clear that Liu Yixiang only checks the
-draft and gives comments; he does not approve it. Task ownership and the
-30% / 50% / 20% shares are unchanged. It still has to be resent to Liu Yixiang
-and the instructor. Stage 1 has not started.
+language and exact template. The corrected task plan v1.3 keeps the Russian
+text aligned with the Chinese text, marks 2B.4 as a conditional task, and adds
+a notes page with the low-resource fallback rule. It also makes clear that Liu
+Yixiang only checks the draft and gives comments; he does not approve it. Task
+ownership and the 30% / 50% / 20% shares are unchanged. It still has to be
+resent to Liu Yixiang and the instructor. Stage 1 has not started.
 
 2026-11-29 完成阶段 0 审计，2026-12-03 已同步到 GitHub `main`。Word 任务清单
-v1.2 已于 2026-12-04 准备并连同管理文档更新上传；具体提交哈希见 Git 历史。
+v1.3 已于 2026-12-04 准备并连同管理文档更新上传；具体提交哈希见 Git 历史。
 仓库公开，访客只读；本地与远端在最新 `main` 上逐文件一致。
 
 阶段 0 中由崔智豪负责的仓库与文件工作已完成。仍需外部确认：刘译翔书面确认已阅读
-阶段 0 文件、其固定发件邮箱，以及老师对报告语言和具体模板的确认。任务清单 v1.2
-已使俄文与中文一致，并明确刘译翔只进行检查和提出建议，不承担审核或批准职责；
-任务分工和 30% / 50% / 20% 比例不变。该版本仍需重新发送给刘译翔和老师。
+阶段 0 文件、其固定发件邮箱，以及老师对报告语言和具体模板的确认。任务清单 v1.3
+已使俄文与中文一致，将 2B.4 标为条件任务，并在文末备注页写明低配置替代方案；
+同时明确刘译翔只进行检查和提出建议，不承担审核或批准职责；任务分工和
+30% / 50% / 20% 比例不变。该版本仍需重新发送给刘译翔和老师。
 阶段 1 尚未开始。
 
 Detailed evidence / 详细证据: `00_admin/stage0_status.md`.
 
 ## Основные файлы / 主要文件
 
-- `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` — bilingual task plan, v1.2
-  (2026-12-04); Russian aligned with Chinese; Liu checks and comments only;
-  task shares unchanged
+- `00_admin/Camphor_NMR_Task_Plan_CN_RU.docx` — bilingual task plan, v1.3
+  (2026-12-04); 2B.4 marked conditional; notes page added; Liu checks and
+  comments only; task shares unchanged
 - `00_admin/project_charter.md` — project scope and division
 - `00_admin/method_baseline.md` — calculation settings
 - `00_admin/contribution_log.md` — contribution and evidence log
