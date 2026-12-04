@@ -1,0 +1,1 @@
+C:\ORCA_6.1.1\orca.exe water_freq_b3lyp_d3_svp_v4.inp > water_freq_b3lyp_d3_svp_v4.out 2> water_freq_b3lyp_d3_svp_v4.err

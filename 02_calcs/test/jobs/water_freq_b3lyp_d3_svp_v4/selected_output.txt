@@ -1,0 +1,13 @@
+=== ORCA VERSION ===
+                         Program Version 6.1.1  -  RELEASE   -
+
+=== TERMINATION ===
+normal_termination=True
+optimization_converged=False
+total_run_time=0 days 0 hours 0 minutes 4 seconds 346 msec
+final_single_point_energy_hartree=-76.321876148471
+imaginary_frequency_count=0
+
+=== VIBRATIONAL FREQUENCIES (cm^-1) ===
+0.00 0.00 0.00 0.00 0.00 0.00 1637.34 3787.36 3881.78
+imaginary: none

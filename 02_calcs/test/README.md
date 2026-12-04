@@ -3,6 +3,13 @@
 This folder contains the smallest complete test that exercises every step of
 the workflow before production calculations begin.
 
+## Completed test
+
+The 2026-12-05 water test passed. The final, clean job set is stored under
+`jobs/`; full outputs are in the external directory recorded in
+`../EXTERNAL_DATA.md`. See `timing.md` for commands, version evidence, basis
+checks, GIAO evidence, and wall times.
+
 ## Required content
 
 - One ORCA input for a short optimization.

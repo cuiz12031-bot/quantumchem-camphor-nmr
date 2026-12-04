@@ -1,0 +1,75 @@
+{
+  "job_name": "water_nmr_b3lyp_def2svp_v3",
+  "simple_keywords": "B3LYP def2-SVP NMR",
+  "charge": 0,
+  "multiplicity": 1,
+  "nprocs": 4,
+  "maxcore_mb_per_process": 2000,
+  "orca_executable": "C:\\ORCA_6.1.1\\orca.exe",
+  "command": "C:\\ORCA_6.1.1\\orca.exe water_nmr_b3lyp_def2svp_v3.inp > water_nmr_b3lyp_def2svp_v3.out 2> water_nmr_b3lyp_def2svp_v3.err",
+  "working_directory": "C:\\Users\\Cui Zhihao\\QuantumChem\\external_data\\camphor_nmr\\stage1\\test\\water_nmr_b3lyp_def2svp_v3",
+  "input_sha256": "2D5C42E9C95FA4EFFF542191B0135CBF4BAD443B016DE09FA5F1DE402F864FD8",
+  "output_sha256": "F176437E4A1B6FCFE9AC572468CDA71462960E681CEF1F7F1A6799C87BF30BA7",
+  "error_sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+  "started_at": "2026-12-05T02:53:30+08:00",
+  "finished_at": "2026-12-05T02:53:32+08:00",
+  "wall_time_seconds": 2.517,
+  "wall_time_minutes": 0.042,
+  "return_code": 0,
+  "final_geometry_file": "C:\\Users\\Cui Zhihao\\QuantumChem\\external_data\\camphor_nmr\\stage1\\test\\water_nmr_b3lyp_def2svp_v3\\final_geometry.xyz",
+  "final_geometry_source": "output_cartesian",
+  "final_geometry_atom_count": 3,
+  "version_lines": [
+    "                         Program Version 6.1.1  -  RELEASE   -"
+  ],
+  "final_single_point_energy_hartree": -76.321302198661,
+  "total_run_time": "0 days 0 hours 0 minutes 2 seconds 493 msec",
+  "normal_termination": true,
+  "optimization_converged": false,
+  "frequencies_cm_minus_1": [],
+  "imaginary_frequencies_cm_minus_1": [],
+  "imaginary_frequency_count": 0,
+  "shieldings": [
+    {
+      "nucleus_index_0based": 0,
+      "atom_id": 1,
+      "element": "O",
+      "sigma_ppm": 339.4,
+      "anisotropy_ppm": 31.725
+    },
+    {
+      "nucleus_index_0based": 1,
+      "atom_id": 2,
+      "element": "H",
+      "sigma_ppm": 31.474,
+      "anisotropy_ppm": 18.145
+    },
+    {
+      "nucleus_index_0based": 2,
+      "atom_id": 3,
+      "element": "H",
+      "sigma_ppm": 31.474,
+      "anisotropy_ppm": 18.145
+    }
+  ],
+  "final_geometry": [
+    [
+      "O",
+      0.0,
+      0.0,
+      0.122655
+    ],
+    [
+      "H",
+      0.0,
+      0.757131,
+      -0.478743
+    ],
+    [
+      "H",
+      0.0,
+      -0.757131,
+      -0.478744
+    ]
+  ]
+}

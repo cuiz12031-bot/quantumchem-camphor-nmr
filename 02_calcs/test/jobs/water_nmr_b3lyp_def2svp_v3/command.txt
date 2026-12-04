@@ -1,0 +1,1 @@
+C:\ORCA_6.1.1\orca.exe water_nmr_b3lyp_def2svp_v3.inp > water_nmr_b3lyp_def2svp_v3.out 2> water_nmr_b3lyp_def2svp_v3.err

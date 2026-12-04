@@ -141,7 +141,13 @@ text aligned with the Chinese text, marks 2B.4 as a conditional task, and adds
 a notes page with the low-resource fallback rule. It also makes clear that Liu
 Yixiang only checks the draft and gives comments; he does not approve it. Task
 ownership and the 30% / 50% / 20% shares are unchanged. It still has to be
-resent to Liu Yixiang and the instructor. Stage 1 has not started.
+resent to Liu Yixiang and the instructor. Stage 1 started on 2026-12-05: the
+structure and initial numbering checks are complete, and the ORCA/ASE smoke
+test passed for optimization, frequencies, and GIAO NMR at def2-SVP, def2-TZVP,
+and pcSseg-2. ORCA 6.1.1 implements the `D3` simple keyword with
+Becke-Johnson damping; the method baseline records the Stage 1 level as
+B3LYP-D3(BJ)/def2-SVP. The functional, basis, task ownership, and the
+30% / 50% / 20% shares are unchanged.
 
 2026-11-29 完成阶段 0 审计，2026-12-03 已同步到 GitHub `main`。Word 任务清单
 v1.3 已于 2026-12-04 准备并连同管理文档更新上传；具体提交哈希见 Git 历史。
@@ -152,7 +158,10 @@ v1.3 已于 2026-12-04 准备并连同管理文档更新上传；具体提交哈
 已使俄文与中文一致，将 2B.4 标为条件任务，并在文末备注页写明低配置替代方案；
 同时明确刘译翔只进行检查和提出建议，不承担审核或批准职责；任务分工和
 30% / 50% / 20% 比例不变。该版本仍需重新发送给刘译翔和老师。
-阶段 1 尚未开始。
+阶段 1 已于 2026-12-05 开始：结构与初始编号检查已完成，ORCA/ASE 烟测已在
+def2-SVP、def2-TZVP 和 pcSseg-2 上通过优化、频率与 GIAO NMR。
+ORCA 6.1.1 的 `D3` 简写采用 Becke-Johnson 阻尼，方法基线因此将阶段 1 级别
+记为 B3LYP-D3(BJ)/def2-SVP；泛函、基组、任务分工与 30% / 50% / 20% 比例均未改变。
 
 Detailed evidence / 详细证据: `00_admin/stage0_status.md`.
 

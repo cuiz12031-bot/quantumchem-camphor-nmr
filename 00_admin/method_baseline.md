@@ -40,6 +40,19 @@ be recorded here, in `README.md`, and in the final report.
 | Frequency check | All frequencies must be positive |
 | Imaginary frequencies | Must be zero; if present, fix the structure before NMR |
 
+ORCA 6.1.1 implements the simple keyword `D3` with Becke-Johnson damping. The
+smoke-test output identifies the correction as DFTD3 V3.1 and states
+"Becke-Johnson damping scheme (D3BJ)". Stage 1 therefore records the actual
+level as **B3LYP-D3(BJ)/def2-SVP**. This is a clarification of the existing
+`B3LYP-D3` baseline, not a change of functional, basis, or calculation sequence;
+all Stage 1 jobs use the same `D3` keyword and no re-run is required by this
+clarification.
+
+ORCA 6.1.1 将简写关键词 `D3` 实现为 Becke-Johnson 阻尼。阶段 1 的实际级别
+记为 **B3LYP-D3(BJ)/def2-SVP**。这是对原基线中 `B3LYP-D3` 的实现说明，不改变
+泛函、基组或计算顺序；阶段 1 所有任务统一使用该 `D3` 关键词，因此无需因该说明
+重算。
+
 ## NMR calculations
 
 | Item | Setting |

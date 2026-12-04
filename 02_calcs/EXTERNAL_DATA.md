@@ -5,7 +5,11 @@ folder so the calculation can be recovered.
 
 | ID | Project path | Content | Storage location | SHA-256 | Notes |
 |---|---|---|---|---|---|
-| TBD | `02_calcs/...` | TBD | TBD | TBD | TBD |
+| EXT-S1-TEST-OPT | `02_calcs/test/jobs/water_opt_b3lyp_d3_svp_v3/` | Full water optimization job | `C:\Users\Cui Zhihao\QuantumChem\external_data\camphor_nmr\stage1\test\water_opt_b3lyp_d3_svp_v3` | `6BBCAAE9CA69D3E6D59F252C82D75973E61200E72C659E19E4340DD59318B975` | SHA-256 is for `<job>.out`; directory also has `.gbw`, `.densities`, `.engrad`, `.xyz` |
+| EXT-S1-TEST-FREQ | `02_calcs/test/jobs/water_freq_b3lyp_d3_svp_v4/` | Full water frequency job | `C:\Users\Cui Zhihao\QuantumChem\external_data\camphor_nmr\stage1\test\water_freq_b3lyp_d3_svp_v4` | `8277DF9A61C9C31C8FF490C03CBEC5E8CEF5E9A1191E997278E70B16961C753F` | SHA-256 is for `<job>.out`; directory also has `.gbw`, `.densities`, `.hess` |
+| EXT-S1-TEST-NMR-SVP | `02_calcs/test/jobs/water_nmr_b3lyp_def2svp_v3/` | Full water def2-SVP NMR job | `C:\Users\Cui Zhihao\QuantumChem\external_data\camphor_nmr\stage1\test\water_nmr_b3lyp_def2svp_v3` | `F176437E4A1B6FCFE9AC572468CDA71462960E681CEF1F7F1A6799C87BF30BA7` | SHA-256 is for `<job>.out` |
+| EXT-S1-TEST-NMR-TZVP | `02_calcs/test/jobs/water_nmr_b3lyp_def2tzvp_v3/` | Full water def2-TZVP NMR job | `C:\Users\Cui Zhihao\QuantumChem\external_data\camphor_nmr\stage1\test\water_nmr_b3lyp_def2tzvp_v3` | `59EED52E5BDACA2D0A35685517F75542AD632032611C32D03B73460E80D0A37A` | SHA-256 is for `<job>.out` |
+| EXT-S1-TEST-NMR-PCSSEG2 | `02_calcs/test/jobs/water_nmr_b3lyp_pcsseg2_v3/` | Full water pcSseg-2 NMR job | `C:\Users\Cui Zhihao\QuantumChem\external_data\camphor_nmr\stage1\test\water_nmr_b3lyp_pcsseg2_v3` | `B696E8C397D6FC7DDF71E01D2314FB45FA71968A7A202AD0C03DF7B3B8E3E317` | SHA-256 is for `<job>.out` |
 
 Recommended storage: OneDrive, Google Drive, university cloud, or an external
 drive. Record the exact folder name and, when possible, a SHA-256 checksum.
