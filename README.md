@@ -141,7 +141,7 @@ text aligned with the Chinese text, marks 2B.4 as a conditional task, and adds
 a notes page with the low-resource fallback rule. It also makes clear that Liu
 Yixiang only checks the draft and gives comments; he does not approve it. Task
 ownership and the 30% / 50% / 20% shares are unchanged. It still has to be
-resent to Liu Yixiang and the instructor. Stage 1 started on 2026-12-05: the
+resent to Liu Yixiang and the instructor. Stage 1 started and completed on 2026-12-05: the
 structure and initial numbering checks are complete, and the ORCA/ASE smoke
 test passed for optimization, frequencies, and GIAO NMR at def2-SVP, def2-TZVP,
 and pcSseg-2. The camphor B3LYP-D3(BJ)/def2-SVP optimization and frequency run
@@ -154,7 +154,8 @@ also complete: TMS and camphor GIAO NMR were run at def2-SVP, def2-TZVP, and
 pcSseg-2 on the fixed optimized geometries, and the 78-row table is stored in
 `04_analysis/basis_convergence.csv`. The 1H shifts are close to convergence at
 def2-TZVP, while the 13C shifts are not yet fully converged; the production
-table remains B3LYP/def2-TZVP. The Stage 1 handover is the remaining task.
+table remains B3LYP/def2-TZVP. The Stage 1 handover is complete in
+`00_admin/stage1_handover.md`; Stage 2 has not started.
 
 2026-11-29 完成阶段 0 审计，2026-12-03 已同步到 GitHub `main`。Word 任务清单
 v1.3 已于 2026-12-04 准备并连同管理文档更新上传；具体提交哈希见 Git 历史。
@@ -165,7 +166,7 @@ v1.3 已于 2026-12-04 准备并连同管理文档更新上传；具体提交哈
 已使俄文与中文一致，将 2B.4 标为条件任务，并在文末备注页写明低配置替代方案；
 同时明确刘译翔只进行检查和提出建议，不承担审核或批准职责；任务分工和
 30% / 50% / 20% 比例不变。该版本仍需重新发送给刘译翔和老师。
-阶段 1 已于 2026-12-05 开始：结构与初始编号检查已完成，ORCA/ASE 烟测已在
+阶段 1 已于 2026-12-05 开始并完成：结构与初始编号检查已完成，ORCA/ASE 烟测已在
 def2-SVP、def2-TZVP 和 pcSseg-2 上通过优化、频率与 GIAO NMR。
 樟脑的 B3LYP-D3(BJ)/def2-SVP 优化与频率计算已完成，虚频数为 0。
 TMS 与樟脑的 B3LYP/def2-TZVP GIAO NMR 生产计算也已完成并生成屏蔽/位移表。
@@ -174,9 +175,11 @@ ORCA 6.1.1 的 `D3` 简写采用 Becke-Johnson 阻尼，方法基线因此将阶
 第一轮基组收敛也已完成：TMS 与樟脑在固定优化几何上分别用 def2-SVP、
 def2-TZVP 和 pcSseg-2 做了 GIAO NMR，78 行结果保存在
 `04_analysis/basis_convergence.csv`。1H 在 def2-TZVP 已接近收敛，13C 尚未完全
-收敛；生产表仍采用 B3LYP/def2-TZVP。阶段 1 剩余的交付物是交接文档。
+收敛；生产表仍采用 B3LYP/def2-TZVP。阶段 1 交接文档已完成，见
+`00_admin/stage1_handover.md`；阶段 2 尚未开始。
 
-Detailed evidence / 详细证据: `00_admin/stage0_status.md`.
+Detailed evidence / 详细证据: `00_admin/stage0_status.md` and
+`00_admin/stage1_handover.md`.
 
 ## Основные файлы / 主要文件
 
@@ -187,6 +190,7 @@ Detailed evidence / 详细证据: `00_admin/stage0_status.md`.
 - `00_admin/method_baseline.md` — calculation settings
 - `00_admin/contribution_log.md` — contribution and evidence log
 - `00_admin/stage0_status.md` — Stage 0 checklist, verified facts, and pending items
+- `00_admin/stage1_handover.md` — completed Stage 1 handover and Stage 2 reuse data
 - `00_admin/github_owner_checklist.md` — GitHub setup and access control
 - `submissions/liu/README.md` — email submission rules
 

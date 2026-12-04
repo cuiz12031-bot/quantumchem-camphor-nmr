@@ -7,6 +7,12 @@
 **Branch / Ветка:** `main`
 **Remote synchronization / Синхронизация:** `main`, 2026-12-04; audit commit `972a74d`, followed by documentation/hash commits, including Word task plan v1.3
 
+> **Historical Stage 0 snapshot.** This file preserves the Stage 0 audit from
+> 2026-11-29, rechecked 2026-12-04. Statements that Stage 1 had not started
+> (sections 3.4 and 7) are superseded by `README.md`,
+> `00_admin/stage1_handover.md`, and `00_admin/contribution_log.md`. The external
+> confirmations in section 3.1 remain pending.
+
 This file separates three different things: what exists locally, what has been
 published to GitHub, and what still needs another person's confirmation. Do not
 merge these categories.

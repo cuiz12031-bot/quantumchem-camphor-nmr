@@ -11,6 +11,7 @@ Administrative documents for the camphor NMR project.
 - `method_baseline.md` — fixed calculation settings and change-control rules.
 - `contribution_log.md` — task ownership, deliverables, status, and evidence.
 - `stage0_status.md` — Stage 0 checklist, verified facts, file hashes, and pending external confirmations.
+- `stage1_handover.md` — completed Stage 1 handover, evidence index, and Stage 2 reuse data.
 - `github_owner_checklist.md` — repository-owner setup and access-control checklist.
 - `stage1_handover_template.md` — template for the Stage 1 handover to Stage 2.
 
