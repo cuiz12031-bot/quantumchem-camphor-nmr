@@ -1,0 +1,189 @@
+{
+  "job_name": "tms_freq_b3lyp_d3_svp_v1",
+  "simple_keywords": "B3LYP D3 def2-SVP Freq",
+  "charge": 0,
+  "multiplicity": 1,
+  "nprocs": 8,
+  "maxcore_mb_per_process": 1000,
+  "orca_executable": "C:\\ORCA_6.1.1\\orca.exe",
+  "command": "C:\\ORCA_6.1.1\\orca.exe tms_freq_b3lyp_d3_svp_v1.inp > tms_freq_b3lyp_d3_svp_v1.out 2> tms_freq_b3lyp_d3_svp_v1.err",
+  "working_directory": "C:\\Users\\Cui Zhihao\\QuantumChem\\external_data\\camphor_nmr\\stage1\\production\\tms_freq_b3lyp_d3_svp_v1",
+  "input_sha256": "F0595BF8C364E5FF221A6CC5A3B6E7B0C7496C6DE3669A6DE954404A2F504A0D",
+  "output_sha256": "3F640423B64B25104D519B37B67B2D3535C3BA97A98BC7E3AAD8934A51977DEF",
+  "error_sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+  "started_at": "2026-12-05T03:02:49+08:00",
+  "finished_at": "2026-12-05T03:03:29+08:00",
+  "wall_time_seconds": 40.07,
+  "wall_time_minutes": 0.6678,
+  "return_code": 0,
+  "final_geometry_file": "C:\\Users\\Cui Zhihao\\QuantumChem\\external_data\\camphor_nmr\\stage1\\production\\tms_freq_b3lyp_d3_svp_v1\\final_geometry.xyz",
+  "final_geometry_source": "output_cartesian",
+  "final_geometry_atom_count": 17,
+  "version_lines": [
+    "                         Program Version 6.1.1  -  RELEASE   -"
+  ],
+  "final_single_point_energy_hartree": -448.842721418248,
+  "total_run_time": "0 days 0 hours 0 minutes 40 seconds 45 msec",
+  "normal_termination": true,
+  "optimization_converged": false,
+  "frequencies_cm_minus_1": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    147.72,
+    169.64,
+    170.87,
+    171.83,
+    183.74,
+    184.09,
+    229.35,
+    229.58,
+    229.9,
+    581.29,
+    675.9,
+    676.31,
+    676.36,
+    690.31,
+    690.38,
+    690.42,
+    822.03,
+    822.14,
+    876.68,
+    876.89,
+    876.97,
+    1266.24,
+    1266.53,
+    1266.73,
+    1277.84,
+    1428.55,
+    1428.76,
+    1428.89,
+    1432.52,
+    1432.63,
+    1446.82,
+    1446.9,
+    1447.06,
+    3018.61,
+    3018.79,
+    3018.95,
+    3019.67,
+    3106.43,
+    3106.51,
+    3107.4,
+    3107.51,
+    3107.58,
+    3108.77,
+    3109.0,
+    3109.03
+  ],
+  "imaginary_frequencies_cm_minus_1": [],
+  "imaginary_frequency_count": 0,
+  "shieldings": [],
+  "final_geometry": [
+    [
+      "Si",
+      -0.000231,
+      -8.8e-05,
+      0.000193
+    ],
+    [
+      "C",
+      0.834252,
+      -1.097381,
+      -1.293129
+    ],
+    [
+      "C",
+      1.153889,
+      1.426197,
+      0.455072
+    ],
+    [
+      "C",
+      -1.610457,
+      0.693211,
+      -0.706596
+    ],
+    [
+      "C",
+      -0.377933,
+      -1.022065,
+      1.544871
+    ],
+    [
+      "H",
+      0.183544,
+      -1.940431,
+      -1.580368
+    ],
+    [
+      "H",
+      1.068122,
+      -0.527084,
+      -2.207802
+    ],
+    [
+      "H",
+      1.778737,
+      -1.518013,
+      -0.908909
+    ],
+    [
+      "H",
+      0.69347,
+      2.085876,
+      1.209639
+    ],
+    [
+      "H",
+      1.393319,
+      2.041996,
+      -0.428115
+    ],
+    [
+      "H",
+      2.104349,
+      1.052003,
+      0.87116
+    ],
+    [
+      "H",
+      -2.306354,
+      -0.117172,
+      -0.981643
+    ],
+    [
+      "H",
+      -2.121066,
+      1.340516,
+      0.026092
+    ],
+    [
+      "H",
+      -1.421293,
+      1.294656,
+      -1.611615
+    ],
+    [
+      "H",
+      -1.049721,
+      -1.864947,
+      1.310644
+    ],
+    [
+      "H",
+      -0.867587,
+      -0.407666,
+      2.31906
+    ],
+    [
+      "H",
+      0.544958,
+      -1.43961,
+      1.981444
+    ]
+  ]
+}

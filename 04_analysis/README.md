@@ -2,6 +2,12 @@
 
 Derived data, analysis scripts, and figures.
 
+## Completed in Stage 1
+
+- `nmr_b3lyp_tzvp.csv` — 10 carbon and 16 hydrogen shieldings/shifts.
+- `scripts/build_nmr_tables.py` — reproducible table builder from ORCA
+  metadata and the fixed atom mapping.
+
 ## Expected files
 
 - `nmr_b3lyp_tzvp.csv` — atom, element, sigma, delta.

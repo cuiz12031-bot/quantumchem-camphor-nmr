@@ -1,0 +1,18 @@
+atom_id,element,role,rdkit_pubchem_index,parent_carbon
+1,Si,central silicon,1,
+2,C,methyl carbon C2,0,
+3,C,methyl carbon C3,2,
+4,C,methyl carbon C4,3,
+5,C,methyl carbon C5,4,
+6,H,bound to C2,5,C2
+7,H,bound to C2,6,C2
+8,H,bound to C2,7,C2
+9,H,bound to C3,9,C3
+10,H,bound to C3,10,C3
+11,H,bound to C3,8,C3
+12,H,bound to C4,13,C4
+13,H,bound to C4,12,C4
+14,H,bound to C4,11,C4
+15,H,bound to C5,16,C5
+16,H,bound to C5,15,C5
+17,H,bound to C5,14,C5

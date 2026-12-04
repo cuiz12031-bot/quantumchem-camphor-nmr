@@ -1,0 +1,3 @@
+basis,nucleus,sigma_mean_ppm,sigma_min_ppm,sigma_max_ppm,sigma_stdev_ppm,n_equivalent_atoms,job_name,wall_time_s
+def2-TZVP,13C,181.575750,181.5640,181.5830,0.008539,4,tms_nmr_b3lyp_def2tzvp_v1,13.290
+def2-TZVP,1H,31.595000,31.5940,31.5960,0.000853,12,tms_nmr_b3lyp_def2tzvp_v1,13.290

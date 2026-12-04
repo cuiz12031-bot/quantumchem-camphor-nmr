@@ -3,6 +3,13 @@
 **Owner:** Cui Zhihao  
 **Stage:** 1
 
+## Completed Stage 1 run
+
+The B3LYP/def2-TZVP GIAO calculation terminated normally on the validated
+optimized geometry. See `summary.md` for the TMS reference, shift convention,
+timing, and validation notes. The production table is
+`04_analysis/nmr_b3lyp_tzvp.csv`.
+
 ## Expected files
 
 - `camphor_nmr.inp` — production GIAO NMR input.

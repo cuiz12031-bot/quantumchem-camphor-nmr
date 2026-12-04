@@ -1,0 +1,27 @@
+atom,element,sigma_ppm,delta_ppm,notes
+1,C,119.0940,62.4818,"bridgehead, CIP R, methyl-bearing; TMS 13C sigma=181.5757 ppm"
+2,C,-42.3100,223.8858,carbonyl carbon; TMS 13C sigma=181.5757 ppm
+3,C,134.8000,46.7757,methylene adjacent to carbonyl; TMS 13C sigma=181.5757 ppm
+4,C,132.8660,48.7097,"bridgehead, CIP R, one H; TMS 13C sigma=181.5757 ppm"
+5,C,150.7510,30.8247,methylene adjacent to C4; TMS 13C sigma=181.5757 ppm
+6,C,147.6110,33.9648,methylene adjacent to C1; TMS 13C sigma=181.5757 ppm
+7,C,129.4230,52.1527,quaternary bridge with gem-dimethyl; TMS 13C sigma=181.5757 ppm
+8,C,160.6080,20.9677,methyl on C7; TMS 13C sigma=181.5757 ppm
+9,C,159.7510,21.8247,methyl on C7; TMS 13C sigma=181.5757 ppm
+10,C,170.1420,11.4338,methyl on C1; TMS 13C sigma=181.5757 ppm
+12,H,29.9340,1.6610,attached to C3; TMS 1H sigma=31.5950 ppm
+13,H,29.3190,2.2760,attached to C3; TMS 1H sigma=31.5950 ppm
+14,H,29.7460,1.8490,attached to C4; TMS 1H sigma=31.5950 ppm
+15,H,29.6500,1.9450,attached to C5; TMS 1H sigma=31.5950 ppm
+16,H,30.3620,1.2330,attached to C5; TMS 1H sigma=31.5950 ppm
+17,H,29.9910,1.6040,attached to C6; TMS 1H sigma=31.5950 ppm
+18,H,30.3240,1.2710,attached to C6; TMS 1H sigma=31.5950 ppm
+19,H,30.8460,0.7490,attached to C8; TMS 1H sigma=31.5950 ppm
+20,H,30.4070,1.1880,attached to C8; TMS 1H sigma=31.5950 ppm
+21,H,30.8020,0.7930,attached to C8; TMS 1H sigma=31.5950 ppm
+22,H,30.8520,0.7430,attached to C9; TMS 1H sigma=31.5950 ppm
+23,H,30.9090,0.6860,attached to C9; TMS 1H sigma=31.5950 ppm
+24,H,30.7200,0.8750,attached to C9; TMS 1H sigma=31.5950 ppm
+25,H,30.2720,1.3230,attached to C10; TMS 1H sigma=31.5950 ppm
+26,H,31.1660,0.4290,attached to C10; TMS 1H sigma=31.5950 ppm
+27,H,30.9130,0.6820,attached to C10; TMS 1H sigma=31.5950 ppm
