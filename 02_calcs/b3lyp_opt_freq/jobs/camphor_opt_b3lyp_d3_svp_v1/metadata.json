@@ -1,0 +1,197 @@
+{
+  "job_name": "camphor_opt_b3lyp_d3_svp_v1",
+  "simple_keywords": "B3LYP D3 def2-SVP Opt",
+  "charge": 0,
+  "multiplicity": 1,
+  "nprocs": 8,
+  "maxcore_mb_per_process": 1200,
+  "orca_executable": "C:\\ORCA_6.1.1\\orca.exe",
+  "command": "C:\\ORCA_6.1.1\\orca.exe camphor_opt_b3lyp_d3_svp_v1.inp > camphor_opt_b3lyp_d3_svp_v1.out 2> camphor_opt_b3lyp_d3_svp_v1.err",
+  "working_directory": "C:\\Users\\Cui Zhihao\\QuantumChem\\external_data\\camphor_nmr\\stage1\\production\\camphor_opt_b3lyp_d3_svp_v1",
+  "input_sha256": "4D51846AF412DBE78C332D6674F5D3ED02D42109C3D0B9C7F1F2F5CF18F6B483",
+  "output_sha256": "F90178CC4228F23BBC9C5A423D2F5B779E38F746B53ED15D2B660D82EF64E9BB",
+  "error_sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+  "started_at": "2026-12-05T02:54:48+08:00",
+  "finished_at": "2026-12-05T02:57:22+08:00",
+  "wall_time_seconds": 154.069,
+  "wall_time_minutes": 2.5678,
+  "return_code": 0,
+  "final_geometry_file": "C:\\Users\\Cui Zhihao\\QuantumChem\\external_data\\camphor_nmr\\stage1\\production\\camphor_opt_b3lyp_d3_svp_v1\\final_geometry.xyz",
+  "final_geometry_source": "orca_xyz",
+  "final_geometry_atom_count": 27,
+  "version_lines": [
+    "                         Program Version 6.1.1  -  RELEASE   -"
+  ],
+  "final_single_point_energy_hartree": -465.332244144257,
+  "total_run_time": "0 days 0 hours 2 minutes 34 seconds 37 msec",
+  "normal_termination": true,
+  "optimization_converged": true,
+  "frequencies_cm_minus_1": [],
+  "imaginary_frequencies_cm_minus_1": [],
+  "imaginary_frequency_count": 0,
+  "shieldings": [],
+  "final_geometry": [
+    [
+      "C",
+      -0.742402,
+      -0.201573,
+      0.476341
+    ],
+    [
+      "C",
+      0.143304,
+      -0.817144,
+      1.567697
+    ],
+    [
+      "C",
+      1.526293,
+      -1.028589,
+      0.935128
+    ],
+    [
+      "C",
+      1.300628,
+      -0.518404,
+      -0.499765
+    ],
+    [
+      "C",
+      0.419381,
+      -1.569068,
+      -1.210117
+    ],
+    [
+      "C",
+      -0.960528,
+      -1.389177,
+      -0.514215
+    ],
+    [
+      "C",
+      0.311045,
+      0.67338,
+      -0.287248
+    ],
+    [
+      "C",
+      -0.207002,
+      1.285688,
+      -1.593519
+    ],
+    [
+      "C",
+      0.880877,
+      1.813614,
+      0.56954
+    ],
+    [
+      "C",
+      -2.00577,
+      0.444305,
+      1.001966
+    ],
+    [
+      "O",
+      -0.186584,
+      -1.090543,
+      2.694995
+    ],
+    [
+      "H",
+      1.822979,
+      -2.087459,
+      0.995052
+    ],
+    [
+      "H",
+      2.277041,
+      -0.451759,
+      1.49666
+    ],
+    [
+      "H",
+      2.224125,
+      -0.259747,
+      -1.038918
+    ],
+    [
+      "H",
+      0.35526,
+      -1.378785,
+      -2.290954
+    ],
+    [
+      "H",
+      0.825497,
+      -2.584311,
+      -1.087329
+    ],
+    [
+      "H",
+      -1.753993,
+      -1.127391,
+      -1.23039
+    ],
+    [
+      "H",
+      -1.298361,
+      -2.292595,
+      0.016243
+    ],
+    [
+      "H",
+      -0.94964,
+      2.071691,
+      -1.383226
+    ],
+    [
+      "H",
+      -0.679543,
+      0.558079,
+      -2.266473
+    ],
+    [
+      "H",
+      0.623594,
+      1.757089,
+      -2.144684
+    ],
+    [
+      "H",
+      0.133779,
+      2.614067,
+      0.68872
+    ],
+    [
+      "H",
+      1.176709,
+      1.499777,
+      1.58105
+    ],
+    [
+      "H",
+      1.764756,
+      2.258345,
+      0.083422
+    ],
+    [
+      "H",
+      -2.583911,
+      -0.280058,
+      1.596285
+    ],
+    [
+      "H",
+      -2.642793,
+      0.807185,
+      0.179909
+    ],
+    [
+      "H",
+      -1.774742,
+      1.293382,
+      1.66383
+    ]
+  ]
+}

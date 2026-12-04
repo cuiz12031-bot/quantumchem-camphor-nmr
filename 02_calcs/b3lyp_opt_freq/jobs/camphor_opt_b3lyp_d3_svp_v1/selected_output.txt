@@ -1,0 +1,12 @@
+=== ORCA VERSION ===
+                         Program Version 6.1.1  -  RELEASE   -
+
+=== TERMINATION ===
+normal_termination=True
+optimization_converged=True
+total_run_time=0 days 0 hours 2 minutes 34 seconds 37 msec
+final_single_point_energy_hartree=-465.332244144257
+imaginary_frequency_count=0
+
+=== WARNINGS / ERRORS ===
+WARNING: Geometry Optimization

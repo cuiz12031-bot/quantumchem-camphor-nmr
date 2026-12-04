@@ -1,0 +1,1 @@
+C:\ORCA_6.1.1\orca.exe camphor_opt_b3lyp_d3_svp_v1.inp > camphor_opt_b3lyp_d3_svp_v1.out 2> camphor_opt_b3lyp_d3_svp_v1.err

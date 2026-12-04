@@ -2,7 +2,7 @@
 
 **Owner:** Cui Zhihao  
 **Date:** 2026-12-05  
-**Status:** 1.1 complete; DFT optimization pending
+**Status:** 1.1 complete; DFT optimization and frequencies complete
 
 ## Identity
 
@@ -42,8 +42,10 @@ from the embedded 3D geometry with `AssignStereochemistryFrom3D`.
 - [x] The structure is a neutral singlet.
 - [x] The initial XYZ file is standard format and parses with ASE 3.29.0.
 
-The distances above describe the initial MMFF94 geometry only. DFT-optimized
-geometry, final energy, and frequencies are added after task 1.3.
+The distances above describe the initial MMFF94 geometry. After the B3LYP-D3(BJ)/
+def2-SVP optimization, C2=O11 is 1.2060 A, C1-C2 is 1.5344 A, and C1-C7 is
+1.5679 A. RDKit bond perception on the optimized 3D geometry again gives C1=R
+and C4=R. The coordinate RMSD from the initial structure is 0.0521 A.
 
 ## Atom numbering
 
@@ -92,17 +94,21 @@ averageing must be recorded explicitly in the analysis stage.
 | Atom-number and source mapping | `01_structure/atom_mapping.csv` |
 | Numbered structure figure | `01_structure/camphor_numbered.png` |
 | Reproducible generator | `01_structure/build_camphor_structure.py` |
+| DFT-optimized geometry | `01_structure/camphor_opt.xyz` |
 
 ## Method and result
 
 - Optimization level: B3LYP-D3/def2-SVP
-- Final energy: pending task 1.3
-- Number of imaginary frequencies: pending task 1.3
-- Optimized geometry file: pending task 1.3
-- Corresponding ORCA output: pending task 1.3
+- Final energy: -465.332244144257 Ha (optimization)
+- Number of imaginary frequencies: 0 (81 modes, six near-zero)
+- Lowest real frequency: 107.95 cm^-1
+- Optimized geometry file: `01_structure/camphor_opt.xyz`
+- Frequency summary: `02_calcs/b3lyp_opt_freq/summary.md`
+- Corresponding ORCA output: external path recorded in `02_calcs/EXTERNAL_DATA.md`
 
 ## Change history
 
 | Version | Date | Change | Reason |
 |---|---|---|---|
 | v1 | 2026-12-05 | Initial PubChem-stereochemistry build, atom mapping, and numbered figure | Task 1.1 |
+| v2 | 2026-12-05 | Added DFT-optimized geometry, energy, and frequency checks | Task 1.3 |

@@ -17,7 +17,7 @@ be recorded here, in `README.md`, and in the final report.
 | ASE | 3.29.0 |
 | NumPy | 2.5.5 |
 | SciPy | 1.18.1 |
-| ORCA smoke test | Not yet run; Stage 1 task 1.2 will run the cheapest full test and record the timing |
+| ORCA smoke test | Passed 2026-12-05; full test, version evidence, and timings in `02_calcs/test/timing.md` |
 | ORCA version in the report | Report the version line from the actual output, not only the registry value |
 
 ## Molecule
@@ -143,5 +143,5 @@ is not valid until it is also reflected in `README.md` and the final report.
 ## Open items / Открытые вопросы
 
 - Liu Yixiang's review of this baseline.
-- First ORCA smoke test and timing (Stage 1 task 1.2).
-- Confirm the `pcSseg-2` keyword and basis availability in the installed ORCA.
+- `pcSseg-2` availability was confirmed in the 2026-12-05 smoke test; see
+  `02_calcs/test/timing.md`.

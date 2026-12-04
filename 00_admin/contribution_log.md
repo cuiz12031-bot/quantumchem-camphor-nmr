@@ -25,7 +25,7 @@ files actually submitted. Do not reconstruct the table from memory at the end.
 | 0 | 0.4 | Create contribution log | Cui Zhihao | — | `00_admin/contribution_log.md` | Owner complete | This file and `stage0_status.md` |
 | 1 | 1.1 | Build camphor structure and numbering figure | Cui Zhihao | 30% | `01_structure/` | Owner complete | PubChem CID 159055 stereochemistry verified as (1R,4R); RDKit CIP R/R; 27-atom XYZ parses with ASE; `camphor_numbered.png`, `atom_mapping.csv`, and `structure_notes.md` present |
 | 1 | 1.2 | Create ORCA templates and cheapest full test | Cui Zhihao | 30% | `02_calcs/test/` | Owner complete | ORCA 6.1.1 water smoke test passed for opt, freq, and GIAO NMR at def2-SVP, def2-TZVP, and pcSseg-2; commands, version, full outputs location, and timings in `02_calcs/test/timing.md` |
-| 1 | 1.3 | B3LYP-D3/def2-SVP optimization and frequencies | Cui Zhihao | 30% | `02_calcs/b3lyp_opt_freq/` | Not started | — |
+| 1 | 1.3 | B3LYP-D3/def2-SVP optimization and frequencies | Cui Zhihao | 30% | `02_calcs/b3lyp_opt_freq/` | Owner complete | Optimization converged; final energy -465.332244144257 Ha; 81 modes and 0 imaginary frequencies; optimized geometry `01_structure/camphor_opt.xyz`; evidence in `summary.md` and `jobs/` |
 | 1 | 1.4 | TMS and B3LYP/def2-TZVP GIAO NMR | Cui Zhihao | 30% | `02_calcs/nmr_b3lyp_tzvp/` | Not started | — |
 | 1 | 1.5 | First basis-set convergence pass | Cui Zhihao | 30% | `04_analysis/basis_convergence.csv` | Not started | — |
 | 1 | 1.6 | Stage 1 handover note | Cui Zhihao | 30% | `00_admin/stage1_handover.md` | Not started | — |

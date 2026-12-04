@@ -1,0 +1,4 @@
+! B3LYP D3 def2-SVP Freq
+%pal nprocs 8 end
+%maxcore 1200
+* xyzfile 0 1 geometry.xyz

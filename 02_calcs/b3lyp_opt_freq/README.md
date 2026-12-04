@@ -3,6 +3,13 @@
 **Owner:** Cui Zhihao  
 **Stage:** 1
 
+## Completed run
+
+The 2026-12-05 production run passed. Optimization final energy is
+`-465.332244144257 Ha`; the frequency job reports 81 modes and zero imaginary
+frequencies. See `summary.md`, `frequencies.csv`, and `jobs/` for inputs,
+selected outputs, commands, and metadata.
+
 ## Expected files
 
 - `camphor_opt.inp` — geometry optimization input.

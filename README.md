@@ -144,7 +144,8 @@ ownership and the 30% / 50% / 20% shares are unchanged. It still has to be
 resent to Liu Yixiang and the instructor. Stage 1 started on 2026-12-05: the
 structure and initial numbering checks are complete, and the ORCA/ASE smoke
 test passed for optimization, frequencies, and GIAO NMR at def2-SVP, def2-TZVP,
-and pcSseg-2. ORCA 6.1.1 implements the `D3` simple keyword with
+and pcSseg-2. The camphor B3LYP-D3(BJ)/def2-SVP optimization and frequency run
+is complete with zero imaginary frequencies. ORCA 6.1.1 implements the `D3` simple keyword with
 Becke-Johnson damping; the method baseline records the Stage 1 level as
 B3LYP-D3(BJ)/def2-SVP. The functional, basis, task ownership, and the
 30% / 50% / 20% shares are unchanged.
@@ -160,6 +161,7 @@ v1.3 已于 2026-12-04 准备并连同管理文档更新上传；具体提交哈
 30% / 50% / 20% 比例不变。该版本仍需重新发送给刘译翔和老师。
 阶段 1 已于 2026-12-05 开始：结构与初始编号检查已完成，ORCA/ASE 烟测已在
 def2-SVP、def2-TZVP 和 pcSseg-2 上通过优化、频率与 GIAO NMR。
+樟脑的 B3LYP-D3(BJ)/def2-SVP 优化与频率计算已完成，虚频数为 0。
 ORCA 6.1.1 的 `D3` 简写采用 Becke-Johnson 阻尼，方法基线因此将阶段 1 级别
 记为 B3LYP-D3(BJ)/def2-SVP；泛函、基组、任务分工与 30% / 50% / 20% 比例均未改变。
 
