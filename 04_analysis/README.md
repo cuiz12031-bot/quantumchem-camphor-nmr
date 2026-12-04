@@ -5,8 +5,12 @@ Derived data, analysis scripts, and figures.
 ## Completed in Stage 1
 
 - `nmr_b3lyp_tzvp.csv` — 10 carbon and 16 hydrogen shieldings/shifts.
+- `basis_convergence.csv` — 78 rows for three bases x 26 C/H atoms, with
+  shieldings, shifts, and NMR timings.
 - `scripts/build_nmr_tables.py` — reproducible table builder from ORCA
   metadata and the fixed atom mapping.
+- `scripts/summarize_basis_convergence.py` — validates the fixed atom set and
+  shift convention, then reports adjacent-basis MAE, RMS, and maximum changes.
 
 ## Expected files
 

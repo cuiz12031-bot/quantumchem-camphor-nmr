@@ -1,0 +1,79 @@
+basis,nucleus,atom,sigma_ppm,delta_ppm,wall_time_min,notes
+def2-SVP,13C,1,130.5560,58.5462,0.4395,"bridgehead, CIP R, methyl-bearing; TMS 13C sigma=189.1022 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min"
+def2-SVP,13C,2,-22.9310,212.0333,0.4395,carbonyl carbon; TMS 13C sigma=189.1022 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,13C,3,146.1240,42.9783,0.4395,methylene adjacent to carbonyl; TMS 13C sigma=189.1022 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,13C,4,143.8080,45.2943,0.4395,"bridgehead, CIP R, one H; TMS 13C sigma=189.1022 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min"
+def2-SVP,13C,5,160.5500,28.5522,0.4395,methylene adjacent to C4; TMS 13C sigma=189.1022 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,13C,6,157.5850,31.5172,0.4395,methylene adjacent to C1; TMS 13C sigma=189.1022 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,13C,7,141.2720,47.8303,0.4395,quaternary bridge with gem-dimethyl; TMS 13C sigma=189.1022 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,13C,8,168.6390,20.4632,0.4395,methyl on C7; TMS 13C sigma=189.1022 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,13C,9,167.8610,21.2413,0.4395,methyl on C7; TMS 13C sigma=189.1022 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,13C,10,177.1280,11.9743,0.4395,methyl on C1; TMS 13C sigma=189.1022 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,12,29.9080,1.4627,0.4395,attached to C3; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,13,29.2710,2.0998,0.4395,attached to C3; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,14,29.6510,1.7198,0.4395,attached to C4; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,15,29.5670,1.8038,0.4395,attached to C5; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,16,30.3250,1.0458,0.4395,attached to C5; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,17,29.8700,1.5008,0.4395,attached to C6; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,18,30.2800,1.0907,0.4395,attached to C6; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,19,30.6240,0.7468,0.4395,attached to C8; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,20,30.2810,1.0898,0.4395,attached to C8; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,21,30.5940,0.7767,0.4395,attached to C8; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,22,30.6280,0.7428,0.4395,attached to C9; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,23,30.7740,0.5968,0.4395,attached to C9; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,24,30.5400,0.8308,0.4395,attached to C9; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,25,30.1090,1.2617,0.4395,attached to C10; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,26,30.9780,0.3927,0.4395,attached to C10; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-SVP,1H,27,30.7300,0.6408,0.4395,attached to C10; TMS 1H sigma=31.3708 ppm; camphor wall=0.3027 min; TMS wall=0.1368 min
+def2-TZVP,13C,1,119.0940,62.4818,0.9352,"bridgehead, CIP R, methyl-bearing; TMS 13C sigma=181.5757 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min"
+def2-TZVP,13C,2,-42.3100,223.8858,0.9352,carbonyl carbon; TMS 13C sigma=181.5757 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,13C,3,134.8000,46.7757,0.9352,methylene adjacent to carbonyl; TMS 13C sigma=181.5757 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,13C,4,132.8660,48.7097,0.9352,"bridgehead, CIP R, one H; TMS 13C sigma=181.5757 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min"
+def2-TZVP,13C,5,150.7510,30.8247,0.9352,methylene adjacent to C4; TMS 13C sigma=181.5757 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,13C,6,147.6110,33.9648,0.9352,methylene adjacent to C1; TMS 13C sigma=181.5757 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,13C,7,129.4230,52.1527,0.9352,quaternary bridge with gem-dimethyl; TMS 13C sigma=181.5757 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,13C,8,160.6080,20.9677,0.9352,methyl on C7; TMS 13C sigma=181.5757 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,13C,9,159.7510,21.8247,0.9352,methyl on C7; TMS 13C sigma=181.5757 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,13C,10,170.1420,11.4338,0.9352,methyl on C1; TMS 13C sigma=181.5757 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,12,29.9340,1.6610,0.9352,attached to C3; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,13,29.3190,2.2760,0.9352,attached to C3; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,14,29.7460,1.8490,0.9352,attached to C4; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,15,29.6500,1.9450,0.9352,attached to C5; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,16,30.3620,1.2330,0.9352,attached to C5; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,17,29.9910,1.6040,0.9352,attached to C6; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,18,30.3240,1.2710,0.9352,attached to C6; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,19,30.8460,0.7490,0.9352,attached to C8; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,20,30.4070,1.1880,0.9352,attached to C8; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,21,30.8020,0.7930,0.9352,attached to C8; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,22,30.8520,0.7430,0.9352,attached to C9; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,23,30.9090,0.6860,0.9352,attached to C9; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,24,30.7200,0.8750,0.9352,attached to C9; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,25,30.2720,1.3230,0.9352,attached to C10; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,26,31.1660,0.4290,0.9352,attached to C10; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+def2-TZVP,1H,27,30.9130,0.6820,0.9352,attached to C10; TMS 1H sigma=31.5950 ppm; camphor wall=0.7137 min; TMS wall=0.2215 min
+pcSseg-2,13C,1,114.8640,63.9197,1.4281,"bridgehead, CIP R, methyl-bearing; TMS 13C sigma=178.7837 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min"
+pcSseg-2,13C,2,-52.5450,231.3288,1.4281,carbonyl carbon; TMS 13C sigma=178.7837 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,13C,3,130.5640,48.2198,1.4281,methylene adjacent to carbonyl; TMS 13C sigma=178.7837 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,13C,4,128.8220,49.9617,1.4281,"bridgehead, CIP R, one H; TMS 13C sigma=178.7837 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min"
+pcSseg-2,13C,5,146.9780,31.8057,1.4281,methylene adjacent to C4; TMS 13C sigma=178.7837 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,13C,6,143.5990,35.1848,1.4281,methylene adjacent to C1; TMS 13C sigma=178.7837 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,13C,7,125.2560,53.5277,1.4281,quaternary bridge with gem-dimethyl; TMS 13C sigma=178.7837 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,13C,8,156.9710,21.8127,1.4281,methyl on C7; TMS 13C sigma=178.7837 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,13C,9,156.0790,22.7047,1.4281,methyl on C7; TMS 13C sigma=178.7837 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,13C,10,166.8880,11.8957,1.4281,methyl on C1; TMS 13C sigma=178.7837 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,12,29.6660,1.6709,1.4281,attached to C3; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,13,29.0460,2.2909,1.4281,attached to C3; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,14,29.5100,1.8269,1.4281,attached to C4; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,15,29.3650,1.9719,1.4281,attached to C5; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,16,30.0910,1.2459,1.4281,attached to C5; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,17,29.7000,1.6369,1.4281,attached to C6; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,18,30.0400,1.2969,1.4281,attached to C6; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,19,30.5640,0.7729,1.4281,attached to C8; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,20,30.1180,1.2189,1.4281,attached to C8; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,21,30.5210,0.8159,1.4281,attached to C8; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,22,30.5710,0.7659,1.4281,attached to C9; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,23,30.6260,0.7109,1.4281,attached to C9; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,24,30.4440,0.8929,1.4281,attached to C9; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,25,29.9950,1.3419,1.4281,attached to C10; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,26,30.8770,0.4599,1.4281,attached to C10; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min
+pcSseg-2,1H,27,30.6230,0.7139,1.4281,attached to C10; TMS 1H sigma=31.3369 ppm; camphor wall=1.1228 min; TMS wall=0.3053 min

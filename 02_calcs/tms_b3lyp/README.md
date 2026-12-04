@@ -3,13 +3,16 @@
 This folder stores tetramethylsilane (TMS) reference calculations used to
 convert absolute shieldings into chemical shifts.
 
-## Completed Stage 1 run
+## Completed Stage 1 runs
 
 The B3LYP-D3(BJ)/def2-SVP optimization and frequency job has zero imaginary
-frequencies. The def2-TZVP GIAO reference for the production table is
+frequencies. GIAO references were calculated at def2-SVP, def2-TZVP, and
+pcSseg-2 on that fixed optimized geometry. The def2-TZVP production reference is
 13C = 181.575750 ppm and 1H = 31.595000 ppm, taken as means over the four
 equivalent carbons and twelve equivalent hydrogens. See `summary.md` and
-`summary.csv`; job inputs, selected outputs, and metadata are under `jobs/`.
+`summary.csv`; def2-TZVP and earlier job evidence is under `jobs/`, while the
+def2-SVP and pcSseg-2 NMR evidence is under
+`../basis_convergence/jobs/`.
 
 ## Required content
 

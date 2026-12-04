@@ -10,6 +10,7 @@ ORCA calculation inputs, scripts, and selected small outputs.
 | `b3lyp_opt_freq/` | B3LYP-D3/def2-SVP optimization and frequency |
 | `tms_b3lyp/` | TMS at the B3LYP level |
 | `nmr_b3lyp_tzvp/` | B3LYP/def2-TZVP GIAO NMR |
+| `basis_convergence/` | First B3LYP GIAO basis-set convergence pass |
 | `pbe0/` | PBE0 single-point GIAO NMR and TMS |
 | `tpssh/` | TPSSh single-point GIAO NMR and TMS |
 | `cpcm/` | CPCM(chloroform) NMR and TMS |

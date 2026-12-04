@@ -1,0 +1,16 @@
+Warning: RI is on but no J-basis has been assigned. Assigning Def2/J (nothing to worry about!)
+                                        WARNINGS
+                       Please study these warnings very carefully!
+================================================================================
+
+
+================================================================================
+                                       INPUT FILE
+================================================================================
+NAME = camphor_nmr_b3lyp_pcsseg2_v1.inp
+
+=== SELECTED CHECK LINES ===
+Your calculation utilizes the basis: pcSseg-2
+*           SCF CONVERGED AFTER  10 CYCLES          *
+****ORCA TERMINATED NORMALLY****
+TOTAL RUN TIME: 0 days 0 hours 1 minutes 7 seconds 343 msec

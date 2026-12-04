@@ -1,7 +1,8 @@
 # TMS reference calculations
 
 **Date:** 2026-12-05  
-**Status:** Optimization, frequencies, and def2-TZVP GIAO NMR complete  
+**Status:** Optimization, frequencies, and three-basis GIAO NMR complete
+
 **Owner:** Cui Zhihao
 
 ## Structure
@@ -32,7 +33,23 @@ The frequency job uses ORCA's larger default frequency grid, so its
 re-evaluated energy differs from the optimization final energy. The
 optimization energy remains the reported optimized-structure energy.
 
-## def2-TZVP GIAO reference
+## First-pass basis references
+
+All three GIAO calculations use the same B3LYP-D3(BJ)/def2-SVP optimized TMS
+geometry. Re-optimizing at each NMR basis would mix geometry and basis effects;
+the fixed-geometry single points isolate the basis effect for Task 1.5.
+
+| Basis | 13C mean / ppm | 13C stdev / ppm | 1H mean / ppm | 1H stdev / ppm | NMR wall / s |
+|---|---:|---:|---:|---:|---:|
+| def2-SVP | 189.102250 | 0.006449 | 31.370750 | 0.001288 | 8.209 |
+| def2-TZVP | 181.575750 | 0.008539 | 31.595000 | 0.000853 | 13.290 |
+| pcSseg-2 | 178.783750 | 0.010046 | 31.336917 | 0.000996 | 18.318 |
+
+The production reference remains the def2-TZVP value. See
+`../basis_convergence/README.md` and `04_analysis/basis_convergence.csv` for the
+shift comparison.
+
+## Production def2-TZVP reference
 
 | Nucleus | Mean sigma / ppm | Min / ppm | Max / ppm | Stdev / ppm | Equivalent atoms |
 |---|---:|---:|---:|---:|---:|
@@ -41,7 +58,8 @@ optimization energy remains the reported optimized-structure energy.
 
 The small spread confirms the expected tetrahedral symmetry. The mean values
 are used in `delta = sigma(TMS) - sigma(sample)`. Silicon-29 is not used. The
-machine-readable table is `02_calcs/tms_b3lyp/summary.csv`.
+machine-readable table for all three bases is
+`02_calcs/tms_b3lyp/summary.csv`.
 
 ## Files
 
@@ -50,8 +68,9 @@ machine-readable table is `02_calcs/tms_b3lyp/summary.csv`.
 | Initial structure | `02_calcs/tms_b3lyp/tms.xyz` |
 | Optimized structure | `02_calcs/tms_b3lyp/tms_opt.xyz` |
 | Frequency table | `02_calcs/tms_b3lyp/tms_frequencies.csv` |
-| def2-TZVP reference summary | `02_calcs/tms_b3lyp/summary.csv` |
+| Three-basis reference summary | `02_calcs/tms_b3lyp/summary.csv` |
 | Job evidence | `02_calcs/tms_b3lyp/jobs/` |
+| def2-SVP and pcSseg-2 job evidence | `02_calcs/basis_convergence/jobs/` |
 | Full outputs | `C:\Users\Cui Zhihao\QuantumChem\external_data\camphor_nmr\stage1\production\` |
 
 Full output SHA-256 values are in `02_calcs/EXTERNAL_DATA.md`.

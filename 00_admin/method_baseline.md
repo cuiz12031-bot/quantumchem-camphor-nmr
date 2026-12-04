@@ -13,7 +13,7 @@ be recorded here, in `README.md`, and in the final report.
 | Program | ORCA 6.1.1, called through ASE |
 | ORCA path on the current machine | `C:/ORCA_6.1.1/orca.exe` |
 | ORCA version evidence | Windows uninstall registry: `ORCA 6.1.1`, `DisplayVersion 6.1.1` |
-| Python | 3.12.14 (bundled Codex runtime) |
+| Python | 3.12.16 (bundled Codex runtime) |
 | ASE | 3.29.0 |
 | NumPy | 2.5.5 |
 | SciPy | 1.18.1 |
@@ -60,9 +60,19 @@ ORCA 6.1.1 将简写关键词 `D3` 实现为 Becke-Johnson 阻尼。阶段 1 的
 | Shielding method | GIAO |
 | NMR level | B3LYP/def2-TZVP |
 | Reference | Tetramethylsilane, TMS |
-| TMS treatment | Optimize and calculate at the same level as the target molecule |
+| TMS treatment | Optimize at B3LYP-D3(BJ)/def2-SVP; calculate GIAO NMR at each target NMR basis on that fixed optimized geometry |
 | Shift conversion | delta = sigma(TMS) - sigma(sample) |
 | Nuclei | 1H and 13C |
+
+For the basis comparison, the optimized TMS and camphor geometries are held
+fixed while only the NMR basis changes. This isolates the basis-set effect and
+keeps the TMS and sample treatment matched. Equivalent TMS nuclei are averaged:
+four 13C and twelve 1H sites. This is an implementation clarification, not a
+change of functional, geometry level, solvent model, or reference convention.
+
+基组比较时，TMS 与樟脑都使用固定的优化几何，只改变 NMR 基组，以单独观察基组
+效应并保持参考物与样品处理一致。TMS 等价位点取平均：4 个 13C、12 个 1H。
+这是实现说明，不改变泛函、几何级别、溶剂模型或参考约定。
 
 ## Basis-set convergence
 

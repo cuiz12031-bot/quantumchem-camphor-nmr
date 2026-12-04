@@ -149,7 +149,12 @@ is complete with zero imaginary frequencies, and the TMS plus camphor
 B3LYP/def2-TZVP GIAO NMR production pass is complete. ORCA 6.1.1 implements the `D3` simple keyword with
 Becke-Johnson damping; the method baseline records the Stage 1 level as
 B3LYP-D3(BJ)/def2-SVP. The functional, basis, task ownership, and the
-30% / 50% / 20% shares are unchanged.
+30% / 50% / 20% shares are unchanged. The first basis-set convergence pass is
+also complete: TMS and camphor GIAO NMR were run at def2-SVP, def2-TZVP, and
+pcSseg-2 on the fixed optimized geometries, and the 78-row table is stored in
+`04_analysis/basis_convergence.csv`. The 1H shifts are close to convergence at
+def2-TZVP, while the 13C shifts are not yet fully converged; the production
+table remains B3LYP/def2-TZVP. The Stage 1 handover is the remaining task.
 
 2026-11-29 完成阶段 0 审计，2026-12-03 已同步到 GitHub `main`。Word 任务清单
 v1.3 已于 2026-12-04 准备并连同管理文档更新上传；具体提交哈希见 Git 历史。
@@ -166,6 +171,10 @@ def2-SVP、def2-TZVP 和 pcSseg-2 上通过优化、频率与 GIAO NMR。
 TMS 与樟脑的 B3LYP/def2-TZVP GIAO NMR 生产计算也已完成并生成屏蔽/位移表。
 ORCA 6.1.1 的 `D3` 简写采用 Becke-Johnson 阻尼，方法基线因此将阶段 1 级别
 记为 B3LYP-D3(BJ)/def2-SVP；泛函、基组、任务分工与 30% / 50% / 20% 比例均未改变。
+第一轮基组收敛也已完成：TMS 与樟脑在固定优化几何上分别用 def2-SVP、
+def2-TZVP 和 pcSseg-2 做了 GIAO NMR，78 行结果保存在
+`04_analysis/basis_convergence.csv`。1H 在 def2-TZVP 已接近收敛，13C 尚未完全
+收敛；生产表仍采用 B3LYP/def2-TZVP。阶段 1 剩余的交付物是交接文档。
 
 Detailed evidence / 详细证据: `00_admin/stage0_status.md`.
 

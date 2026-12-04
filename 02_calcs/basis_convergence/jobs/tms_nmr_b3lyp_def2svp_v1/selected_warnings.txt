@@ -1,0 +1,16 @@
+Warning: RI is on but no J-basis has been assigned. Assigning Def2/J (nothing to worry about!)
+                                        WARNINGS
+                       Please study these warnings very carefully!
+================================================================================
+
+
+================================================================================
+                                       INPUT FILE
+================================================================================
+NAME = tms_nmr_b3lyp_def2svp_v1.inp
+
+=== SELECTED CHECK LINES ===
+Your calculation utilizes the basis: def2-SVP
+*           SCF CONVERGED AFTER   8 CYCLES          *
+****ORCA TERMINATED NORMALLY****
+TOTAL RUN TIME: 0 days 0 hours 0 minutes 8 seconds 185 msec

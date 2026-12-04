@@ -1,3 +1,7 @@
 basis,nucleus,sigma_mean_ppm,sigma_min_ppm,sigma_max_ppm,sigma_stdev_ppm,n_equivalent_atoms,job_name,wall_time_s
+def2-SVP,13C,189.102250,189.0930,189.1080,0.006449,4,tms_nmr_b3lyp_def2svp_v1,8.209
+def2-SVP,1H,31.370750,31.3690,31.3730,0.001288,12,tms_nmr_b3lyp_def2svp_v1,8.209
 def2-TZVP,13C,181.575750,181.5640,181.5830,0.008539,4,tms_nmr_b3lyp_def2tzvp_v1,13.290
 def2-TZVP,1H,31.595000,31.5940,31.5960,0.000853,12,tms_nmr_b3lyp_def2tzvp_v1,13.290
+pcSseg-2,13C,178.783750,178.7710,178.7940,0.010046,4,tms_nmr_b3lyp_pcsseg2_v1,18.318
+pcSseg-2,1H,31.336917,31.3350,31.3380,0.000996,12,tms_nmr_b3lyp_pcsseg2_v1,18.318
