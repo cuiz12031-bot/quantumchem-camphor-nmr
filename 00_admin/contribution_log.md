@@ -1,6 +1,6 @@
 # Contribution Log / Журнал вклада
 
-**Last updated / Обновлено:** 2026-12-04
+**Last updated / Обновлено:** 2026-12-05
 **Owner / Владелец:** Cui Zhihao (Цуй Чжихао)
 
 Update this file after every stage. The owner and evidence columns must match the
@@ -23,7 +23,7 @@ files actually submitted. Do not reconstruct the table from memory at the end.
 | 0 | 0.2 | Create repository structure, templates, and naming rules | Cui Zhihao | — | `README.md`, folder tree, `templates/` | Owner complete | Public repository `main` commit `972a74d`; local and remote trees match at the 2026-12-03 synchronization; collaborator API lists only the owner, with no outside collaborators; `main` blocks force pushes and deletion; see `stage0_status.md` |
 | 0 | 0.3 | Write method baseline | Cui Zhihao | — | `00_admin/method_baseline.md` | Owner complete | ORCA 6.1.1 and ASE 3.29.0 verified; Liu review pending |
 | 0 | 0.4 | Create contribution log | Cui Zhihao | — | `00_admin/contribution_log.md` | Owner complete | This file and `stage0_status.md` |
-| 1 | 1.1 | Build camphor structure and numbering figure | Cui Zhihao | 30% | `01_structure/` | Not started | — |
+| 1 | 1.1 | Build camphor structure and numbering figure | Cui Zhihao | 30% | `01_structure/` | Owner complete | PubChem CID 159055 stereochemistry verified as (1R,4R); RDKit CIP R/R; 27-atom XYZ parses with ASE; `camphor_numbered.png`, `atom_mapping.csv`, and `structure_notes.md` present |
 | 1 | 1.2 | Create ORCA templates and cheapest full test | Cui Zhihao | 30% | `02_calcs/test/` | Not started | — |
 | 1 | 1.3 | B3LYP-D3/def2-SVP optimization and frequencies | Cui Zhihao | 30% | `02_calcs/b3lyp_opt_freq/` | Not started | — |
 | 1 | 1.4 | TMS and B3LYP/def2-TZVP GIAO NMR | Cui Zhihao | 30% | `02_calcs/nmr_b3lyp_tzvp/` | Not started | — |

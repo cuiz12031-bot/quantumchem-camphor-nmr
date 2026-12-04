@@ -1,0 +1,28 @@
+atom_id,element,role,rdkit_pubchem_index,parent_carbon,notes
+1,C,heavy,1,,"bridgehead, CIP R, methyl-bearing"
+2,C,heavy,9,,carbonyl carbon
+3,C,heavy,8,,methylene adjacent to carbonyl
+4,C,heavy,4,,"bridgehead, CIP R, one H"
+5,C,heavy,3,,methylene adjacent to C4
+6,C,heavy,2,,methylene adjacent to C1
+7,C,heavy,5,,quaternary bridge with gem-dimethyl
+8,C,heavy,6,,methyl on C7
+9,C,heavy,7,,methyl on C7
+10,C,heavy,0,,methyl on C1
+11,O,heavy,10,,carbonyl oxygen
+12,H,bound to C3,25,C3,
+13,H,bound to C3,26,C3,
+14,H,bound to C4,18,C4,
+15,H,bound to C5,16,C5,
+16,H,bound to C5,17,C5,
+17,H,bound to C6,15,C6,
+18,H,bound to C6,14,C6,
+19,H,bound to C8,21,C8,
+20,H,bound to C8,20,C8,
+21,H,bound to C8,19,C8,
+22,H,bound to C9,24,C9,
+23,H,bound to C9,22,C9,
+24,H,bound to C9,23,C9,
+25,H,bound to C10,12,C10,
+26,H,bound to C10,11,C10,
+27,H,bound to C10,13,C10,
