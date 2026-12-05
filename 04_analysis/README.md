@@ -11,6 +11,13 @@ Derived data, analysis scripts, and figures.
   metadata and the fixed atom mapping.
 - `scripts/summarize_basis_convergence.py` — validates the fixed atom set and
   shift convention, then reports adjacent-basis MAE, RMS, and maximum changes.
+- `scripts/verify_stage1.py` — independently checks the Stage 1 structures,
+  full ORCA outputs, metadata, CSV tables, handover, and unchanged Word hash
+  (1,003 checks).
+- `scripts/compare_stage1_reruns.py` — compares the 15 independent 2026-12-06
+  ORCA reruns with the original results (225 exact checks).
+- `stage1_audit_2026-12-06.md` — audit scope, rerun evidence, convergence
+  values, warning correction, and external-data hashes.
 
 ## Expected files
 

@@ -4,12 +4,15 @@
 
 **Date:** 2026-12-05
 
-**Status:** Stage 1 complete; ready for Stage 2. Stage 2 has not started.
+**Status:** Stage 1 complete and independently verified on 2026-12-06; ready
+for Stage 2. Stage 2 has not started.
 
 **Git history:** Tasks 1.1-1.5 are recorded by commits `7a1bffb`, `dbb5848`,
 `0ca3e5b`, `894de83`, and `1aa7d86` on `main`. This handover is recorded by the
 commit that first adds this file; verify it with
 `git log --oneline -- 00_admin/stage1_handover.md`. No force push was used.
+The 2026-12-06 audit evidence is recorded by the commit that adds
+`04_analysis/stage1_audit_2026-12-06.md`.
 
 **Scope:** This handover covers Stage 1 only. It does not start Stage 2, does not
 change the Word task plan v1.3, and does not change the 30% / 50% / 20% shares.
@@ -49,6 +52,9 @@ change the Word task plan v1.3, and does not change the 30% / 50% / 20% shares.
 | Convergence evidence | `02_calcs/basis_convergence/jobs/` | New def2-SVP and pcSseg-2 jobs |
 | Table builder | `04_analysis/scripts/build_nmr_tables.py` | Rebuilds tables from ORCA metadata |
 | Convergence validator | `04_analysis/scripts/summarize_basis_convergence.py` | Checks row set and delta convention |
+| Static Stage 1 verifier | `04_analysis/scripts/verify_stage1.py` | 1,003 checks of structures, outputs, tables, handover, and Word hash |
+| Rerun comparator | `04_analysis/scripts/compare_stage1_reruns.py` | 225 exact comparisons against 15 fresh ORCA reruns |
+| Independent audit report | `04_analysis/stage1_audit_2026-12-06.md` | Full verification scope, evidence, and results |
 | External-data index | `02_calcs/EXTERNAL_DATA.md` | Full-output paths and SHA-256 values |
 | Full ORCA outputs | `C:\Users\Cui Zhihao\QuantumChem\external_data\camphor_nmr\stage1\` | Not committed to Git |
 
@@ -87,12 +93,40 @@ optimization energies remain the reported optimized-structure energies.
   3109.03 cm^-1.
 - All production jobs contain `ORCA TERMINATED NORMALLY`; all production
   `.err` files are empty.
-- The ORCA `WARNINGS` block is empty. The NMR outputs print ORCA's automatic
-  `Assigning Def2/J (nothing to worry about!)` auxiliary-basis notice; this is
-  not a convergence or termination failure.
+- The NMR and frequency outputs have no substantive ORCA warnings. The two
+  optimization outputs contain ORCA's standard
+  `WARNING: Geometry Optimization / Switching off AutoStart` notice; this is
+  not a convergence or termination failure. The NMR outputs also print ORCA's
+  automatic `Assigning Def2/J (nothing to worry about!)` auxiliary-basis
+  notice.
 - The SCF converged in 8-10 cycles for the NMR jobs.
 - The stereochemistry remains (1R,4R): RDKit CIP checks on both the initial and
   optimized 3D structures return C1=R and C4=R.
+
+## Independent verification
+
+All Stage 1 results were independently audited on 2026-12-06:
+
+- The static verifier made 1,003 checks with 0 failures across the original
+  structures, full outputs, metadata, frequency tables, NMR tables, convergence
+  table, handover, and unchanged Word task plan.
+- Fifteen ORCA jobs were rerun in a separate external directory: the five water
+  smoke tests, both camphor optimization/frequency jobs, both TMS
+  optimization/frequency jobs, and all six basis-convergence NMR jobs.
+- The rerun comparator made 225 checks with 0 failures. Maximum differences
+  were 0 for final SCF energies, frequencies, shielding tensors, and final
+  geometries; the TMS means and all shifts are unchanged.
+- The reruns took 575.698 s of ORCA wall time in total. This is consistent with
+  the small system, 8 MPI production jobs, and the recorded per-job times.
+- Raw rerun `.out` hashes differ from the originals because output embeds job
+  names, paths, and timestamps. Parsed numerical results are exactly equal.
+
+The audit procedure and evidence are documented in
+`04_analysis/stage1_audit_2026-12-06.md`. The only correction was documentation
+wording: the handover no longer says that every ORCA warning block is empty;
+the two optimization outputs contain the standard `WARNING: Geometry
+Optimization / Switching off AutoStart` notice. No result, method, table, or
+reuse value changed.
 
 ## Software and environment
 

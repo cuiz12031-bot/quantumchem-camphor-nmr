@@ -157,6 +157,12 @@ def2-TZVP, while the 13C shifts are not yet fully converged; the production
 table remains B3LYP/def2-TZVP. The Stage 1 handover is complete in
 `00_admin/stage1_handover.md`; Stage 2 has not started.
 
+An independent audit on 2026-12-06 reran all five smoke tests and all ten
+production jobs. Every final energy, frequency, shielding, and optimized
+geometry reproduced exactly, with no change to any production table. The only
+correction was documentation wording for ORCA's standard optimization
+auto-start warning; see `04_analysis/stage1_audit_2026-12-06.md`.
+
 2026-11-29 完成阶段 0 审计，2026-12-03 已同步到 GitHub `main`。Word 任务清单
 v1.3 已于 2026-12-04 准备并连同管理文档更新上传；具体提交哈希见 Git 历史。
 仓库公开，访客只读；本地与远端在最新 `main` 上逐文件一致。
@@ -178,8 +184,13 @@ def2-TZVP 和 pcSseg-2 做了 GIAO NMR，78 行结果保存在
 收敛；生产表仍采用 B3LYP/def2-TZVP。阶段 1 交接文档已完成，见
 `00_admin/stage1_handover.md`；阶段 2 尚未开始。
 
-Detailed evidence / 详细证据: `00_admin/stage0_status.md` and
-`00_admin/stage1_handover.md`.
+2026-12-06 的独立审计重新运行了 5 个烟测和 10 个生产任务，所有最终能量、频率、
+屏蔽常数和优化几何均精确复现，生产表无需改动。唯一修正是文档中关于 ORCA
+优化自动启动标准警告的措辞；详见 `04_analysis/stage1_audit_2026-12-06.md`。
+
+Detailed evidence / 详细证据: `00_admin/stage0_status.md`,
+`00_admin/stage1_handover.md`, and
+`04_analysis/stage1_audit_2026-12-06.md`.
 
 ## Основные файлы / 主要文件
 

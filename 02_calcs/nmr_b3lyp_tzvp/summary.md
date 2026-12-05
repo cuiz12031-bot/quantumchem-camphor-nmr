@@ -43,8 +43,10 @@ Stage 2/3 work.
 
 ## Warnings
 
-The ORCA warnings section is empty. The output contains no `WARNING` or
-`ERROR` line.
+The ORCA `WARNINGS` block is empty. The output contains ORCA's automatic
+lower-case `Warning: RI is on but no J-basis has been assigned. Assigning
+Def2/J (nothing to worry about!)` notice, but no substantive warning or
+`ERROR` line. This notice is not a convergence or termination failure.
 
 ## Files
 

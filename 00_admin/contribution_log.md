@@ -1,6 +1,6 @@
 # Contribution Log / Журнал вклада
 
-**Last updated / Обновлено:** 2026-12-05
+**Last updated / Обновлено:** 2026-12-06
 **Owner / Владелец:** Cui Zhihao (Цуй Чжихао)
 
 Update this file after every stage. The owner and evidence columns must match the
@@ -45,6 +45,26 @@ files actually submitted. Do not reconstruct the table from memory at the end.
 | 3 | 3.5 | Prepare slides | Cui Zhihao | 20% | `06_defense/slides.pptx` | Not started | — |
 | 4 | 4.1 | Liu reviews final draft | Liu Yixiang | — | `06_defense/review_comments.md` | Not started | Email or repository |
 | 4 | 4.2 | Final QA and submission | Both | — | Submission package | Not started | — |
+
+## Stage 1 independent verification / Независимая проверка этапа 1
+
+**Date:** 2026-12-06
+
+All results for Tasks 1.1-1.6 were rechecked against the committed inputs,
+external full outputs, derived tables, and 15 fresh ORCA reruns. The static
+verifier made 1,003 checks with 0 failures, and the rerun comparator made 225
+checks with 0 failures. Final energies, frequencies, shielding tensors, and
+final geometries reproduced exactly; no production value or table changed.
+
+The only correction was documentation wording about ORCA warnings. The two
+optimization outputs contain the standard
+`WARNING: Geometry Optimization / Switching off AutoStart` notice; this is not
+a convergence failure. The handover and NMR summary now state this accurately.
+
+Evidence: `04_analysis/stage1_audit_2026-12-06.md`,
+`04_analysis/scripts/verify_stage1.py`,
+`04_analysis/scripts/compare_stage1_reruns.py`, and the external audit manifests
+indexed in `02_calcs/EXTERNAL_DATA.md`.
 
 ## Document revisions / Версии документов
 
