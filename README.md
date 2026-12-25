@@ -155,7 +155,7 @@ pcSseg-2 on the fixed optimized geometries, and the 78-row table is stored in
 `04_analysis/basis_convergence.csv`. The 1H shifts are close to convergence at
 def2-TZVP, while the 13C shifts are not yet fully converged; the production
 table remains B3LYP/def2-TZVP. The Stage 1 handover is complete in
-`00_admin/stage1_handover.md`; Stage 2 has not started.
+`00_admin/stage1_handover.md`.
 
 An independent audit on 2026-12-06 reran all five smoke tests and all ten
 production jobs. Every final energy, frequency, shielding, and optimized
@@ -182,11 +182,37 @@ ORCA 6.1.1 的 `D3` 简写采用 Becke-Johnson 阻尼，方法基线因此将阶
 def2-TZVP 和 pcSseg-2 做了 GIAO NMR，78 行结果保存在
 `04_analysis/basis_convergence.csv`。1H 在 def2-TZVP 已接近收敛，13C 尚未完全
 收敛；生产表仍采用 B3LYP/def2-TZVP。阶段 1 交接文档已完成，见
-`00_admin/stage1_handover.md`；阶段 2 尚未开始。
+`00_admin/stage1_handover.md`。
 
 2026-12-06 的独立审计重新运行了 5 个烟测和 10 个生产任务，所有最终能量、频率、
 屏蔽常数和优化几何均精确复现，生产表无需改动。唯一修正是文档中关于 ORCA
 优化自动启动标准警告的措辞；详见 `04_analysis/stage1_audit_2026-12-06.md`。
+
+On 2026-12-17 Cui Zhihao independently completed Stages 2A-2C locally on this
+computer. This round did not contact Liu Yixiang, did not record a Liu Yixiang
+submission, and did not push or otherwise change the remote repository. The
+local Stage 2 evidence and caveats are recorded in
+`00_admin/contribution_log.md` and `05_report/section_2C.md`.
+
+2026-12-17，崔智豪在本机独立完成了阶段 2A–2C。本轮未联系刘译翔，未将任何工作
+记作刘译翔的提交，也未 push 或改变远程仓库。阶段 2 的证据、限制和已知问题见
+`00_admin/contribution_log.md` 与 `05_report/section_2C.md`。
+
+On 2026-12-24 Stage 3 was completed locally by the Codex execution agent under
+Cui Zhihao's explicit instruction. The final 1H/13C tables, MAE and
+sample-in/LOO comparisons, four final figures, bilingual Chinese/Russian
+reports, and seven-slide Russian defense deck are available in `04_analysis/`,
+`05_report/`, and `06_defense/`. The independent verifier passed **5777 checks
+with 0 failures**. No contact, email, push, remote edit, formal Stage 4
+submission, receipt filing, final mock defense, or external delivery was
+performed. The nominal task division and the 30% / 50% / 20% shares are
+unchanged.
+
+2026-12-24，阶段 3 已由崔智豪明确委托的本地 Codex 执行代理完成。最终 1H/13C
+归属、MAE 与样本内/LOO 比较、四张最终图、中文和俄文报告及 7 页俄文答辩稿已生成；
+独立验证器通过 5777 项检查、0 失败。本轮未联系任何人，未发邮件、未 push、未改
+远程仓库，也未开始阶段 4 的正式提交、回执整理、最终模拟答辩或外发。原任务分工
+和 30% / 50% / 20% 比例未改动。
 
 Detailed evidence / 详细证据: `00_admin/stage0_status.md`,
 `00_admin/stage1_handover.md`, and

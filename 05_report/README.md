@@ -2,6 +2,19 @@
 
 Report drafts, final report, and contribution statement.
 
+## Stage 3 final drafts
+
+The local Stage 3 final drafts are `final_draft_zh.docx` and
+`final_draft_ru.docx`, with matching rendered PDFs
+`final_draft_zh.pdf` (6 A4 pages) and `final_draft_ru.pdf` (7 A4 pages).
+They use the same ten 1H and ten 13C observations, four source figures,
+metrics, fitting coefficients, limitations, confidence statement, references,
+contribution statement, and archive index. `scripts/build_final_report.py`
+generates both DOCX files; `scripts/export_word_pdf.ps1` renders the PDFs.
+
+These are Stage 3 local drafts only. They have not been submitted or sent
+externally. `section_2C.md` remains the preserved pre-Stage-3 record.
+
 ## Expected files
 
 - `final_draft.docx` — working draft.

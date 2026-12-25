@@ -1,6 +1,6 @@
 # Contribution Log / Журнал вклада
 
-**Last updated / Обновлено:** 2026-12-06
+**Last updated / Обновлено:** 2026-12-24
 **Owner / Владелец:** Cui Zhihao (Цуй Чжихао)
 
 Update this file after every stage. The owner and evidence columns must match the
@@ -11,6 +11,7 @@ files actually submitted. Do not reconstruct the table from memory at the end.
 - `Not started`
 - `In progress`
 - `Owner complete` — owner deliverable exists and is verified; external review or acceptance is not yet recorded
+- `Completed locally — independent execution` — the named nominal task owner did not submit it; work was completed and verified locally under Cui Zhihao's explicit authorization, without contact or remote upload. The Stage 3 local Codex execution agent is identified separately in the Stage 3 record.
 - `Submitted`
 - `Accepted`
 - `Blocked`
@@ -29,22 +30,232 @@ files actually submitted. Do not reconstruct the table from memory at the end.
 | 1 | 1.4 | TMS and B3LYP/def2-TZVP GIAO NMR | Cui Zhihao | 30% | `02_calcs/nmr_b3lyp_tzvp/` | Owner complete | TMS optimized at B3LYP-D3(BJ)/def2-SVP with 0 imaginary frequencies; TMS and camphor B3LYP/def2-TZVP GIAO NMR normal; `04_analysis/nmr_b3lyp_tzvp.csv` has 10 C and 16 H rows with sigma and delta; TMS 13C = 181.575750 ppm, 1H = 31.595000 ppm |
 | 1 | 1.5 | First basis-set convergence pass | Cui Zhihao | 30% | `04_analysis/basis_convergence.csv` | Owner complete | Six B3LYP GIAO NMR jobs normal (TMS and camphor at def2-SVP, def2-TZVP, pcSseg-2) on fixed B3LYP-D3(BJ)/def2-SVP geometries; 78 rows, 10 C + 16 H per basis; delta check 0 mismatches; TMS means 13C/1H = 189.1023/31.3708, 181.5758/31.5950, 178.7838/31.3369 ppm; 1H near convergence, 13C TZVP->pcSseg-2 MAE 1.7340 ppm; evidence in `02_calcs/basis_convergence/` and external index |
 | 1 | 1.6 | Stage 1 handover note | Cui Zhihao | 30% | `00_admin/stage1_handover.md` | Owner complete | Handover lists 1.1-1.5 evidence, final energies, 0 imaginary frequencies, ORCA 6.1.1, TMS references for three bases, atom numbering, known issues, Stage 2 reuse data, and the TMS same-level interpretation; Liu Yixiang draft included with send status explicitly `not sent` |
-| 2A | 2A.1 | SDBS 1H/13C peak tables | Liu Yixiang | 10% | `03_experiment/exp_1H.csv`, `exp_13C.csv` | Not started | Email submission |
-| 2A | 2A.2 | Literature notes | Liu Yixiang | 10% | `03_experiment/refs.md` | Not started | Email submission |
-| 2A | 2A.3 | Atom-numbering check | Liu Yixiang | 10% | `03_experiment/numbering_check.md` | Not started | Email submission |
-| 2B | 2B.1 | PBE0 single-point GIAO NMR + TMS | Liu Yixiang | 20% | `02_calcs/pbe0/`, `04_analysis/functional.csv` | Not started | Email submission |
-| 2B | 2B.2 | TPSSh single-point GIAO NMR + TMS | Liu Yixiang | 20% | `02_calcs/tpssh/`, `04_analysis/functional.csv` | Not started | Email submission |
-| 2B | 2B.3 | CPCM(chloroform) NMR + TMS | Liu Yixiang | 20% | `02_calcs/cpcm/`, `04_analysis/solvent.csv` | Not started | Email submission |
-| 2C | 2C.1 | 13C assignment table | Liu Yixiang | 20% | `04_analysis/assignment_13C.csv` | Not started | Email submission |
-| 2C | 2C.2 | 13C comparison plot | Liu Yixiang | 20% | `04_analysis/plot_13C.png` | Not started | Email submission |
-| 2C | 2C.3 | Report sections: literature, experiment, 13C | Liu Yixiang | 20% | `05_report/section_2C.md` | Not started | Email submission |
-| 3 | 3.1 | Final 1H assignment and 13C check | Cui Zhihao | 20% | `04_analysis/assignment_1H.csv` | Not started | — |
-| 3 | 3.2 | MAE, maximum deviation, linear correction | Cui Zhihao | 20% | `04_analysis/mae.csv`, `linear_fit.csv` | Not started | — |
-| 3 | 3.3 | Final comparison figures and tables | Cui Zhihao | 20% | `04_analysis/final_*` | Not started | — |
-| 3 | 3.4 | Merge final report | Cui Zhihao | 20% | `05_report/final_draft.docx` | Not started | — |
-| 3 | 3.5 | Prepare slides | Cui Zhihao | 20% | `06_defense/slides.pptx` | Not started | — |
+| 2A | 2A.1 | SDBS 1H/13C peak tables | Liu Yixiang | 10% | `03_experiment/exp_1H.csv`, `exp_13C.csv` | Completed locally — independent execution | Cui Zhihao, 2026-12-17; no Liu contact/submission. `exp_1H.csv` has 10 SDBS-4329 assigned entries and `sdbs_1H_raw_peaks.csv` has the 28-row SDBS listing. Official SDBS 13C endpoint timed out and its mirror supplied no numeric table; `exp_13C.csv` therefore uses ten BMRB bmse001230 CDCl3/500 MHz assignments without merging sources |
+| 2A | 2A.2 | Literature notes | Liu Yixiang | 10% | `03_experiment/refs.md` | Completed locally — independent execution | Cui Zhihao, 2026-12-17; records SDBS/BMRB/NP-MRD links, frequency/solvent caveats, copyright rule, and two DOI-verified NMR method/benchmark references |
+| 2A | 2A.3 | Atom-numbering check | Liu Yixiang | 10% | `03_experiment/numbering_check.md` | Completed locally — independent execution | Cui Zhihao, 2026-12-17; BMRB carbon connectivity mapped to project C1–C10; C8/C9 remain an ambiguous methyl pair; SDBS letters are not atom numbers |
+| 2B | 2B.1 | PBE0 single-point GIAO NMR + TMS | Liu Yixiang | 20% | `02_calcs/pbe0/`, `04_analysis/functional.csv` | Completed locally — independent execution | Six-job Stage 2 evidence table: PBE0 gas camphor/TMS normal with SCF 10, camphor/TMS walls 42.208/15.209 s; TMS means 13C/1H 186.280000/31.431500 ppm; summary 26 rows; `.err` empty |
+| 2B | 2B.2 | TPSSh single-point GIAO NMR + TMS | Liu Yixiang | 20% | `02_calcs/tpssh/`, `04_analysis/functional.csv` | Completed locally — independent execution | TPSSh gas camphor/TMS normal with SCF 10, walls 53.488/16.570 s; TMS means 13C/1H 185.966750/31.658917 ppm; summary 26 rows; `.err` empty |
+| 2B | 2B.3 | CPCM(chloroform) NMR + TMS | Liu Yixiang | 20% | `02_calcs/cpcm/`, `04_analysis/solvent.csv` | Completed locally — independent execution | B3LYP/def2-TZVP CPCM(CHLOROFORM) camphor/TMS normal with SCF 10, walls 55.308/14.282 s; matched TMS means 13C/1H 182.570750/31.577000 ppm; 52-row gas/CPCM table; `.err` empty |
+| 2C | 2C.1 | 13C assignment table | Liu Yixiang | 20% | `04_analysis/assignment_13C.csv` | Completed locally — independent execution | 10 carbon rows trace to BMRB ambiguity codes and B3LYP/def2-TZVP gas sigma/delta; C1/C7 and C3/C4 adjacent rank reversals retained; C8/C9 explicitly marked `ambiguous_pair` with both trial deviations |
+| 2C | 2C.2 | 13C comparison plot | Liu Yixiang | 20% | `04_analysis/plot_13C.png` | Completed locally — independent execution | Generated from `assignment_13C.csv`; identity line only, no regression; C8/C9 marked as unresolved exchange |
+| 2C | 2C.3 | Report sections: literature, experiment, 13C | Liu Yixiang | 20% | `05_report/section_2C.md` | Completed locally — independent execution | Cui Zhihao, 2026-12-17; documents sources, calculation/reference, all ten deviations, what calculation supports, C8/C9 ambiguity, and why computed ranking alone cannot uniquely assign C1/C7 or C3/C4 |
+| 3 | 3.1 | Final 1H assignment and 13C check | Cui Zhihao | 20% | `04_analysis/assignment_1H.csv`, `assignment_13C_stage3.csv` | Completed locally — independent execution | Local Codex execution agent under Cui Zhihao's explicit instruction, 2026-12-24. All 16 H atom IDs are covered as 7 single H plus 3 methyl groups; n=10. All 10 C IDs retained; Stage 2 pairing preserved and C1/C7, C3/C4, C8/C9 confirmation limits stated |
+| 3 | 3.2 | MAE, maximum deviation, linear correction | Cui Zhihao | 20% | `04_analysis/mae.csv`, `linear_fit.csv` | Completed locally — independent execution | 18 MAE and 18 fit rows recomputed; 1H direct/corrected/LOO MAE 0.106767/0.030467/0.038824 ppm; 13C 4.840790/2.893257/3.522392 ppm; sample-in and LOO separated |
+| 3 | 3.3 | Final comparison figures and tables | Cui Zhihao | 20% | `04_analysis/final_*.png`, `final_shift_sensitivity.csv` | Completed locally — independent execution | Four high-resolution PNGs and five separate contrasts for basis, functional, and CPCM; generated by `plot_stage3.py`; labels rendered without overlap |
+| 3 | 3.4 | Merge final report | Cui Zhihao | 20% | `05_report/final_draft_zh.docx`, `final_draft_ru.docx` and PDFs | Completed locally — independent execution | Chinese 6 pages, Russian 7 pages; same data, figures, numerical conclusions, limitations, references, contribution statement, and archive index; PDF layout checked |
+| 3 | 3.5 | Prepare slides | Cui Zhihao | 20% | `06_defense/slides.pptx`, `slides_preview.pdf` | Completed locally — independent execution | Russian formal deck, 7 slides, 2 native tables, 7 timed note sets with Chinese review notes; planned 425 s (7:05); finalizer and rendered-page QA passed |
 | 4 | 4.1 | Liu reviews final draft | Liu Yixiang | — | `06_defense/review_comments.md` | Not started | Email or repository |
 | 4 | 4.2 | Final QA and submission | Both | — | Submission package | Not started | — |
+
+## Stage 3 local completion and verification
+
+**Date:** 2026-12-24
+**Actual local executor:** Codex execution agent, acting under Cui Zhihao's
+explicit instruction in this round. Cui Zhihao remains the project owner and
+retains scientific responsibility. No Stage 3 work is recorded as a Liu
+Yixiang submission.
+**Collaboration record:** This round stayed local. No message, email, chat, or
+notification was sent to Liu Yixiang or the instructor. No GitHub push, remote
+edit, Stage 4 formal submission, receipt filing, final mock defense, or final
+external delivery was performed. The method baseline, task plan, nominal
+division, and 30% / 50% / 20% proportions were not changed.
+
+### Stage 3 deliverables
+
+- Final assignments: `04_analysis/assignment_1H.csv` and
+  `04_analysis/assignment_13C_stage3.csv`. The original
+  `assignment_13C.csv` remains unchanged as Stage 2 evidence.
+- Error and calibration tables: `04_analysis/mae.csv`,
+  `04_analysis/linear_fit.csv`, and
+  `04_analysis/final_shift_sensitivity.csv`.
+- Final figures: `final_plot_1H.png`, `final_plot_13C.png`,
+  `final_comparison_mae.png`, and `final_shift_sensitivity.png`.
+- Reports: `05_report/final_draft_zh.docx`, `final_draft_ru.docx`, and their
+  PDF exports.
+- Defense: `06_defense/slides.pptx` and `slides_preview.pdf`.
+- Reproduction and audit: `04_analysis/scripts/build_stage3_analysis.py`,
+  `plot_stage3.py`, `verify_stage3.py`,
+  `05_report/scripts/build_final_report.py`,
+  `export_word_pdf.ps1`, `06_defense/scripts/build_slides.mjs`,
+  `prepare_slide_assets.py`, `export_slides_pdf.ps1`,
+  `04_analysis/stage3_protected_hashes.csv`, and
+  `04_analysis/stage3_validation_report.md`.
+
+### Primary numerical evidence
+
+At the fixed B3LYP/def2-TZVP gas GIAO level with a same-level four-carbon and
+twelve-hydrogen TMS average:
+
+| Nucleus | n | Direct MAE, ppm | Max abs. deviation, ppm | Corrected MAE, ppm | LOO MAE, ppm |
+|---|---:|---:|---:|---:|---:|
+| 1H | 10 environments (16 H atoms) | 0.106767 | 0.187000 (H12, tentative) | 0.030467 | 0.038824 |
+| 13C | 10 atoms | 4.840790 | 15.686400 (C1) | 2.893257 | 3.522392 |
+
+The 1H fit is `a=31.65151062 ppm`, `b=-0.96735772`,
+`R2=0.99480866`; the 13C fit is `a=177.99905495 ppm`,
+`b=-1.00296368`, `R2=0.99285885`. After calibration, the 13C maximum
+absolute deviation is still `11.935595 ppm` (C1). Calibration is sample-in and
+is not an independent validation; the leave-one-out MAE is recorded separately.
+
+The 1H numerical rank baseline is A/H13, B/H15, C/H14, D/H12, E/H17, F/H18,
+G/H16, J/H19-H21, K/H25-H27, and L/H22-H24. SDBS supplies no atom-specific map,
+multiplicity, or integration. F/G share the rounded position 1.370 ppm;
+H16/H18 overlap, C8/C9 are a BMRB ambiguity-code-4 pair, and C10 remains
+tentative in 1H. For 13C, C2, C5, C6, and C10 are supported by both BMRB and
+calculation order; C1/C7 and C3/C4 are BMRB-unique but not calculation-confirmed;
+C8/C9 remain unresolved.
+
+The separate matched-level atomic sensitivity values are recorded in
+`04_analysis/final_shift_sensitivity.csv`. In particular,
+def2-TZVP -> pcSseg-2 changes 13C by mean/max
+`1.733990/7.443000 ppm` (maximum C2) and 1H by
+`0.023163/0.032900 ppm` (maximum H17). CPCM(chloroform) changes 13C by
+`1.638720/8.239000 ppm` (maximum C2) and 1H by
+`0.073312/0.182000 ppm` (maximum H25).
+
+### Reproduction and validation record
+
+The actual local commands are recorded in
+`04_analysis/stage3_validation_report.md`. The final non-interactive command:
+
+```text
+python 04_analysis/scripts/verify_stage3.py
+```
+
+returned:
+
+```text
+Checks: 5777
+Failures: 0
+STAGE 3 AUDIT PASS
+```
+
+The verifier independently parsed all twelve full external ORCA outputs,
+rebuilt matched TMS means and all sigma/delta values, recomputed all assignment
+rows, 18 MAE rows, 18 linear fits, leave-one-out values, and 10 sensitivity
+rows. It checked complete atom/group coverage, source-peak use, units, n,
+confidence enums, empty values, and C8/C9/F-G caveats. It also verified all 259
+stable Stage 1/Stage 2/midterm deliverable hashes; the Office lock file
+`~$…docx` is excluded because the application deleted it and it is not a
+deliverable. The unchanged task-plan SHA-256 is
+`DECB11CB40F3A4F0BA717C046E4762CA81964752A0FDEC258FD979C8F9D12696`.
+
+The Chinese report has 6 A4 pages and the Russian report 7 A4 pages. The
+PowerPoint deck has 7 slides, 2 native tables, speaker notes on all 7 slides,
+and a planned duration of 425 s. The finalizer reported zero package/layout
+findings, all seven slide renders and all thirteen report pages were visually
+reviewed, and the PDF text-bound/encoding checks passed.
+
+## Stage 2 local completion and verification
+
+**Date:** 2026-12-17
+**Execution:** Cui Zhihao, independently on this computer
+**Collaboration record:** No contact, email, chat, or notification was sent to
+Liu Yixiang. No work in this section is recorded as a Liu Yixiang submission.
+No GitHub push or other remote change was made. Nominal owners, task shares,
+method settings, and the Word task plan were not changed.
+
+Completed deliverables:
+
+- Stage 2A experimental tables and notes:
+  `03_experiment/exp_1H.csv` (10 SDBS-4329 assigned entries),
+  `sdbs_1H_raw_peaks.csv` (28 raw SDBS rows), `exp_13C.csv` (10 BMRB
+  bmse001230 rows), `refs.md`, and `numbering_check.md`.
+- Stage 2B calculations and summaries:
+  `02_calcs/pbe0/`, `02_calcs/tpssh/`, and `02_calcs/cpcm/`, plus
+  `04_analysis/functional.csv` (78 rows) and `04_analysis/solvent.csv`
+  (52 rows). Conditional task 2B.4 is N/A because every required job completed
+  at `def2-TZVP`.
+- Stage 2C analysis: `04_analysis/assignment_13C.csv` (10 rows),
+  `04_analysis/plot_13C.png`, and `05_report/section_2C.md`.
+- Evidence: six small job directories under the three method folders, two smoke
+  directories under `02_calcs/test/stage2_smoke/`, `02_calcs/stage2_evidence.csv`,
+  `02_calcs/test/stage2_smoke/task_evidence.csv`, and eight new rows in
+  `02_calcs/EXTERNAL_DATA.md`.
+
+Key calculated values:
+
+| Model | Matched 13C TMS mean / ppm | Matched 1H TMS mean / ppm | Camphor energy / Ha | Camphor SCF cycles | Camphor / TMS wall / s |
+|---|---:|---:|---:|---:|---:|
+| PBE0/def2-TZVP gas | 186.280000 | 31.431500 | -465.543294080976 | 10 | 42.208 / 15.209 |
+| TPSSh/def2-TZVP gas | 185.966750 | 31.658917 | -466.126678314034 | 10 | 53.488 / 16.570 |
+| B3LYP/def2-TZVP CPCM(chloroform) | 182.570750 | 31.577000 | -465.795363898703 | 10 | 55.308 / 14.282 |
+
+All six production jobs used ORCA
+`Program Version 6.1.1  -  RELEASE   -`, returned code 0, ended with
+`ORCA TERMINATED NORMALLY`, produced 27 camphor / 17 TMS shielding rows, and
+had zero-byte `.err`. Actual output checks confirm `def2-TZVP`, GIAO,
+PBE/PBE or TPSS/TPSS or B88/LYP as appropriate, gas phase for PBE0/TPSSh, and
+`CPCM SOLVATION MODEL` / `CHLOROFORM` for the solvent jobs. Each TMS reference was
+recomputed at the same functional, basis, phase/solvent, and fixed geometry;
+the four carbon and twelve hydrogen shieldings were averaged separately.
+
+Reproducible verification:
+
+```text
+python 04_analysis/scripts/build_stage2_tables.py
+python 04_analysis/scripts/build_assignment_13C.py
+python 04_analysis/scripts/plot_assignment_13C.py
+python 04_analysis/scripts/verify_stage2.py
+```
+
+The independent Stage 2 verifier made **880 checks with 0 failures**. It checked
+all six production jobs and two smoke jobs against the original full outputs,
+the 10-carbon/16-hydrogen camphor domain, the 4-carbon/12-hydrogen TMS domain,
+sigma and delta values in every summary row, energy/SCF/wall evidence, hashes,
+empty stderr, fixed geometries, experimental row domains, assignment
+deviations, evidence paths, and the PNG signature.
+
+Two scientific limits remain explicit:
+
+1. The official SDBS endpoint timed out on 2026-12-17. Its 1H numeric table was
+   transcribed from an accessible mirror, while its mirrored 13C page supplied
+   only an image. No SDBS 13C peak positions were digitized or invented.
+   `exp_13C.csv` therefore uses the traceable BMRB CDCl3/500 MHz dataset alone;
+   the SDBS and BMRB datasets were not merged.
+2. BMRB ambiguity code 4 keeps project C8/C9 unresolved as a pair. The
+   B3LYP/def2-TZVP gas calculation also exchanges adjacent ranks for C1/C7 and
+   C3/C4, and its C1 deviation is +15.6864 ppm. `assignment_13C.csv` preserves
+   the experimental mapping rather than relabeling atoms to improve the plot.
+
+### Stage 2 independent recheck
+
+On 2026-12-17 the six Stage 2 production outputs and two smoke outputs were
+re-read from the external full outputs, without relying on the generated
+summary values. All energies, SCF counts, shieldings, timing records, input and
+output hashes, fixed-geometry checks, matched TMS means, sigma values, deltas,
+functional rows, solvent rows, and 13C assignment deviations reproduced. The
+eight rows in `02_calcs/EXTERNAL_DATA.md` matched the full output hashes.
+The exact input `geometry.xyz` files matched the fixed Stage 1 references. The
+evidence copies named `final_geometry.xyz` were reconstructed from ORCA's
+printed Cartesian block, which is rounded to eight decimal places; their
+largest coordinate difference from the exact input is below `5.0e-7` Angstrom,
+and no production job requested a geometry optimization. The outputs also
+confirm ORCA's default RIJCOSX treatment for both SCF and GIAO, the same default
+present in the Stage 1 NMR outputs; no new RI keyword was introduced.
+
+The BMRB `bmse001230` NMR-STAR file was downloaded again at review time
+(SHA-256 `5F44E6BD41798621436A133DC13FBD9987FB6413D99E65A7B7D05BCA3FF6C00A`).
+Its ten 13C shifts, CDCl3/500 MHz/298 K/TMS conditions, ambiguity codes, proton
+ambiguities, and heavy-atom connectivity again matched the repository tables.
+The complete heavy-atom graph has exactly two automorphisms: identity and the
+exchange of the two methyl carbons BMRB C1/C2 mapped to project C8/C9. The
+official SDBS endpoint still timed out, so no source value or source choice was
+changed.
+
+The recheck corrected two presentation/evidence issues without changing any
+calculated shielding, TMS mean, delta, energy, timing, or assignment value.
+The expanded 13C inset axes were increased from 62 to 66 ppm so the C1 point
+and label are fully visible. The evidence `warnings` columns now record ORCA's
+standard automatic `Def2/J` auxiliary-basis notice for all eight Stage 2 jobs
+and the normal TPSSh meta-GGA GIAO `tau = Dobson` note. The method READMEs now
+distinguish ORCA total time from the process wall time used in the tables.
+
+After regeneration, the SHA-256 values of `functional.csv`, `solvent.csv`,
+`assignment_13C.csv`, and all three method `summary.csv` files were unchanged.
+Only the evidence CSV files and `plot_13C.png` changed, together with their
+scripts and documentation. The Stage 2 verifier now makes 880 checks with
+0 failures.
 
 ## Stage 1 independent verification / Независимая проверка этапа 1
 

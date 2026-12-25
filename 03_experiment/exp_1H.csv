@@ -1,0 +1,11 @@
+peak_id,atom_assignment,shift_ppm,multiplicity,integration,solvent,frequency_MHz,source_id,notes
+SDBS-1H-A,unassigned,2.360,not_reported,not_reported,CDCl3,89.56,SDBS-4329-1H,"SDBS assigned shift A; record states 90 MHz in CDCl3, 89.56 MHz, 0.042 g in 0.5 mL, (+)-camphor; table states the assigned shifts were obtained at 400 MHz"
+SDBS-1H-B,unassigned,2.094,not_reported,not_reported,CDCl3,89.56,SDBS-4329-1H,"SDBS assigned shift B; frequency field is the SDBS spectrum frequency; assigned shifts were obtained at 400 MHz"
+SDBS-1H-C,unassigned,1.960,not_reported,not_reported,CDCl3,89.56,SDBS-4329-1H,"SDBS assigned shift C; frequency field is the SDBS spectrum frequency; assigned shifts were obtained at 400 MHz"
+SDBS-1H-D,unassigned,1.848,not_reported,not_reported,CDCl3,89.56,SDBS-4329-1H,"SDBS assigned shift D; frequency field is the SDBS spectrum frequency; assigned shifts were obtained at 400 MHz"
+SDBS-1H-E,unassigned,1.680,not_reported,not_reported,CDCl3,89.56,SDBS-4329-1H,"SDBS assigned shift E; frequency field is the SDBS spectrum frequency; assigned shifts were obtained at 400 MHz"
+SDBS-1H-F,unassigned,1.370,not_reported,not_reported,CDCl3,89.56,SDBS-4329-1H,"SDBS assigned shift F; same rounded position as G; frequency field is the SDBS spectrum frequency"
+SDBS-1H-G,unassigned,1.370,not_reported,not_reported,CDCl3,89.56,SDBS-4329-1H,"SDBS assigned shift G; same rounded position as F; frequency field is the SDBS spectrum frequency"
+SDBS-1H-J,unassigned,0.961,not_reported,not_reported,CDCl3,89.56,SDBS-4329-1H,"SDBS assigned shift J; letters H and I are absent from the SDBS assignment table; assigned shifts were obtained at 400 MHz"
+SDBS-1H-K,unassigned,0.915,not_reported,not_reported,CDCl3,89.56,SDBS-4329-1H,"SDBS assigned shift K; frequency field is the SDBS spectrum frequency; assigned shifts were obtained at 400 MHz"
+SDBS-1H-L,unassigned,0.838,not_reported,not_reported,CDCl3,89.56,SDBS-4329-1H,"SDBS assigned shift L; frequency field is the SDBS spectrum frequency; assigned shifts were obtained at 400 MHz"

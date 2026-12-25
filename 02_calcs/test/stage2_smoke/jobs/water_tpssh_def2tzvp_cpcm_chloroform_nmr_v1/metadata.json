@@ -1,0 +1,75 @@
+{
+  "job_name": "water_tpssh_def2tzvp_cpcm_chloroform_nmr_v1",
+  "simple_keywords": "TPSSh def2-TZVP CPCM(chloroform) NMR",
+  "charge": 0,
+  "multiplicity": 1,
+  "nprocs": 4,
+  "maxcore_mb_per_process": 1000,
+  "orca_executable": "C:\\ORCA_6.1.1\\orca.exe",
+  "command": "C:\\ORCA_6.1.1\\orca.exe water_tpssh_def2tzvp_cpcm_chloroform_nmr_v1.inp > water_tpssh_def2tzvp_cpcm_chloroform_nmr_v1.out 2> water_tpssh_def2tzvp_cpcm_chloroform_nmr_v1.err",
+  "working_directory": "C:\\Users\\Cui Zhihao\\QuantumChem\\external_data\\camphor_nmr\\stage2\\smoke\\water_tpssh_def2tzvp_cpcm_chloroform_nmr_v1",
+  "input_sha256": "B3EE43FD38FD817E17C7969E11B1BD5E627E108A05FCA440C79C060CF085CA8E",
+  "output_sha256": "15A9883C41A7B5992756545EC0EDB3E0BE6B05AB6FF6031EB10D6C6ABEF609C1",
+  "error_sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+  "started_at": "2026-12-17T02:59:40+08:00",
+  "finished_at": "2026-12-17T02:59:43+08:00",
+  "wall_time_seconds": 3.782,
+  "wall_time_minutes": 0.063,
+  "return_code": 0,
+  "final_geometry_file": "C:\\Users\\Cui Zhihao\\QuantumChem\\external_data\\camphor_nmr\\stage2\\smoke\\water_tpssh_def2tzvp_cpcm_chloroform_nmr_v1\\final_geometry.xyz",
+  "final_geometry_source": "output_cartesian",
+  "final_geometry_atom_count": 3,
+  "version_lines": [
+    "                         Program Version 6.1.1  -  RELEASE   -"
+  ],
+  "final_single_point_energy_hartree": -76.46407916848,
+  "total_run_time": "0 days 0 hours 0 minutes 3 seconds 757 msec",
+  "normal_termination": true,
+  "optimization_converged": false,
+  "frequencies_cm_minus_1": [],
+  "imaginary_frequencies_cm_minus_1": [],
+  "imaginary_frequency_count": 0,
+  "shieldings": [
+    {
+      "nucleus_index_0based": 0,
+      "atom_id": 1,
+      "element": "O",
+      "sigma_ppm": 336.584,
+      "anisotropy_ppm": 44.752
+    },
+    {
+      "nucleus_index_0based": 1,
+      "atom_id": 2,
+      "element": "H",
+      "sigma_ppm": 30.878,
+      "anisotropy_ppm": 19.207
+    },
+    {
+      "nucleus_index_0based": 2,
+      "atom_id": 3,
+      "element": "H",
+      "sigma_ppm": 30.878,
+      "anisotropy_ppm": 19.207
+    }
+  ],
+  "final_geometry": [
+    [
+      "O",
+      0.0,
+      0.0,
+      0.122655
+    ],
+    [
+      "H",
+      0.0,
+      0.757131,
+      -0.478743
+    ],
+    [
+      "H",
+      0.0,
+      -0.757131,
+      -0.478744
+    ]
+  ]
+}

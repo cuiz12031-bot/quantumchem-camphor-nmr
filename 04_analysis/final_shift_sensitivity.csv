@@ -1,0 +1,11 @@
+comparison,contrast,nucleus,n,unit,mean_abs_change_ppm,max_abs_change_ppm,max_change_entity,notes
+basis,def2-SVP -> def2-TZVP,13C,10,ppm,3.367180,11.852500,C2,Atomic-level matched-nucleus contrast (all 10 C atoms).
+basis,def2-SVP -> def2-TZVP,1H,16,ppm,0.094044,0.198300,H12,Atomic-level matched-nucleus contrast (all 16 H atoms; no methyl averaging).
+basis,def2-TZVP -> pcSseg-2,13C,10,ppm,1.733990,7.443000,C2,Atomic-level matched-nucleus contrast (all 10 C atoms).
+basis,def2-TZVP -> pcSseg-2,1H,16,ppm,0.023163,0.032900,H17,Atomic-level matched-nucleus contrast (all 16 H atoms; no methyl averaging).
+functional,B3LYP -> PBE0,13C,10,ppm,1.107140,1.662700,C4,Atomic-level matched-nucleus contrast (all 10 C atoms).
+functional,B3LYP -> PBE0,1H,16,ppm,0.021750,0.041500,H20,Atomic-level matched-nucleus contrast (all 16 H atoms; no methyl averaging).
+functional,B3LYP -> TPSSh,13C,10,ppm,1.309810,5.369000,C2,Atomic-level matched-nucleus contrast (all 10 C atoms).
+functional,B3LYP -> TPSSh,1H,16,ppm,0.014875,0.063900,H14,Atomic-level matched-nucleus contrast (all 16 H atoms; no methyl averaging).
+solvent,gas -> CPCM(chloroform),13C,10,ppm,1.638720,8.239000,C2,Atomic-level matched-nucleus contrast (all 10 C atoms).
+solvent,gas -> CPCM(chloroform),1H,16,ppm,0.073312,0.182000,H25,Atomic-level matched-nucleus contrast (all 16 H atoms; no methyl averaging).

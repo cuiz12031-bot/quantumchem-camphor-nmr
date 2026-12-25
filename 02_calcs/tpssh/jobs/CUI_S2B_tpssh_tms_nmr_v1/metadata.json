@@ -1,0 +1,257 @@
+{
+  "job_name": "CUI_S2B_tpssh_tms_nmr_v1",
+  "simple_keywords": "TPSSh def2-TZVP NMR",
+  "charge": 0,
+  "multiplicity": 1,
+  "nprocs": 8,
+  "maxcore_mb_per_process": 1000,
+  "orca_executable": "C:\\ORCA_6.1.1\\orca.exe",
+  "command": "C:\\ORCA_6.1.1\\orca.exe CUI_S2B_tpssh_tms_nmr_v1.inp > CUI_S2B_tpssh_tms_nmr_v1.out 2> CUI_S2B_tpssh_tms_nmr_v1.err",
+  "working_directory": "C:\\Users\\Cui Zhihao\\QuantumChem\\external_data\\camphor_nmr\\stage2\\production\\CUI_S2B_tpssh_tms_nmr_v1",
+  "input_sha256": "B58EDE7BF2468F67AD1CEB3B66AF4CE1112E6F6119B27E26C2C3F5EF34BD97B7",
+  "output_sha256": "A50CE88022D65323B2C7CB896BC82C5645584C1CF80B87E94B46089E4C6801D9",
+  "error_sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+  "started_at": "2026-12-17T03:01:54+08:00",
+  "finished_at": "2026-12-17T03:02:10+08:00",
+  "wall_time_seconds": 16.57,
+  "wall_time_minutes": 0.2762,
+  "return_code": 0,
+  "final_geometry_file": "C:\\Users\\Cui Zhihao\\QuantumChem\\external_data\\camphor_nmr\\stage2\\production\\CUI_S2B_tpssh_tms_nmr_v1\\final_geometry.xyz",
+  "final_geometry_source": "output_cartesian",
+  "final_geometry_atom_count": 17,
+  "version_lines": [
+    "                         Program Version 6.1.1  -  RELEASE   -"
+  ],
+  "final_single_point_energy_hartree": -449.29375694272,
+  "total_run_time": "0 days 0 hours 0 minutes 16 seconds 544 msec",
+  "normal_termination": true,
+  "optimization_converged": false,
+  "frequencies_cm_minus_1": [],
+  "imaginary_frequencies_cm_minus_1": [],
+  "imaginary_frequency_count": 0,
+  "shieldings": [
+    {
+      "nucleus_index_0based": 0,
+      "atom_id": 1,
+      "element": "Si",
+      "sigma_ppm": 339.19,
+      "anisotropy_ppm": 0.107
+    },
+    {
+      "nucleus_index_0based": 1,
+      "atom_id": 2,
+      "element": "C",
+      "sigma_ppm": 186.0,
+      "anisotropy_ppm": 6.602
+    },
+    {
+      "nucleus_index_0based": 2,
+      "atom_id": 3,
+      "element": "C",
+      "sigma_ppm": 185.951,
+      "anisotropy_ppm": 6.669
+    },
+    {
+      "nucleus_index_0based": 3,
+      "atom_id": 4,
+      "element": "C",
+      "sigma_ppm": 185.952,
+      "anisotropy_ppm": 6.683
+    },
+    {
+      "nucleus_index_0based": 4,
+      "atom_id": 5,
+      "element": "C",
+      "sigma_ppm": 185.964,
+      "anisotropy_ppm": 6.655
+    },
+    {
+      "nucleus_index_0based": 5,
+      "atom_id": 6,
+      "element": "H",
+      "sigma_ppm": 31.657,
+      "anisotropy_ppm": 8.989
+    },
+    {
+      "nucleus_index_0based": 6,
+      "atom_id": 7,
+      "element": "H",
+      "sigma_ppm": 31.66,
+      "anisotropy_ppm": 8.987
+    },
+    {
+      "nucleus_index_0based": 7,
+      "atom_id": 8,
+      "element": "H",
+      "sigma_ppm": 31.659,
+      "anisotropy_ppm": 8.989
+    },
+    {
+      "nucleus_index_0based": 8,
+      "atom_id": 9,
+      "element": "H",
+      "sigma_ppm": 31.66,
+      "anisotropy_ppm": 8.985
+    },
+    {
+      "nucleus_index_0based": 9,
+      "atom_id": 10,
+      "element": "H",
+      "sigma_ppm": 31.66,
+      "anisotropy_ppm": 8.986
+    },
+    {
+      "nucleus_index_0based": 10,
+      "atom_id": 11,
+      "element": "H",
+      "sigma_ppm": 31.66,
+      "anisotropy_ppm": 8.987
+    },
+    {
+      "nucleus_index_0based": 11,
+      "atom_id": 12,
+      "element": "H",
+      "sigma_ppm": 31.657,
+      "anisotropy_ppm": 8.989
+    },
+    {
+      "nucleus_index_0based": 12,
+      "atom_id": 13,
+      "element": "H",
+      "sigma_ppm": 31.659,
+      "anisotropy_ppm": 8.989
+    },
+    {
+      "nucleus_index_0based": 13,
+      "atom_id": 14,
+      "element": "H",
+      "sigma_ppm": 31.659,
+      "anisotropy_ppm": 8.984
+    },
+    {
+      "nucleus_index_0based": 14,
+      "atom_id": 15,
+      "element": "H",
+      "sigma_ppm": 31.659,
+      "anisotropy_ppm": 8.99
+    },
+    {
+      "nucleus_index_0based": 15,
+      "atom_id": 16,
+      "element": "H",
+      "sigma_ppm": 31.658,
+      "anisotropy_ppm": 8.988
+    },
+    {
+      "nucleus_index_0based": 16,
+      "atom_id": 17,
+      "element": "H",
+      "sigma_ppm": 31.659,
+      "anisotropy_ppm": 8.989
+    }
+  ],
+  "final_geometry": [
+    [
+      "Si",
+      -0.000231,
+      -8.8e-05,
+      0.000193
+    ],
+    [
+      "C",
+      0.834252,
+      -1.097381,
+      -1.293129
+    ],
+    [
+      "C",
+      1.153889,
+      1.426197,
+      0.455072
+    ],
+    [
+      "C",
+      -1.610457,
+      0.693211,
+      -0.706596
+    ],
+    [
+      "C",
+      -0.377933,
+      -1.022065,
+      1.544871
+    ],
+    [
+      "H",
+      0.183544,
+      -1.940431,
+      -1.580368
+    ],
+    [
+      "H",
+      1.068122,
+      -0.527084,
+      -2.207802
+    ],
+    [
+      "H",
+      1.778737,
+      -1.518013,
+      -0.908909
+    ],
+    [
+      "H",
+      0.69347,
+      2.085876,
+      1.209639
+    ],
+    [
+      "H",
+      1.393319,
+      2.041996,
+      -0.428115
+    ],
+    [
+      "H",
+      2.104349,
+      1.052003,
+      0.87116
+    ],
+    [
+      "H",
+      -2.306354,
+      -0.117172,
+      -0.981643
+    ],
+    [
+      "H",
+      -2.121066,
+      1.340516,
+      0.026092
+    ],
+    [
+      "H",
+      -1.421293,
+      1.294656,
+      -1.611615
+    ],
+    [
+      "H",
+      -1.049721,
+      -1.864947,
+      1.310644
+    ],
+    [
+      "H",
+      -0.867587,
+      -0.407666,
+      2.31906
+    ],
+    [
+      "H",
+      0.544958,
+      -1.43961,
+      1.981444
+    ]
+  ]
+}

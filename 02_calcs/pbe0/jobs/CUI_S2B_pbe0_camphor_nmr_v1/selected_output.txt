@@ -1,0 +1,39 @@
+=== ORCA VERSION ===
+                         Program Version 6.1.1  -  RELEASE   -
+
+=== TERMINATION ===
+normal_termination=True
+optimization_converged=False
+total_run_time=0 days 0 hours 0 minutes 42 seconds 186 msec
+final_single_point_energy_hartree=-465.543294080976
+imaginary_frequency_count=0
+
+=== CHEMICAL SHIELDINGS (ppm) ===
+atom_id element sigma_ppm anisotropy_ppm
+  1  C     125.0410      24.0100
+  2  C     -36.5160    -122.0940
+  3  C     140.5010      24.1330
+  4  C     139.2330      33.6260
+  5  C     156.6590      24.2890
+  6  C     153.8520      39.5240
+  7  C     135.7700      21.2440
+  8  C     165.8990      33.8570
+  9  C     165.0920      34.6710
+ 10  C     175.3190      20.6970
+ 11  O    -273.5960    -789.1130
+ 12  H      29.7680       8.5080
+ 13  H      29.1650       8.7980
+ 14  H      29.5570       9.0930
+ 15  H      29.5140       9.7290
+ 16  H      30.2160      11.0080
+ 17  H      29.8490       8.0230
+ 18  H      30.1770      10.1140
+ 19  H      30.7070       9.2020
+ 20  H      30.2850       8.5100
+ 21  H      30.6530       9.8040
+ 22  H      30.7140       8.8870
+ 23  H      30.7820       9.2030
+ 24  H      30.5730      10.2920
+ 25  H      30.1280      10.2730
+ 26  H      31.0250       8.7530
+ 27  H      30.7760       9.6360

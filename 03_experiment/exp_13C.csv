@@ -1,0 +1,11 @@
+peak_id,atom_assignment,shift_ppm,solvent,frequency_MHz,source_id,notes
+BMRB-C1,C8/C9,19.1403,CDCl3,500,BMRB:bmse001230,"BMRB ambiguity code 4: C1 and C2 are an ambiguous methyl pair mapped to project C8/C9; 100 mM, 298 K, TMS internal reference"
+BMRB-C2,C8/C9,19.7778,CDCl3,500,BMRB:bmse001230,"BMRB ambiguity code 4: C2 and C1 are an ambiguous methyl pair mapped to project C8/C9; no unique choice is made"
+BMRB-C3,C10,9.2534,CDCl3,500,BMRB:bmse001230,"BMRB ambiguity code 1; graph-isomorphic mapping of BMRB C3 to project C10; 500 MHz, 298 K, TMS"
+BMRB-C4,C5,27.0316,CDCl3,500,BMRB:bmse001230,"BMRB ambiguity code 1; graph-isomorphic mapping of BMRB C4 to project C5"
+BMRB-C5,C6,29.8916,CDCl3,500,BMRB:bmse001230,"BMRB ambiguity code 1; graph-isomorphic mapping of BMRB C5 to project C6"
+BMRB-C6,C3,43.2936,CDCl3,500,BMRB:bmse001230,"BMRB ambiguity code 1; graph-isomorphic mapping of BMRB C6 to project C3"
+BMRB-C7,C4,43.0116,CDCl3,500,BMRB:bmse001230,"BMRB ambiguity code 1; graph-isomorphic mapping of BMRB C7 to project C4"
+BMRB-C8,C2,219.8218,CDCl3,500,BMRB:bmse001230,"BMRB ambiguity code 1; graph-isomorphic mapping of carbonyl BMRB C8 to project C2"
+BMRB-C9,C7,57.7090,CDCl3,500,BMRB:bmse001230,"BMRB ambiguity code 1; graph-isomorphic mapping of gem-dimethyl-bearing BMRB C9 to project C7"
+BMRB-C10,C1,46.7954,CDCl3,500,BMRB:bmse001230,"BMRB ambiguity code 1; graph-isomorphic mapping of carbonyl-adjacent BMRB C10 to project C1"
