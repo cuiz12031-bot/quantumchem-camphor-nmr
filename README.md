@@ -15,6 +15,24 @@
 **Доступ / 访问:** Public; visitors have read-only access; Liu Yixiang is not a collaborator
 **Приём работ / 工作提交邮箱:** <cuiz12031@gmail.com>
 
+## Independent work and data provenance / 独立工作与数据来源
+
+**Owner confirmation, 2026-12-25:** The current project outputs are Cui
+Zhihao's independent work. Except for explicitly cited public SDBS/BMRB and
+literature data, all project data, code, calculations, and derived results
+came from Cui Zhihao. As of that date, his email had received no related code
+or calculation results. Local Codex tools acted only under his explicit
+instructions, as recorded in `00_admin/contribution_log.md`. See
+`DATA_PROVENANCE.md` and the public repository:
+<https://github.com/cuiz12031-bot/quantumchem-camphor-nmr>.
+
+**业主确认，2026-12-25：** 当前项目输出是崔智豪的独立工作结果。除明确引用的
+SDBS、BMRB 等公开实验和文献数据外，本项目全部数据、代码、计算和派生结果均
+来源于崔智豪。截至该日，他的邮箱仍未收到任何相关的代码或计算结果。本地
+Codex 工具仅按他的明确指示执行，实际执行记录见
+`00_admin/contribution_log.md`。详见 `DATA_PROVENANCE.md` 和公开仓库：
+<https://github.com/cuiz12031-bot/quantumchem-camphor-nmr>。
+
 ## Вопрос проекта / 项目问题
 
 С какой точностью DFT предсказывает химические сдвиги 1H и 13C и можно ли по расчету однозначно отнести сигналы экспериментального спектра?
@@ -215,6 +233,68 @@ task division and the 30% / 50% / 20% shares are unchanged.
 GitHub；提交 `b5cd5b3` 包含阶段 2–3 材料，并已推送到 `origin/main`。未联系
 任何人、未发邮件、未开始阶段 4 的正式提交、回执整理、最终模拟答辩或外发。
 原任务分工和 30% / 50% / 20% 比例未改动。
+
+On 2026-12-25 the Codex execution agent completed the locally actionable Stage 4
+work under Cui Zhihao's explicit instruction: an independent consistency audit,
+a seven-slide Russian script totaling 425 seconds, Chinese review notes, a
+24-question defense bank, a two-person rehearsal plan, versioned Chinese and
+Russian report candidates, a corrected versioned slide deck, protected-baseline
+and candidate hashes, and non-interactive Stage 4 verification. The Stage 4
+audit passed 2,913 checks with zero failures; the Stage 2 and Stage 3
+regressions passed with 880 and 5,777 checks respectively and zero failures.
+The local Stage 4 start baseline was GitHub `main`
+`fde8569972eb7b0fd1a6a7abb7fb9b012104dbc3`. At the time of local completion,
+these Stage 4 edits remained local and uncommitted/unpushed. No ORCA job was
+rerun; no contact, email, chat, notification, external review, two-person mock
+defense, formal submission, remote commit, or push had occurred. Review by Liu Yixiang, both participants'
+personal verification/rehearsal, language/attribution confirmation, and
+submission were still pending at that point; the owner's subsequent
+language/wording/version decision is recorded next.
+
+2026-12-25，Codex 执行代理在崔智豪明确委托下完成了阶段 4 的本地可执行工作：
+独立一致性审查、总计 425 秒的 7 页俄文讲稿、中文校核、24 问答辩库、双人彩排
+计划、版本化中俄报告候选、修正后的版本化幻灯片、受保护基线与候选哈希，以及
+非交互阶段 4 验证。阶段 4 审核为 2913 项检查、0 失败；阶段 2、阶段 3 回归
+分别为 880 与 5777 项检查、0 失败。阶段 4 本地工作开始基线为 GitHub `main`
+`fde8569972eb7b0fd1a6a7abb7fb9b012104dbc3`。阶段 4 本地工作完成时，改动
+仍在本地，未 commit、未 push；未重跑 ORCA，未联系任何人，未发邮件、聊天或
+通知，当时也未发生外部评审、双人模拟答辩、正式提交、远程提交或 push。刘译翔同行检查、两人本人独立复核与
+预答辩、语言/署名确认及正式提交当时仍待完成；崔智豪随后作出的语言、文字与
+版本决定见下段。
+
+Later on 2026-12-25 Cui Zhihao explicitly fixed the final report language set
+as Chinese, English, and Russian, one version each, and delegated the remaining
+listed scientific-wording, contribution, and `stage4_v1` adoption choices to
+the local Codex agent. The agent adopted the evidence-based wording, added the
+7-page English report, and made the Chinese (6 pages) and Russian (7 pages)
+versions consistent. The decision is recorded in
+`00_admin/stage4_owner_decisions.md`. The final Stage 4 audit passed 3,255
+checks with zero failures; Stage 2 and Stage 3 regressions remained at 880 and
+5,777 checks with zero failures. This is an owner wording decision only:
+Liu Yixiang's review, both participants' independent checks and real rehearsal,
+instructor confirmation of the exact template/channel, formal submission, and
+external contact remain not done. Commit and push were separately authorized
+later and are recorded as a GitHub upload action, not as course submission.
+
+同日稍后，崔智豪明确决定最终报告为中文、英文、俄文各一版，并将其余列明的
+科学限定语、贡献表述和是否采用 `stage4_v1` 交由本地 Codex 执行代理按现有
+证据决定。代理据此采用证据化表述，新增 7 页英文报告，并使中文 6 页、俄文
+7 页版本一致；决定见 `00_admin/stage4_owner_decisions.md`。最终阶段 4 审核
+为 3255 项检查、0 失败；阶段 2、3 回归仍为 880、5777 项检查、0 失败。这只是
+业主对本地文字的决定：刘译翔审阅、两人独立复核与真实预答辩、教师对具体模板/渠道的
+确认、正式提交和外发仍未完成。commit 与 push 另由后续明确授权，仅作为
+GitHub 上传动作记录，不表示课程正式提交。
+
+### Stage 4 GitHub upload / 阶段 4 GitHub 上传
+
+Later on 2026-12-25 Cui Zhihao explicitly instructed the Stage 4 package to be
+uploaded to the public GitHub repository. This separate instruction authorizes
+the local commit and push to `origin/main`; it does not authorize contact with
+Liu Yixiang or the instructor, external messages, or formal course submission.
+
+2026-12-25，崔智豪另行明确指示将阶段 4 材料上传到公开 GitHub 仓库。这项单独
+授权只允许本地 commit 并 push 到 `origin/main`，不授权联系刘译翔或教师、发送
+外部消息或进行课程正式提交。
 
 Detailed evidence / 详细证据: `00_admin/stage0_status.md`,
 `00_admin/stage1_handover.md`, and

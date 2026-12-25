@@ -38,6 +38,20 @@ Derived data, analysis scripts, and figures.
   259-file stable preservation manifest and the final 5,777-check / 0-failure
   audit.
 
+## Prepared in Stage 4
+
+- `stage4_consistency_audit.md` — independent final cross-check, versioned
+  corrections, preserved scientific results, and pending human/external steps.
+- `stage4_protected_hashes.csv` — 274 pre-Stage-4 tracked files frozen before
+  metadata edits; original reports, slides, scripts, tables, figures, and
+  calculation records remain byte-identical.
+- `scripts/build_stage4_protected_hashes.py` and `scripts/verify_stage4.py` —
+  reproducible baseline freezing and the non-interactive Stage 4 local audit.
+- Stage 4 Chinese/English/Russian owner-approved local reports, versioned slides,
+  and defense materials live under `05_report/` and `06_defense/`; original
+  Stage 3 files are retained. The owner decision is recorded in
+  `00_admin/stage4_owner_decisions.md`.
+
 ## Expected files
 
 - `nmr_b3lyp_tzvp.csv` — atom, element, sigma, delta.

@@ -1,0 +1,35 @@
+order,category,relative_path,purpose,required_for_course_submission,local_status,human_action
+1,report_local_final,05_report/final_draft_zh_stage4_v1.pdf,Chinese owner-approved local final report rendered from the versioned DOCX,part_of_three_language_final_set,owner_approved_local_final,Use as part of the three-language set; check course template/channel and submit only with separate authorization
+2,report_local_final,05_report/final_draft_en_stage4_v1.pdf,English owner-approved local final report rendered from the versioned DOCX,part_of_three_language_final_set,owner_approved_local_final,Use as part of the three-language set; check course template/channel and submit only with separate authorization
+3,report_local_final,05_report/final_draft_ru_stage4_v1.pdf,Russian owner-approved local final report rendered from the versioned DOCX,part_of_three_language_final_set,owner_approved_local_final,Use as part of the three-language set; check course template/channel and submit only with separate authorization
+4,report_editable_source,05_report/final_draft_zh_stage4_v1.docx,Editable source for the Chinese local final report,retain_source,owner_approved_local_final,Preserve this version if any later human edit is made
+5,report_editable_source,05_report/final_draft_en_stage4_v1.docx,Editable source for the English local final report,retain_source,owner_approved_local_final,Preserve this version if any later human edit is made
+6,report_editable_source,05_report/final_draft_ru_stage4_v1.docx,Editable source for the Russian local final report,retain_source,owner_approved_local_final,Preserve this version if any later human edit is made
+7,defense_local_final,06_defense/slides_stage4_v1.pptx,Seven-slide owner-adopted Stage 4 v1 deck with corrected terminology and aligned notes,yes_if_defense_uses_slides,owner_adopted_ready_for_rehearsal,Rehearse with the actual participants and verify the final course channel
+8,defense_preview,06_defense/slides_preview_stage4_v1.pdf,Rendered seven-page preview for layout and backup review,supporting_only,ready,Inspect if a PDF backup is required by the course
+9,defense_material,06_defense/speaker_script_ru.md,"Per-slide Russian verbatim script, 425 seconds total",supporting_only,ready_for_personal_rehearsal,Time the spoken delivery; text timing is not a rehearsal record
+10,defense_material,06_defense/speaker_script_zh_check.md,"Chinese review of meaning, numbers, and claim limits",supporting_only,ready_for_personal_review,Cui Zhihao reads and understands the script before the real rehearsal
+11,defense_material,06_defense/qa_notes.md,24-question defense bank with evidence and bilingual key phrases,supporting_only,ready_for_personal_review,Both participants independently check and practice answers
+12,human_gate,06_defense/mock_defense_plan.md,Plan only for a real two-person rehearsal,supporting_only,actual_rehearsal_pending,"Run and, if appropriate, create a truthful dated record"
+13,human_gate,06_defense/review_comments.md,Explicitly pending template for Liu Yixiang's 4.1 review,supporting_only,pending_reviewer,Do not send before authorization and do not mark complete without a record
+14,human_gate,06_defense/submission_checklist.md,Local completed checks and unchecked personal/external release gates,must_complete_before_submission,human_gates_open,Cui Zhihao completes every required unchecked item
+15,qa_evidence,04_analysis/stage4_consistency_audit.md,Independent final consistency audit and version-change rationale,supporting_only,local_audit_complete,Retain with project evidence
+16,qa_automation,04_analysis/scripts/verify_stage4.py,Non-interactive Stage 4 local verifier,supporting_only,ready,Rerun after any human edit
+17,qa_evidence,04_analysis/stage4_protected_hashes.csv,Pre-Stage-4 protected baseline hashes,supporting_only,ready,Do not regenerate from post-edit content
+18,package_index,06_defense/submission_manifest.csv,This directory and handoff manifest,supporting_only,ready,Update only after a real status change
+19,metadata_index,README.md,"Root project status, Stage 4 upload authorization, and external-action boundary",supporting_only,ready,Keep current status truthful
+20,provenance_statement,DATA_PROVENANCE.md,"Unified trilingual owner-confirmed independent-work, data-source, email-status, and public-repository statement",supporting_only,ready,Keep the mailbox statement attributed to the owner confirmation; do not claim automated mailbox inspection
+21,metadata_index,00_admin/contribution_log.md,Actual-executor contribution and validation record,supporting_only,ready,Do not mark external steps complete without evidence
+22,metadata_index,00_admin/stage4_owner_decisions.md,"Owner decision fixing three languages, scientific wording, evidence-based contribution wording, and v1 adoption",supporting_only,ready,Keep owner wording decisions separate from external review or submission
+23,local_task_matrix,00_admin/stage4_local_task_matrix.md,Original Stage 4 Tasks 4.1-4.5 and pending-role matrix,supporting_only,ready,Use as the local/personal/external status index
+24,metadata_index,04_analysis/README.md,Analysis directory Stage 4 index,supporting_only,ready,Keep file paths current
+25,metadata_index,04_analysis/scripts/README.md,Reproduction and verification command index,supporting_only,ready,Keep commands current
+26,qa_automation,04_analysis/scripts/build_stage4_protected_hashes.py,One-time protected-baseline freezing utility,supporting_only,ready,Do not rerun after edits to regenerate a weaker baseline
+27,metadata_index,05_report/README.md,Report version and three-language owner-decision index,supporting_only,ready,Keep version and local-status wording explicit
+28,report_source,05_report/scripts/build_stage4_report_versions.py,Builds the three versioned Stage 4 reports from unchanged Stage 3 sources,supporting_only,ready,Rerun only when rebuilding the declared v1 local-final set
+29,report_source,05_report/scripts/export_word_pdf_stage4.ps1,Exports the three Stage 4 DOCX reports to PDF with Word,supporting_only,ready,Rerun after any accepted report edit and re-audit
+30,metadata_index,06_defense/README.md,Defense package and status index,supporting_only,ready,Keep actual-versus-planned participation explicit
+31,defense_source,06_defense/scripts/build_slides_stage4_v1.mjs,Artifact Tool builder for the corrected versioned seven-slide deck,supporting_only,ready,Rerun with the recorded runtime and finalize again
+32,defense_source,06_defense/scripts/export_slides_pdf_stage4.ps1,Exports the Stage 4 PPTX to its seven-page preview PDF,supporting_only,ready,Rerun after any accepted slide edit
+33,package_source,06_defense/scripts/build_stage4_submission_package.py,Regenerates this manifest and the final-local hash list,supporting_only,ready,Run last after final file/status edits
+34,package_index,06_defense/submission_hashes.csv,SHA-256 and byte-size list for all other manifest entries,supporting_only,generated_after_final_edits,Regenerate after every final edit; this file cannot hash itself

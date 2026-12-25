@@ -73,3 +73,26 @@ The final run returned `Checks: 5777`, `Failures: 0`, and
 `STAGE 3 AUDIT PASS`. Packages are loaded from
 `C:\Users\Cui Zhihao\QuantumChem\.pylibs`; the command and evidence hashes are
 recorded in `04_analysis/stage3_validation_report.md`.
+
+## Stage 4 local verification
+
+- `build_stage4_protected_hashes.py` freezes every pre-Stage-4 tracked file
+  except the six status/index metadata files allowed to change in place.
+- `verify_stage4.py` independently reruns the Stage 2 and Stage 3 verifiers,
+  checks the frozen baseline, new-file completeness/encoding, CSV-derived key
+  numbers, Chinese/English/Russian report, PDF/PPTX page and boundary checks,
+  speaker notes and timing, owner-decision records, version records, and
+  pending-state wording. It also checks the trilingual provenance statement,
+  report-first-page declarations, email-status wording, and public GitHub URL
+  on every slide.
+
+Run with the bundled Python and `PYTHONPATH=C:\Users\Cui Zhihao\QuantumChem\.pylibs`:
+
+```text
+python 04_analysis/scripts/verify_stage4.py
+```
+
+The manifest builder is a one-time baseline-freezing utility: rerunning it after
+Stage 4 edits would replace the baseline and is not part of the final audit.
+The Stage 4 verifier is non-interactive and must be run from the repository
+root.
