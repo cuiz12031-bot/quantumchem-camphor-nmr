@@ -291,10 +291,15 @@ Later on 2026-12-25 Cui Zhihao explicitly instructed the Stage 4 package to be
 uploaded to the public GitHub repository. This separate instruction authorizes
 the local commit and push to `origin/main`; it does not authorize contact with
 Liu Yixiang or the instructor, external messages, or formal course submission.
+The Stage 4 package was then uploaded in commits `bcef284` (supporting records,
+audit, scripts, questions, and provenance) and `86b8650` (three-language DOCX/PDF
+reports and the final PPTX/PDF slides), and both were pushed to `origin/main`.
 
 2026-12-25，崔智豪另行明确指示将阶段 4 材料上传到公开 GitHub 仓库。这项单独
 授权只允许本地 commit 并 push 到 `origin/main`，不授权联系刘译翔或教师、发送
-外部消息或进行课程正式提交。
+外部消息或进行课程正式提交。阶段 4 材料随后通过提交 `bcef284`（支撑记录、
+审查、脚本、问答和来源声明）与 `86b8650`（三语 DOCX/PDF 报告及最终
+PPTX/PDF 幻灯片）上传，二者均已推送到 `origin/main`。
 
 Detailed evidence / 详细证据: `00_admin/stage0_status.md`,
 `00_admin/stage1_handover.md`, and

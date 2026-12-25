@@ -50,7 +50,7 @@ files actually submitted. Do not reconstruct the table from memory at the end.
 | 4 | 4.2 | Cui handles comments and finalizes | Cui Zhihao | — | Chinese, English, and Russian Stage 4 v1 local final wording and QA files | Owner wording decided | `00_admin/stage4_owner_decisions.md`; three `05_report/final_draft_*_stage4_v1.*` sets; local wording fixed, while Liu comments remain absent |
 | 4 | 4.3 | Both independently check every calculation and can explain any calculation | Both | — | `06_defense/qa_notes.md`, evidence index, local verification | Prepared locally — both participants pending | Materials prepared; personal independent checking by Cui Zhihao and Liu Yixiang has no completion record |
 | 4 | 4.4 | Mock defense with the original presentation split | Both | — | `06_defense/speaker_script_ru.md`, `speaker_script_zh_check.md`, `mock_defense_plan.md` | Prepared locally — actual rehearsal pending | Plan and 7:05 script only; no two-person or formal mock-defense record exists |
-| 4 | 4.5 | Final file/reference/contribution/appendix check and submission | Both | — | `06_defense/submission_checklist.md`, manifest/hashes | Prepared locally — submission pending authorization | Local QA complete with three languages, evidence-based contribution wording, and v1 adopted; course template/channel confirmation and authorized contact/submission remain pending. GitHub upload is separately authorized and tracked below, without being treated as course submission. |
+| 4 | 4.5 | Final file/reference/contribution/appendix check and submission | Both | — | `06_defense/submission_checklist.md`, manifest/hashes | Prepared locally — submission pending authorization | Local QA complete with three languages, evidence-based contribution wording, and v1 adopted; course template/channel confirmation and authorized contact/submission remain pending. The separately authorized GitHub upload completed in commits `bcef284` and `86b8650`, without being treated as course submission. |
 
 ## Stage 3 local completion and verification
 
@@ -307,6 +307,18 @@ only the local commit and push of the verified Stage 4 package to
 instructor, external messages, formal course submission, or any fabricated
 review/rehearsal record. The actual commit identifier and push outcome are
 recorded after the Git operation succeeds.
+
+After connectivity/DNS retries without any force push, the upload succeeded.
+The support records, audit, scripts, 24-question bank, provenance statement,
+and manifest/hashes were committed as
+`bcef28499fc46fd7e50f885ca02d743f4bce18e2` and pushed to `origin/main`. The
+three-language DOCX/PDF reports and final PPTX/PDF slides were committed as
+`86b865091dfae37bb3dfe28f58ed459304be3944` and pushed to the same branch.
+The successful push used HTTP/1.1 with an explicit GitHub address override;
+GitHub reported fast-forward updates from `fde8569` to `bcef284`, then to
+`86b8650`. No remote history was rewritten. This upload did not contact
+anyone, send external messages, create a course-submission receipt, or mark
+Liu Yixiang's review or either participant's rehearsal as completed.
 
 ## Stage 2 local completion and verification
 
