@@ -4,6 +4,11 @@
 **Scope:** Stage 3 only; Stage 4 submission, external review, mock defense, and remote upload were not started.
 **Execution:** local Codex execution agent under Cui Zhihao's explicit instruction; project and scientific responsibility remains with Cui Zhihao. No work was recorded as a Liu Yixiang submission.
 
+**Post-completion upload:** After this Stage 3 local audit, the user separately
+instructed GitHub upload. Commit `b5cd5b3` contains the Stage 2–3 materials and
+was pushed to `origin/main`; this does not constitute Stage 4 course
+submission.
+
 ## Reproducible commands
 
 From `C:\Users\Cui Zhihao\QuantumChem\github\QuantumChem`:

@@ -54,11 +54,23 @@ files actually submitted. Do not reconstruct the table from memory at the end.
 explicit instruction in this round. Cui Zhihao remains the project owner and
 retains scientific responsibility. No Stage 3 work is recorded as a Liu
 Yixiang submission.
-**Collaboration record:** This round stayed local. No message, email, chat, or
-notification was sent to Liu Yixiang or the instructor. No GitHub push, remote
-edit, Stage 4 formal submission, receipt filing, final mock defense, or final
-external delivery was performed. The method baseline, task plan, nominal
-division, and 30% / 50% / 20% proportions were not changed.
+**Collaboration record:** At Stage 3 execution and local completion, no
+message, email, chat, or notification was sent to Liu Yixiang or the
+instructor. No GitHub push, remote edit, Stage 4 formal submission, receipt
+filing, final mock defense, or final external delivery was part of Stage 3.
+The method baseline, task plan, nominal division, and 30% / 50% / 20%
+proportions were not changed.
+
+### GitHub upload record
+
+After the Stage 3 local completion and verification, the user separately and
+explicitly instructed the Stage 2–3 materials to be uploaded. The local Codex
+execution agent committed the 113 files as commit `b5cd5b3`
+(`Stage 2-3: integrate NMR data and final outputs`) and pushed `main` to
+`origin/main`. The pre-commit regression runs were 5,777 Stage 3 checks with
+0 failures and 880 Stage 2 checks with 0 failures. This upload did not contact
+either collaborator, send an external message, submit the course work, begin
+Stage 4, or upload large external ORCA files.
 
 ### Stage 3 deliverables
 

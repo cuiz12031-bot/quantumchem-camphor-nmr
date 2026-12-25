@@ -203,16 +203,18 @@ Cui Zhihao's explicit instruction. The final 1H/13C tables, MAE and
 sample-in/LOO comparisons, four final figures, bilingual Chinese/Russian
 reports, and seven-slide Russian defense deck are available in `04_analysis/`,
 `05_report/`, and `06_defense/`. The independent verifier passed **5777 checks
-with 0 failures**. No contact, email, push, remote edit, formal Stage 4
-submission, receipt filing, final mock defense, or external delivery was
-performed. The nominal task division and the 30% / 50% / 20% shares are
-unchanged.
+with 0 failures**. After that local completion, the user separately instructed
+the GitHub upload; commit `b5cd5b3` contains the Stage 2–3 materials and was
+pushed to `origin/main`. No contact, email, formal Stage 4 submission, receipt
+filing, final mock defense, or external delivery was performed. The nominal
+task division and the 30% / 50% / 20% shares are unchanged.
 
 2026-12-24，阶段 3 已由崔智豪明确委托的本地 Codex 执行代理完成。最终 1H/13C
 归属、MAE 与样本内/LOO 比较、四张最终图、中文和俄文报告及 7 页俄文答辩稿已生成；
-独立验证器通过 5777 项检查、0 失败。本轮未联系任何人，未发邮件、未 push、未改
-远程仓库，也未开始阶段 4 的正式提交、回执整理、最终模拟答辩或外发。原任务分工
-和 30% / 50% / 20% 比例未改动。
+独立验证器通过 5777 项检查、0 失败。阶段 3 本地完成后，用户另行明确指示上传
+GitHub；提交 `b5cd5b3` 包含阶段 2–3 材料，并已推送到 `origin/main`。未联系
+任何人、未发邮件、未开始阶段 4 的正式提交、回执整理、最终模拟答辩或外发。
+原任务分工和 30% / 50% / 20% 比例未改动。
 
 Detailed evidence / 详细证据: `00_admin/stage0_status.md`,
 `00_admin/stage1_handover.md`, and
